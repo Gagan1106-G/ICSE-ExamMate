@@ -1,0 +1,397 @@
+ICSE EXAMMATE - PROJECT CLEANUP AUDIT
+Generated: 12/05/2026 19:11:10
+
+===== BACKEND APPLICATION FILES =====
+
+FullName                                                                                                          Length
+--------                                                                                                          ------
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\main.py                                                          3069
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\main.py.regions.bak                                              2897
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\main.py.visionrag.bak                                            2696
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\auth.py                                                      3132
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\chapters.py                                                  1682
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\documents.py                                                12441
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\documents.py.regions.bak                                     7197
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\documents.py.visionrag.bak                                   6410
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\document_regions.py                                          2411
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\document_visual_assets.py                                    2791
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\exam_years.py                                                1263
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\learning.py                                                  3509
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\progress.py                                                  3428
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\question_analysis.py                                        10965
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\subjects.py                                                   977
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\syllabus.py                                                  4848
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\syllabus_versions.py                                         2552
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\topics.py                                                     900
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\auth.cpython-314.pyc                             4875
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\chapters.cpython-314.pyc                         2505
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\documents.cpython-314.pyc                       15428
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\document_regions.cpython-314.pyc                 3344
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\document_visual_assets.cpython-314.pyc           4303
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\exam_years.cpython-314.pyc                       2451
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\learning.cpython-314.pyc                         5521
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\progress.cpython-314.pyc                         5033
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\question_analysis.cpython-314.pyc               13382
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\subjects.cpython-314.pyc                         2036
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\syllabus.cpython-314.pyc                         5874
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\syllabus_versions.cpython-314.pyc                3683
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\api\__pycache__\topics.cpython-314.pyc                           1684
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\core\security.py                                                 1255
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\core\__pycache__\security.cpython-314.pyc                        2772
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\database\connection.py                                            790
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\database\__pycache__\connection.cpython-314.pyc                  1832
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\chapter.py                                                1045
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\document.py                                               3070
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\document_processing_run.py                                1673
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\document_region.py                                        1864
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\document_visual_asset.py                                  1308
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\exam_year.py                                               648
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\extracted_question.py                                     1280
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\learning_content.py                                       1237
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\learning_example.py                                       1066
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\learning_resource.py                                      1083
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\practice_question.py                                      1371
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\student.py                                                1126
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\student_progress.py                                       1351
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\subject.py                                                 828
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\subtopic.py                                                953
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\syllabus_version.py                                       1802
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\topic.py                                                   945
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\chapter.cpython-314.pyc                       1746
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\document.cpython-314.pyc                      4521
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\document_processing_run.cpython-314.pyc       2909
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\document_region.cpython-314.pyc               3081
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\document_visual_asset.cpython-314.pyc         2520
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\exam_year.cpython-314.pyc                     1396
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\extracted_question.cpython-314.pyc            2393
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\learning_content.cpython-314.pyc              2044
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\learning_example.cpython-314.pyc              1956
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\learning_resource.cpython-314.pyc             1992
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\practice_question.cpython-314.pyc             2304
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\student.cpython-314.pyc                       2164
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\student_progress.cpython-314.pyc              2399
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\subject.cpython-314.pyc                       1640
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\subtopic.cpython-314.pyc                      1714
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\syllabus_version.cpython-314.pyc              2783
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\models\__pycache__\topic.cpython-314.pyc                         1702
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\chapter.py                                                260
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\document.py                                               574
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\exam_year.py                                              343
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\extracted_question.py                                     797
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\learning.py                                              1882
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\progress.py                                               980
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\student.py                                                659
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\subject.py                                                260
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\syllabus.py                                              1182
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\syllabus_version.py                                       814
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\topic.py                                                  247
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\chapter.cpython-314.pyc                       996
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\document.cpython-314.pyc                     1783
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\exam_year.cpython-314.pyc                    1487
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\extracted_question.cpython-314.pyc           2173
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\learning.cpython-314.pyc                     5861
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\progress.cpython-314.pyc                     2263
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\student.cpython-314.pyc                      2529
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\subject.cpython-314.pyc                      1021
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\syllabus.cpython-314.pyc                     3382
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\syllabus_version.cpython-314.pyc             2211
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\schemas\__pycache__\topic.cpython-314.pyc                         978
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\services\document_extractor.py                                   3800
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\services\document_region_extractor.py                            5336
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\services\question_extractor.py                                  14412
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\services\visual_asset_service.py                                 3302
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\services\__pycache__\document_extractor.cpython-314.pyc          6203
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\services\__pycache__\document_region_extractor.cpython-314.pyc   8466
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\services\__pycache__\question_extractor.cpython-314.pyc         12839
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\services\__pycache__\visual_asset_service.cpython-314.pyc        4348
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\app\__pycache__\main.cpython-314.pyc                                 3916
+
+
+
+
+===== BACKEND SCRIPTS =====
+
+FullName                                                                                                                       Length LastWriteTime     
+--------                                                                                                                       ------ -------------     
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\audit_all_documents.py                                                    1550 03-Dec-26 16:26:43
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\audit_document_hashes.py                                                  1941 05-Dec-26 18:19:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\audit_document_pipeline.py                                                2941 03-Dec-26 13:55:22
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\audit_document_schema.py                                                  2849 05-Dec-26 17:54:33
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\backfill_document_hashes.py                                               2341 05-Dec-26 18:19:44
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\build_question_table_data.py                                              2986 03-Dec-26 15:44:25
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\build_question_v210_migration_preview.py                                  4426 03-Dec-26 16:20:32
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\build_question_v24.py                                                     2116 03-Dec-26 15:40:09
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\build_question_v25.py                                                     1907 03-Dec-26 15:44:58
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\build_question_v26.py                                                     4135 03-Dec-26 16:06:07
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\build_question_v27.py                                                     4167 03-Dec-26 16:15:56
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\build_question_v28_audit.py                                               5037 03-Dec-26 16:17:54
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\create_page10_preview.py                                                   549 03-Dec-26 16:13:00
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\create_v27_builder.py                                                     1178 03-Dec-26 16:15:55
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\crop_question_tables.py                                                   1568 03-Dec-26 15:42:08
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\crop_remaining_diagrams.py                                                1581 03-Dec-26 15:46:32
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\fix_processing_run_foreign_keys.py                                        2372 05-Dec-26 18:13:02
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\get_document_pages_endpoint.txt                                            939 05-Dec-26 18:25:44
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\implement_processing_run_models.py                                        4803 05-Dec-26 18:08:47
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\insert_test_practice_question.py                                          1536 02-Dec-26 14:03:09
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_all_document_metadata.py                                           721 03-Dec-26 16:27:40
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_existing_questions_v29.py                                         1267 03-Dec-26 16:18:40
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_mcq_source.py                                                      717 03-Dec-26 15:32:57
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_page9_regions.py                                                   703 03-Dec-26 16:14:49
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_question_relationships_v29.py                                     1009 03-Dec-26 16:19:10
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_question_v22.py                                                    737 03-Dec-26 15:30:53
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_region_691.py                                                      601 03-Dec-26 16:13:54
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_region_model.py                                                    298 03-Dec-26 16:14:18
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_table_regions.py                                                  1184 03-Dec-26 15:41:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_v24_tables.py                                                      519 03-Dec-26 15:40:30
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_v26_builder.py                                                     600 03-Dec-26 16:15:27
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_v26_pending.py                                                     651 03-Dec-26 16:07:06
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_v26_q8.py                                                          656 03-Dec-26 16:08:11
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_v26_q9.py                                                          409 03-Dec-26 16:08:43
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\inspect_v28_schema.py                                                      795 03-Dec-26 16:19:52
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\install_document_pipeline.py                                             13405 03-Dec-26 13:59:27
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\list_mathematics_subtopics.py                                             1487 02-Dec-26 14:13:28
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\patch_processing_run_migration.py                                         3520 05-Dec-26 18:14:09
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\preview_question_extraction.py                                            4454 05-Dec-26 18:38:15
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\preview_question_extraction_v2.py                                         9276 03-Dec-26 15:25:59
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\preview_question_extraction_v21.py                                        9791 03-Dec-26 15:28:10
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\preview_question_extraction_v22.py                                        8632 03-Dec-26 15:30:05
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\preview_question_extraction_v23.py                                        4173 03-Dec-26 15:37:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v210_migration_preview.json                            394 03-Dec-26 16:20:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v21_document_5_preview.json                          10557 03-Dec-26 15:28:13
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v22_document_5_preview.json                          33854 03-Dec-26 15:30:08
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v23_document_5_preview.json                          31570 03-Dec-26 15:37:39
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v24_document_5_metadata.json                           174 03-Dec-26 15:40:11
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v24_document_5_preview.json                          31188 03-Dec-26 15:40:11
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v25_document_5_preview.json                          33925 03-Dec-26 15:45:01
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v26_document_5_preview.json                          39904 03-Dec-26 16:06:11
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v27_document_5_preview.json                          39904 03-Dec-26 16:16:04
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v28_audit.json                                       34746 03-Dec-26 16:18:02
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v28_audit.md                                         18989 03-Dec-26 16:18:02
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v2_document_5_preview.json                           37727 03-Dec-26 15:26:04
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v2_document_7_preview.json                           36116 05-Dec-26 18:48:32
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_table_data_v1.json                                               2627 03-Dec-26 15:44:27
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\reprocess_document_regions.py                                             2453 03-Dec-26 15:13:44
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\seed_banking.py                                                           8713 02-Dec-26 13:25:44
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\seed_gst.py                                                               9626 02-Dec-26 13:22:20
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\seed_linear_inequation.py                                                 8480 02-Dec-26 13:32:10
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\seed_mathematics_2027.py                                                 25997 02-Dec-26 13:46:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\seed_mathematics_2027_content.py                                          7884 02-Dec-26 14:18:33
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\seed_physics_2027_content.py                                              7803 02-Dec-26 14:55:28
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\seed_physics_2027_subtopics.py                                           13632 02-Dec-26 14:52:45
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\seed_shares.py                                                            9393 02-Dec-26 13:30:18
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\shorten_processing_constraint_names.py                                    1321 05-Dec-26 18:17:13
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\validate_question_v23.py                                                   994 03-Dec-26 15:38:14
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\validate_v27_deep.py                                                      2167 03-Dec-26 16:17:05
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\validate_v27_preview.py                                                    928 03-Dec-26 16:16:09
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\verify_document_duplicates.py                                             1325 03-Dec-26 16:28:11
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\verify_document_hashes.py                                                  705 05-Dec-26 18:19:52
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\verify_processing_runs.py                                                 1948 05-Dec-26 18:18:45
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\diagram_previews\region_504_page_2.png                                   51333 03-Dec-26 15:46:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\diagram_previews\region_529_page_3.png                                   55211 03-Dec-26 15:46:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\diagram_previews\region_584_page_5.png                                   82489 03-Dec-26 15:46:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\diagram_previews\region_619_page_6.png                                   75748 03-Dec-26 15:46:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\diagram_previews\region_640_page_7.png                                   68668 03-Dec-26 15:46:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\diagram_previews\region_669_page_8.png                                   76276 03-Dec-26 15:46:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\diagram_previews\region_691_page_9.png                                  140833 03-Dec-26 15:46:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\diagram_previews\region_763_page_11.png                                  70706 03-Dec-26 15:46:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\audit_all_mathematics_2027.py                            6538 02-Dec-26 14:42:32
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_01_gst.json                                       14399 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_02_banking.json                                   10572 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_03_shares.json                                    13623 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_04_linear_inequations.json                         6581 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_05_quadratic_equations.json                        9845 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_06_ratio_proportion.json                           9388 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_07_factorisation.json                              9533 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_08_matrices.json                                  12970 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_09_ap_gp.json                                      8991 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_10_similarity.json                                11307 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_11_loci_circles_constructions.json                31315 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_12_mensuration_trigonometry_heights.json          28835 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_13_statistics_probability.json                    32899 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\batch_14_coordinate_geometry.json                       17785 02-Dec-26 14:42:34
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\build_batch_11.py                                       18302 02-Dec-26 14:35:24
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\build_batch_12.py                                       14706 02-Dec-26 14:37:01
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\build_batch_13.py                                       14993 02-Dec-26 14:38:40
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\build_batch_14.py                                        8473 02-Dec-26 14:39:54
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\__pycache__\audit_all_mathematics_2027.cpython-314.pyc   8584 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\__pycache__\build_batch_11.cpython-314.pyc              22792 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\__pycache__\build_batch_12.cpython-314.pyc              18392 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\__pycache__\build_batch_13.cpython-314.pyc              19883 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\__pycache__\build_batch_14.cpython-314.pyc              11806 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\model_backups\document.py                                                 1832 03-Dec-26 14:01:28
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\model_backups\document_region.py                                          1658 03-Dec-26 14:52:52
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\model_backups\document_visual_asset.py                                    1101 03-Dec-26 14:48:24
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\model_backups\env.py                                                      2063 05-Dec-26 18:05:10
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\model_backups\extracted_question.py                                       1056 03-Dec-26 14:27:41
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\model_backups\__pycache__\document.cpython-314.pyc                        3666 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\model_backups\__pycache__\document_region.cpython-314.pyc                 2860 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\model_backups\__pycache__\document_visual_asset.cpython-314.pyc           2302 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\model_backups\__pycache__\env.cpython-314.pyc                             3321 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\model_backups\__pycache__\extracted_question.cpython-314.pyc              2176 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\page_context_previews\page_0010_zoom.png                                349961 03-Dec-26 16:13:03
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\table_previews\region_764_page_7.png                                     59761 03-Dec-26 15:42:10
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\table_previews\region_765_page_8.png                                     59948 03-Dec-26 15:42:10
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\table_previews\region_766_page_10.png                                    51000 03-Dec-26 15:42:10
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\table_previews\region_767_page_11.png                                    76978 03-Dec-26 15:42:10
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\audit_all_documents.cpython-314.pyc                           2770 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\audit_document_hashes.cpython-314.pyc                         4027 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\audit_document_pipeline.cpython-314.pyc                       5275 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\audit_document_schema.cpython-314.pyc                         4458 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\backfill_document_hashes.cpython-314.pyc                      3703 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\build_question_table_data.cpython-314.pyc                     2746 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\build_question_v210_migration_preview.cpython-314.pyc         6769 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\build_question_v24.cpython-314.pyc                            3405 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\build_question_v25.cpython-314.pyc                            2702 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\build_question_v26.cpython-314.pyc                            5342 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\build_question_v27.cpython-314.pyc                            5342 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\build_question_v28_audit.cpython-314.pyc                      7126 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\create_page10_preview.cpython-314.pyc                         1202 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\create_v27_builder.cpython-314.pyc                            1636 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\crop_question_tables.cpython-314.pyc                          2843 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\crop_remaining_diagrams.cpython-314.pyc                       2955 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\fix_processing_run_foreign_keys.cpython-314.pyc               2739 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\implement_processing_run_models.cpython-314.pyc               5546 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\insert_test_practice_question.cpython-314.pyc                 2218 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_all_document_metadata.cpython-314.pyc                 1628 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_existing_questions_v29.cpython-314.pyc                2263 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_mcq_source.cpython-314.pyc                            1543 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_page9_regions.cpython-314.pyc                         1693 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_question_relationships_v29.cpython-314.pyc            1922 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_question_v22.cpython-314.pyc                          1562 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_region_691.cpython-314.pyc                            1325 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_region_model.cpython-314.pyc                           784 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_table_regions.cpython-314.pyc                         1990 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_v24_tables.cpython-314.pyc                             982 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_v26_builder.cpython-314.pyc                           1485 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_v26_pending.cpython-314.pyc                           1326 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_v26_q8.cpython-314.pyc                                1373 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_v26_q9.cpython-314.pyc                                 987 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\inspect_v28_schema.cpython-314.pyc                            1549 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\install_document_pipeline.cpython-314.pyc                    15502 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\list_mathematics_subtopics.cpython-314.pyc                    2607 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\patch_processing_run_migration.cpython-314.pyc                3876 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\preview_question_extraction.cpython-314.pyc                   6801 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\preview_question_extraction_v2.cpython-314.pyc               11080 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\preview_question_extraction_v21.cpython-314.pyc              12374 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\preview_question_extraction_v22.cpython-314.pyc              10981 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\preview_question_extraction_v23.cpython-314.pyc               7375 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\reprocess_document_regions.cpython-314.pyc                    3845 03-Dec-26 15:13:45
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\run_gst_temp.cpython-314.pyc                                  1660 02-Dec-26 13:22:44
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\seed_banking.cpython-314.pyc                                  9286 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\seed_gst.cpython-314.pyc                                      9969 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\seed_linear_inequation.cpython-314.pyc                        9187 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\seed_mathematics_2027.cpython-314.pyc                        26009 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\seed_mathematics_2027_content.cpython-314.pyc                10974 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\seed_physics_2027_content.cpython-314.pyc                    11329 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\seed_physics_2027_subtopics.cpython-314.pyc                  15769 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\seed_shares.cpython-314.pyc                                   9934 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\shorten_processing_constraint_names.cpython-314.pyc           1886 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\validate_question_v23.cpython-314.pyc                         1978 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\validate_v27_deep.cpython-314.pyc                             4105 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\validate_v27_preview.cpython-314.pyc                          2069 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\verify_document_duplicates.cpython-314.pyc                    2116 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\verify_document_hashes.cpython-314.pyc                        1650 05-Dec-26 18:38:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\__pycache__\verify_processing_runs.cpython-314.pyc                        2875 05-Dec-26 18:38:21
+
+
+
+
+===== BACKEND MIGRATIONS =====
+
+FullName                                                                                                                                          Length
+--------                                                                                                                                          ------
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\env.py                                                                                    2199
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\env.py.backup                                                                             1823
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\README                                                                                      38
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\script.py.mako                                                                             704
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\18c62d822c20_add_learning_content_tables.py                                       777
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\19a21d650ade_add_document_processing_runs.py                                     8684
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\6bd1df8a4c75_connect_chapters_to_syllabus_versions.py                            2998
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\6f3d9a2c1b84_add_active_question_run_id.py                                       1951
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\7b73aa4ae729_add_subtopics_table.py                                              1877
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\b47c25b88c19_add_subtopics_table.py                                               769
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\d0b00221af9c_baseline_existing_database.py                                        754
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\__pycache__\18c62d822c20_add_learning_content_tables.cpython-314.pyc             1813
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\__pycache__\19a21d650ade_add_document_processing_runs.cpython-314.pyc           11144
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\__pycache__\6bd1df8a4c75_connect_chapters_to_syllabus_versions.cpython-314.pyc   4358
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\__pycache__\6f3d9a2c1b84_add_active_question_run_id.cpython-314.pyc              3231
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\__pycache__\7b73aa4ae729_add_subtopics_table.cpython-314.pyc                     3854
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\__pycache__\b47c25b88c19_add_subtopics_table.cpython-314.pyc                     1797
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\__pycache__\d0b00221af9c_baseline_existing_database.cpython-314.pyc              1784
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\versions\__pycache__\e5c62753c874_add_document_processing_runs.cpython-314.pyc            8576
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\__pycache__\env.cpython-314.pyc                                                           3391
+
+
+
+
+===== FRONTEND SOURCE FILES =====
+
+FullName                                                                                Length
+--------                                                                                ------
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\App.css                               2891
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\App.tsx                               1654
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\App.tsx.bak                           1352
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\auth.css                              1696
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\Dashboard.tsx                        22193
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\index.css                            37194
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\main.tsx                               235
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\assets\hero.png                      13057
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\assets\react.svg                      4126
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\assets\vite.svg                       8709
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\components\ProtectedRoute.tsx          479
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\components\SyllabusExplorer.css      29609
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\components\SyllabusExplorer.css.bak  27853
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\components\SyllabusExplorer.tsx      24026
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\components\SyllabusExplorer.tsx.bak  22598
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\context\AuthContext.tsx               2297
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\pages\Login.tsx                       2055
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\pages\Register.tsx                    2353
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\pages\SyllabusExplorer.css            6980
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\pages\SyllabusExplorer.tsx           13744
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\pages\TopicLearning.css              20109
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\pages\TopicLearning.tsx              27337
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\pages\TopicLearning.tsx.bak          21550
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\services\api.ts                        392
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\services\learningService.ts           2818
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\services\subjectService.ts             534
+C:\Users\admin\Downloads\ICSE-ExamMate\frontend\src\services\syllabusService.ts            749
+
+
+
+
+===== TEMPORARY AND GENERATED FILES =====
+
+FullName                                                                                               Length LastWriteTime     
+--------                                                                                               ------ -------------     
+C:\Users\admin\Downloads\ICSE-ExamMate\PROJECT_CLEANUP_AUDIT.txt                                        46776 05-Dec-26 19:11:11
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\migrations\env.py.backup                                  1823 02-Dec-26 12:38:01
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\audit_all_documents.py                            1550 03-Dec-26 16:26:43
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\audit_document_hashes.py                          1941 05-Dec-26 18:19:21
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\audit_document_pipeline.py                        2941 03-Dec-26 13:55:22
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\audit_document_schema.py                          2849 05-Dec-26 17:54:33
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\build_question_v210_migration_preview.py          4426 03-Dec-26 16:20:32
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\build_question_v28_audit.py                       5037 03-Dec-26 16:17:54
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\create_page10_preview.py                           549 03-Dec-26 16:13:00
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\insert_test_practice_question.py                  1536 02-Dec-26 14:03:09
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\preview_question_extraction.py                    4454 05-Dec-26 18:38:15
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\preview_question_extraction_v2.py                 9276 03-Dec-26 15:25:59
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\preview_question_extraction_v21.py                9791 03-Dec-26 15:28:10
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\preview_question_extraction_v22.py                8632 03-Dec-26 15:30:05
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\preview_question_extraction_v23.py                4173 03-Dec-26 15:37:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v210_migration_preview.json    394 03-Dec-26 16:20:35
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v21_document_5_preview.json  10557 03-Dec-26 15:28:13
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v22_document_5_preview.json  33854 03-Dec-26 15:30:08
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v23_document_5_preview.json  31570 03-Dec-26 15:37:39
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v24_document_5_preview.json  31188 03-Dec-26 15:40:11
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v25_document_5_preview.json  33925 03-Dec-26 15:45:01
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v26_document_5_preview.json  39904 03-Dec-26 16:06:11
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v27_document_5_preview.json  39904 03-Dec-26 16:16:04
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v28_audit.json               34746 03-Dec-26 16:18:02
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v28_audit.md                 18989 03-Dec-26 16:18:02
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v2_document_5_preview.json   37727 03-Dec-26 15:26:04
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\question_extraction_v2_document_7_preview.json   36116 05-Dec-26 18:48:32
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\validate_v27_preview.py                            928 03-Dec-26 16:16:09
+C:\Users\admin\Downloads\ICSE-ExamMate\backend\scripts\mathematics_2027\audit_all_mathematics_2027.py    6538 02-Dec-26 14:42:32
+
+
+

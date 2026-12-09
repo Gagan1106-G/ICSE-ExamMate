@@ -1,0 +1,300 @@
+{
+  "examples": [
+    {
+      "topic_id": 7,
+      "subtopic_id": 20,
+      "title": "Finding a remainder using the remainder theorem",
+      "question": "Find the remainder when f(x) = x² + 3x + 2 is divided by x − 1.",
+      "solution": "By the remainder theorem, the remainder is f(1). f(1) = 1 + 3 + 2 = 6. Therefore, the remainder is 6.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 20,
+      "title": "Finding an unknown coefficient using the remainder theorem",
+      "question": "If f(x) = x² + kx + 6 leaves a remainder of 10 when divided by x − 2, find k.",
+      "solution": "By the remainder theorem, f(2) = 10. Thus 4 + 2k + 6 = 10. Therefore 2k = 0 and k = 0.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 21,
+      "title": "Checking a factor using the factor theorem",
+      "question": "Check whether x − 2 is a factor of f(x) = x² − 5x + 6.",
+      "solution": "By the factor theorem, x − 2 is a factor if f(2) = 0. f(2) = 4 − 10 + 6 = 0. Therefore x − 2 is a factor.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 21,
+      "title": "Finding an unknown coefficient using the factor theorem",
+      "question": "If x + 1 is a factor of f(x) = x² + kx − 6, find k.",
+      "solution": "By the factor theorem, f(−1) = 0. Therefore 1 − k − 6 = 0. Hence −k = 5 and k = −5.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 22,
+      "title": "Factorising a quadratic polynomial",
+      "question": "Factorise x² + 7x + 12.",
+      "solution": "Find two numbers whose product is 12 and sum is 7. The numbers are 3 and 4. Therefore x² + 7x + 12 = (x + 3)(x + 4).",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 22,
+      "title": "Factorising by grouping",
+      "question": "Factorise 2x² + 7x + 3.",
+      "solution": "Split the middle term: 2x² + 6x + x + 3. Group terms: 2x(x + 3) + 1(x + 3). Therefore the factorisation is (2x + 1)(x + 3).",
+      "difficulty": "medium",
+      "display_order": 2
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 7,
+      "subtopic_id": 20,
+      "question": "According to the remainder theorem, the remainder when f(x) is divided by x − a is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "f(−a)",
+        "B": "f(a)",
+        "C": "−f(a)",
+        "D": "f(0)"
+      },
+      "correct_answer": "B",
+      "explanation": "The remainder theorem states that the remainder is obtained by substituting x = a into the polynomial.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 20,
+      "question": "Find the remainder when x² + 2x + 3 is divided by x − 1.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "correct_answer": "C",
+      "explanation": "Substitute x = 1: f(1) = 1 + 2 + 3 = 6.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 20,
+      "question": "Find the remainder when 2x² − 3x + 4 is divided by x + 2.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10",
+        "B": "12",
+        "C": "14",
+        "D": "18"
+      },
+      "correct_answer": "D",
+      "explanation": "Substitute x = −2: f(−2) = 2(4) + 6 + 4 = 18.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 20,
+      "question": "If f(x) = x² + kx + 2 leaves a remainder of 8 when divided by x − 2, find k.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_answer": "B",
+      "explanation": "f(2) = 8 gives 4 + 2k + 2 = 8. Hence 2k = 2 and k = 1. The correct option is B.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 20,
+      "question": "Find the remainder when x³ − 2x + 5 is divided by x + 1.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "correct_answer": "C",
+      "explanation": "Substitute x = −1: f(−1) = −1 + 2 + 5 = 6.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 21,
+      "question": "According to the factor theorem, x − a is a factor of f(x) when:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "f(a) = 0",
+        "B": "f(a) = 1",
+        "C": "f(−a) = 1",
+        "D": "f(0) = a"
+      },
+      "correct_answer": "A",
+      "explanation": "The factor theorem states that x − a is a factor if and only if f(a) = 0.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 21,
+      "question": "Is x − 3 a factor of x² − 5x + 6?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Yes, because f(3) = 0",
+        "B": "No, because f(3) = 1",
+        "C": "Yes, because f(3) = 3",
+        "D": "No, because f(3) = 6"
+      },
+      "correct_answer": "A",
+      "explanation": "f(3) = 9 − 15 + 6 = 0. Therefore x − 3 is a factor.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 21,
+      "question": "If x + 2 is a factor of x² + kx − 6, find k.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "−1",
+        "B": "−2",
+        "C": "1",
+        "D": "2"
+      },
+      "correct_answer": "A",
+      "explanation": "Set f(−2) = 0: 4 − 2k − 6 = 0. Thus −2k = 2 and k = −1. The correct option is A.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 21,
+      "question": "Which of the following is a factor of x² − 9?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x − 2",
+        "B": "x + 2",
+        "C": "x − 3",
+        "D": "x + 4"
+      },
+      "correct_answer": "C",
+      "explanation": "x² − 9 = (x − 3)(x + 3), so x − 3 is a factor.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 21,
+      "question": "If x − 1 is a factor of x² + kx − 2, what is k?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "−1",
+        "B": "0",
+        "C": "1",
+        "D": "2"
+      },
+      "correct_answer": "C",
+      "explanation": "Set f(1) = 0: 1 + k − 2 = 0. Therefore k = 1.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 22,
+      "question": "Factorise x² + 5x + 6.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "(x + 1)(x + 6)",
+        "B": "(x + 2)(x + 3)",
+        "C": "(x − 2)(x − 3)",
+        "D": "(x + 2)(x − 3)"
+      },
+      "correct_answer": "B",
+      "explanation": "The numbers 2 and 3 have product 6 and sum 5. Therefore the factors are (x + 2)(x + 3).",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 22,
+      "question": "Factorise x² − 16.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "(x − 4)(x + 4)",
+        "B": "(x − 8)(x + 2)",
+        "C": "(x − 4)²",
+        "D": "(x + 4)²"
+      },
+      "correct_answer": "A",
+      "explanation": "Using the difference of two squares, x² − 16 = (x − 4)(x + 4).",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 22,
+      "question": "Factorise 2x² + 5x + 2.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "(2x + 1)(x + 2)",
+        "B": "(2x + 2)(x + 1)",
+        "C": "(2x − 1)(x − 2)",
+        "D": "(x + 1)(x + 2)"
+      },
+      "correct_answer": "A",
+      "explanation": "Expand (2x + 1)(x + 2): 2x² + 5x + 2. Therefore this is the correct factorisation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 22,
+      "question": "Factorise 3x² − 12x.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "3x(x − 4)",
+        "B": "3(x − 4)",
+        "C": "x(3x + 4)",
+        "D": "3x(x + 4)"
+      },
+      "correct_answer": "A",
+      "explanation": "Take 3x common: 3x² − 12x = 3x(x − 4).",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 7,
+      "subtopic_id": 22,
+      "question": "Factorise 6x² + 11x + 3.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "(3x + 1)(2x + 3)",
+        "B": "(3x + 3)(2x + 1)",
+        "C": "(6x + 1)(x + 3)",
+        "D": "(2x + 1)(3x + 1)"
+      },
+      "correct_answer": "A",
+      "explanation": "Expand (3x + 1)(2x + 3): 6x² + 9x + 2x + 3 = 6x² + 11x + 3.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "examples": [
+    {
+      "topic_id": 10,
+      "subtopic_id": 30,
+      "title": "Finding a scale factor",
+      "question": "Two similar triangles have corresponding sides 4 cm and 8 cm. Find the scale factor from the smaller triangle to the larger triangle.",
+      "solution": "Scale factor = corresponding side of larger triangle / corresponding side of smaller triangle = 8/4 = 2.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 30,
+      "title": "Finding a missing corresponding side",
+      "question": "Triangle ABC is similar to triangle PQR. If AB = 6 cm, PQ = 9 cm and BC = 8 cm, find QR.",
+      "solution": "The scale factor from ABC to PQR is 9/6 = 3/2. Therefore QR = 8 × 3/2 = 12 cm.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 31,
+      "title": "Applying the basic proportionality theorem",
+      "question": "In triangle ABC, D lies on AB and E lies on AC, with DE parallel to BC. If AD = 3 cm, DB = 2 cm and AE = 4.5 cm, find EC.",
+      "solution": "By the basic proportionality theorem, AD/DB = AE/EC. Thus 3/2 = 4.5/EC. Therefore EC = 3 cm.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 31,
+      "title": "Using the converse of the basic proportionality theorem",
+      "question": "In triangle ABC, D lies on AB and E lies on AC. If AD = 4 cm, DB = 6 cm, AE = 6 cm and EC = 9 cm, determine whether DE is parallel to BC.",
+      "solution": "AD/DB = 4/6 = 2/3 and AE/EC = 6/9 = 2/3. Since the ratios are equal, by the converse of the basic proportionality theorem, DE is parallel to BC.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 32,
+      "title": "Finding the ratio of areas",
+      "question": "Two similar triangles have corresponding sides in the ratio 2:3. Find the ratio of their areas.",
+      "solution": "The ratio of areas of similar triangles is the square of the ratio of corresponding sides. Therefore, area ratio = 2²:3² = 4:9.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 32,
+      "title": "Finding the area of a similar triangle",
+      "question": "Two similar triangles have corresponding sides in the ratio 3:5. If the area of the smaller triangle is 27 cm², find the area of the larger triangle.",
+      "solution": "Area ratio = 3²:5² = 9:25. Therefore 27 / larger area = 9/25. Larger area = 27 × 25/9 = 75 cm².",
+      "difficulty": "medium",
+      "display_order": 2
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 10,
+      "subtopic_id": 30,
+      "question": "If two triangles are similar, their corresponding angles are:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Always supplementary",
+        "B": "Equal",
+        "C": "Always complementary",
+        "D": "Unequal"
+      },
+      "correct_answer": "B",
+      "explanation": "Similar triangles have equal corresponding angles and proportional corresponding sides.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 30,
+      "question": "Two triangles have corresponding sides in the ratio 3:4. What is the ratio of their perimeters?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "9:16",
+        "B": "3:4",
+        "C": "4:3",
+        "D": "6:8"
+      },
+      "correct_answer": "B",
+      "explanation": "The ratio of the perimeters of similar triangles is equal to the ratio of their corresponding sides, which is 3:4.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 30,
+      "question": "Triangle ABC is similar to triangle PQR. If AB = 5 cm, PQ = 10 cm and BC = 7 cm, find QR.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10 cm",
+        "B": "12 cm",
+        "C": "14 cm",
+        "D": "15 cm"
+      },
+      "correct_answer": "C",
+      "explanation": "The scale factor is 10/5 = 2. Therefore QR = 7 × 2 = 14 cm.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 30,
+      "question": "Which condition is sufficient to establish similarity of two triangles by the AA criterion?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Two pairs of corresponding angles are equal",
+        "B": "One pair of sides is equal",
+        "C": "All sides are equal",
+        "D": "The perimeters are equal"
+      },
+      "correct_answer": "A",
+      "explanation": "If two pairs of corresponding angles are equal, the third pair is also equal, so the triangles are similar by AA.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 30,
+      "question": "Two similar triangles have corresponding sides 6 cm and 15 cm. If another side of the smaller triangle is 8 cm, find its corresponding side in the larger triangle.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "16 cm",
+        "B": "18 cm",
+        "C": "20 cm",
+        "D": "24 cm"
+      },
+      "correct_answer": "C",
+      "explanation": "The scale factor is 15/6 = 2.5. The corresponding side is 8 × 2.5 = 20 cm.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 31,
+      "question": "The basic proportionality theorem is also known as:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Pythagoras theorem",
+        "B": "Thales theorem",
+        "C": "Remainder theorem",
+        "D": "Midpoint theorem"
+      },
+      "correct_answer": "B",
+      "explanation": "The basic proportionality theorem is commonly known as Thales theorem.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 31,
+      "question": "In triangle ABC, DE is parallel to BC, with D on AB and E on AC. Which relation is correct?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "AD/DB = AE/EC",
+        "B": "AD/AB = EC/AC",
+        "C": "AD/DB = AC/AE",
+        "D": "AB/DB = AC/EC"
+      },
+      "correct_answer": "A",
+      "explanation": "By the basic proportionality theorem, a line parallel to one side of a triangle divides the other two sides in the same ratio.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 31,
+      "question": "In triangle ABC, DE is parallel to BC. If AD = 2 cm, DB = 3 cm and AE = 4 cm, find EC.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5 cm",
+        "B": "6 cm",
+        "C": "7 cm",
+        "D": "8 cm"
+      },
+      "correct_answer": "B",
+      "explanation": "AD/DB = AE/EC gives 2/3 = 4/EC. Hence EC = 6 cm.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 31,
+      "question": "In triangle ABC, D and E lie on AB and AC respectively. If AD = 3, DB = 6, AE = 4 and EC = 8, what can be concluded?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "DE is perpendicular to BC",
+        "B": "DE is equal to BC",
+        "C": "DE is parallel to BC",
+        "D": "No conclusion is possible"
+      },
+      "correct_answer": "C",
+      "explanation": "AD/DB = 3/6 = 1/2 and AE/EC = 4/8 = 1/2. By the converse of the basic proportionality theorem, DE is parallel to BC.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 31,
+      "question": "In triangle ABC, DE is parallel to BC. If AD = 4 cm, AB = 10 cm and AC = 15 cm, find AE.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5 cm",
+        "B": "6 cm",
+        "C": "7 cm",
+        "D": "8 cm"
+      },
+      "correct_answer": "B",
+      "explanation": "Since DE is parallel to BC, AD/AB = AE/AC. Thus 4/10 = AE/15, giving AE = 6 cm.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 32,
+      "question": "If the ratio of corresponding sides of two similar triangles is 2:5, what is the ratio of their areas?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2:5",
+        "B": "4:25",
+        "C": "5:2",
+        "D": "4:10"
+      },
+      "correct_answer": "B",
+      "explanation": "The ratio of areas is the square of the ratio of corresponding sides: 2²:5² = 4:25.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 32,
+      "question": "The areas of two similar triangles are in the ratio 9:16. Find the ratio of their corresponding sides.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "9:16",
+        "B": "3:4",
+        "C": "4:3",
+        "D": "81:256"
+      },
+      "correct_answer": "B",
+      "explanation": "The ratio of corresponding sides is the square root of the area ratio: √9:√16 = 3:4.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 32,
+      "question": "Two similar triangles have corresponding sides in the ratio 4:7. If the area of the smaller triangle is 32 cm², find the area of the larger triangle.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "64 cm²",
+        "B": "72 cm²",
+        "C": "98 cm²",
+        "D": "112 cm²"
+      },
+      "correct_answer": "C",
+      "explanation": "Area ratio = 4²:7² = 16:49. Larger area = 32 × 49/16 = 98 cm².",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 32,
+      "question": "The areas of two similar triangles are 25 cm² and 100 cm². If a corresponding side of the smaller triangle is 6 cm, find the corresponding side of the larger triangle.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "9 cm",
+        "B": "10 cm",
+        "C": "12 cm",
+        "D": "15 cm"
+      },
+      "correct_answer": "C",
+      "explanation": "The area ratio is 25:100 = 1:4. The side ratio is √1:√4 = 1:2. Therefore the larger corresponding side is 6 × 2 = 12 cm.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 10,
+      "subtopic_id": 32,
+      "question": "Two similar triangles have areas in the ratio 16:81. If the perimeter of the smaller triangle is 24 cm, find the perimeter of the larger triangle.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "36 cm",
+        "B": "42 cm",
+        "C": "48 cm",
+        "D": "54 cm"
+      },
+      "correct_answer": "D",
+      "explanation": "The ratio of corresponding sides is √16:√81 = 4:9. Perimeters are in the same ratio. Larger perimeter = 24 × 9/4 = 54 cm.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

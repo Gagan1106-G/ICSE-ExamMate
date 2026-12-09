@@ -1,0 +1,2 @@
+# Optional local semantic retrieval dependency. Not required for normal app startup.
+fastembed==0.9.1

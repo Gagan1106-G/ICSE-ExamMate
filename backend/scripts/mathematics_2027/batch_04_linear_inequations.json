@@ -1,0 +1,202 @@
+{
+  "examples": [
+    {
+      "topic_id": 4,
+      "subtopic_id": 12,
+      "title": "Solving an inequality with a positive coefficient",
+      "question": "Solve 3x + 4 < 16.",
+      "solution": "3x + 4 < 16. Subtract 4 from both sides: 3x < 12. Divide by 3: x < 4.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 12,
+      "title": "Solving an inequality with a negative coefficient",
+      "question": "Solve −2x + 5 ≥ 11.",
+      "solution": "−2x + 5 ≥ 11. Subtract 5: −2x ≥ 6. Divide by −2 and reverse the inequality sign: x ≤ −3.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 13,
+      "title": "Representing a strict inequality on a number line",
+      "question": "Represent x > −2 on a number line and describe the solution set.",
+      "solution": "Mark −2 with an open circle because −2 is not included. Shade to the right because values greater than −2 are required. In interval notation, the solution is (−2, ∞).",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 13,
+      "title": "Representing a compound interval",
+      "question": "Represent −3 ≤ x < 2 on a number line and describe the endpoints.",
+      "solution": "Mark −3 with a closed circle because it is included. Mark 2 with an open circle because it is excluded. Shade the segment between them. The interval is [−3, 2).",
+      "difficulty": "medium",
+      "display_order": 2
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 4,
+      "subtopic_id": 12,
+      "question": "Solve x + 5 > 9.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x > 4",
+        "B": "x < 4",
+        "C": "x > 14",
+        "D": "x < 14"
+      },
+      "correct_answer": "A",
+      "explanation": "Subtract 5 from both sides: x > 9 − 5, so x > 4.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 12,
+      "question": "Solve 4x ≤ 20.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x ≥ 5",
+        "B": "x ≤ 5",
+        "C": "x < 5",
+        "D": "x > 5"
+      },
+      "correct_answer": "B",
+      "explanation": "Divide both sides by positive 4. The inequality sign remains unchanged: x ≤ 5.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 12,
+      "question": "Solve −3x > 12.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x > −4",
+        "B": "x < −4",
+        "C": "x > 4",
+        "D": "x < 4"
+      },
+      "correct_answer": "B",
+      "explanation": "Divide both sides by −3 and reverse the inequality sign. Therefore x < −4.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 12,
+      "question": "Solve 2(x − 3) < x + 1.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x < 7",
+        "B": "x > 7",
+        "C": "x < −7",
+        "D": "x > −7"
+      },
+      "correct_answer": "A",
+      "explanation": "Expand: 2x − 6 < x + 1. Subtract x: x − 6 < 1. Add 6: x < 7. The correct answer is A.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 12,
+      "question": "Solve 5 − 2x ≤ 13.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x ≤ −4",
+        "B": "x ≥ −4",
+        "C": "x ≥ 4",
+        "D": "x ≤ 4"
+      },
+      "correct_answer": "B",
+      "explanation": "Subtract 5: −2x ≤ 8. Divide by −2 and reverse the sign: x ≥ −4.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 13,
+      "question": "Which circle is used at the endpoint when representing x < 3 on a number line?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Closed circle at 3",
+        "B": "Open circle at 3",
+        "C": "Closed circles at 0 and 3",
+        "D": "No endpoint marker"
+      },
+      "correct_answer": "B",
+      "explanation": "The strict inequality x < 3 excludes 3, so an open circle is used.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 13,
+      "question": "In which direction should the number line be shaded for x ≥ 2?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Left of 2",
+        "B": "Right of 2",
+        "C": "Only at 2",
+        "D": "Both directions"
+      },
+      "correct_answer": "B",
+      "explanation": "Values greater than or equal to 2 lie to the right of 2. The endpoint 2 is included.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 13,
+      "question": "Which interval notation represents x > −1?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "[−1, ∞)",
+        "B": "(−1, ∞)",
+        "C": "(−∞, −1)",
+        "D": "(−∞, −1]"
+      },
+      "correct_answer": "B",
+      "explanation": "The value −1 is excluded, so a round bracket is used. All larger values are included, giving (−1, ∞).",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 13,
+      "question": "Which interval represents −2 ≤ x ≤ 5?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "(−2, 5)",
+        "B": "[−2, 5)",
+        "C": "(−2, 5]",
+        "D": "[−2, 5]"
+      },
+      "correct_answer": "D",
+      "explanation": "Both endpoints are included, so both endpoints use square brackets: [−2, 5].",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 4,
+      "subtopic_id": 13,
+      "question": "A solution is represented by an open circle at 4 and shading to the left. Which inequality does it represent?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x ≥ 4",
+        "B": "x ≤ 4",
+        "C": "x < 4",
+        "D": "x > 4"
+      },
+      "correct_answer": "C",
+      "explanation": "Shading to the left means values smaller than 4. The open circle excludes 4, so x < 4.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "examples": [
+    {
+      "topic_id": 8,
+      "subtopic_id": 23,
+      "title": "Finding the order of a matrix",
+      "question": "Find the order of the matrix [[2, 4, 1], [3, 5, 6]].",
+      "solution": "The matrix has 2 rows and 3 columns. Therefore, its order is 2 × 3.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 23,
+      "title": "Identifying elements using row and column positions",
+      "question": "For A = [[1, 4, 7], [2, 5, 8], [3, 6, 9]], find the element a₂₃.",
+      "solution": "The element a₂₃ is in the second row and third column. That element is 8.",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 24,
+      "title": "Identifying a diagonal matrix",
+      "question": "Determine whether [[4, 0], [0, 7]] is a diagonal matrix.",
+      "solution": "A diagonal matrix has all entries outside its main diagonal equal to zero. Both off-diagonal entries are zero, so it is a diagonal matrix.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 24,
+      "title": "Identifying a scalar matrix",
+      "question": "Is [[5, 0], [0, 5]] a scalar matrix? Give a reason.",
+      "solution": "A scalar matrix is a diagonal matrix whose diagonal entries are equal. Both diagonal entries are 5 and the other entries are zero. Therefore, it is a scalar matrix.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 25,
+      "title": "Adding two matrices",
+      "question": "Find A + B if A = [[1, 2], [3, 4]] and B = [[5, 1], [2, 3]].",
+      "solution": "Add corresponding entries: A + B = [[1+5, 2+1], [3+2, 4+3]] = [[6, 3], [5, 7]].",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 25,
+      "title": "Subtracting two matrices",
+      "question": "Find A − B if A = [[8, 6], [5, 9]] and B = [[3, 2], [1, 4]].",
+      "solution": "Subtract corresponding entries: A − B = [[8−3, 6−2], [5−1, 9−4]] = [[5, 4], [4, 5]].",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 26,
+      "title": "Multiplying a matrix by a scalar",
+      "question": "Find 3A if A = [[2, 1], [0, 4]].",
+      "solution": "Multiply every element by 3. Therefore, 3A = [[6, 3], [0, 12]].",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 26,
+      "title": "Multiplying two matrices",
+      "question": "Find AB if A = [[1, 2], [3, 4]] and B = [[2, 0], [1, 3]].",
+      "solution": "Multiply rows of A by columns of B. AB = [[1×2+2×1, 1×0+2×3], [3×2+4×1, 3×0+4×3]] = [[4, 6], [10, 12]].",
+      "difficulty": "medium",
+      "display_order": 2
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 8,
+      "subtopic_id": 23,
+      "question": "What is the order of a matrix with 3 rows and 2 columns?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2 × 3",
+        "B": "3 × 2",
+        "C": "3 × 3",
+        "D": "2 × 2"
+      },
+      "correct_answer": "B",
+      "explanation": "The order is written as number of rows × number of columns. Therefore, it is 3 × 2.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 23,
+      "question": "How many elements are present in a matrix of order 2 × 4?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "4",
+        "D": "2"
+      },
+      "correct_answer": "B",
+      "explanation": "The number of elements is rows × columns = 2 × 4 = 8.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 23,
+      "question": "If A = [[2, 5, 7], [1, 4, 9]], what is a₁₃?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2",
+        "B": "5",
+        "C": "7",
+        "D": "9"
+      },
+      "correct_answer": "C",
+      "explanation": "The element a₁₃ is in row 1 and column 3, which is 7.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 23,
+      "question": "Which matrix has the same order as a 2 × 3 matrix?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "3 × 2",
+        "B": "2 × 3",
+        "C": "3 × 3",
+        "D": "2 × 2"
+      },
+      "correct_answer": "B",
+      "explanation": "Matrices have the same order only when both their row counts and column counts are equal.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 23,
+      "question": "A matrix has 12 elements arranged in 3 rows. How many columns does it have?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "6"
+      },
+      "correct_answer": "C",
+      "explanation": "Number of columns = total elements ÷ rows = 12 ÷ 3 = 4.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 24,
+      "question": "A matrix having only one row is called a:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Column matrix",
+        "B": "Row matrix",
+        "C": "Square matrix",
+        "D": "Zero matrix"
+      },
+      "correct_answer": "B",
+      "explanation": "A row matrix contains exactly one row.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 24,
+      "question": "A square matrix has:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Equal numbers of rows and columns",
+        "B": "Only one row",
+        "C": "Only one column",
+        "D": "All elements equal to zero"
+      },
+      "correct_answer": "A",
+      "explanation": "A square matrix has the same number of rows and columns.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 24,
+      "question": "Which of the following is an identity matrix of order 2?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "[[1, 1], [0, 1]]",
+        "B": "[[0, 0], [0, 0]]",
+        "C": "[[1, 0], [0, 1]]",
+        "D": "[[0, 1], [1, 0]]"
+      },
+      "correct_answer": "C",
+      "explanation": "An identity matrix has 1s on the main diagonal and 0s elsewhere.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 24,
+      "question": "Which statement describes a zero matrix?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Every element is 1",
+        "B": "Every element is 0",
+        "C": "Only diagonal elements are 1",
+        "D": "All rows are different"
+      },
+      "correct_answer": "B",
+      "explanation": "Every entry of a zero matrix is zero.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 24,
+      "question": "Which of these is a scalar matrix?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "[[3, 0], [0, 3]]",
+        "B": "[[3, 1], [0, 3]]",
+        "C": "[[3, 0], [0, 4]]",
+        "D": "[[0, 3], [3, 0]]"
+      },
+      "correct_answer": "A",
+      "explanation": "A scalar matrix is diagonal and has equal diagonal elements.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 25,
+      "question": "Matrices can be added only when they have:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Different orders",
+        "B": "The same order",
+        "C": "The same determinant",
+        "D": "Only two rows"
+      },
+      "correct_answer": "B",
+      "explanation": "Matrix addition requires corresponding entries, so both matrices must have the same order.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 25,
+      "question": "Find [[1, 2], [3, 4]] + [[2, 1], [0, 5]].",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "[[3, 3], [3, 9]]",
+        "B": "[[2, 2], [3, 5]]",
+        "C": "[[3, 1], [3, 9]]",
+        "D": "[[1, 3], [3, 9]]"
+      },
+      "correct_answer": "A",
+      "explanation": "Add corresponding entries: [[1+2, 2+1], [3+0, 4+5]] = [[3, 3], [3, 9]].",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 25,
+      "question": "Find [[7, 5], [6, 8]] − [[2, 1], [3, 4]].",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "[[5, 4], [3, 4]]",
+        "B": "[[9, 6], [9, 12]]",
+        "C": "[[5, 3], [3, 4]]",
+        "D": "[[4, 5], [3, 4]]"
+      },
+      "correct_answer": "A",
+      "explanation": "Subtract corresponding entries: [[7−2, 5−1], [6−3, 8−4]] = [[5, 4], [3, 4]].",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 25,
+      "question": "If A = [[2, 3], [1, 4]], what is 2A?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "[[2, 6], [1, 8]]",
+        "B": "[[4, 6], [2, 8]]",
+        "C": "[[4, 3], [2, 4]]",
+        "D": "[[2, 3], [2, 8]]"
+      },
+      "correct_answer": "B",
+      "explanation": "Multiply every element by 2 to get [[4, 6], [2, 8]].",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 25,
+      "question": "If A + B = [[5, 7], [4, 6]] and A = [[2, 3], [1, 4]], find B.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "[[3, 4], [3, 2]]",
+        "B": "[[7, 10], [5, 10]]",
+        "C": "[[3, 3], [4, 2]]",
+        "D": "[[2, 4], [3, 2]]"
+      },
+      "correct_answer": "A",
+      "explanation": "B = (A + B) − A = [[5−2, 7−3], [4−1, 6−4]] = [[3, 4], [3, 2]].",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 26,
+      "question": "For matrices A of order 2 × 3 and B of order 3 × 4, what is the order of AB?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2 × 4",
+        "B": "3 × 3",
+        "C": "4 × 2",
+        "D": "2 × 3"
+      },
+      "correct_answer": "A",
+      "explanation": "The inner dimensions match (3), and the product has the outer dimensions 2 × 4.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 26,
+      "question": "Find [[1, 2], [0, 1]] × [[2, 0], [3, 1]].",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "[[8, 2], [3, 1]]",
+        "B": "[[5, 2], [3, 1]]",
+        "C": "[[8, 1], [3, 0]]",
+        "D": "[[2, 2], [3, 1]]"
+      },
+      "correct_answer": "A",
+      "explanation": "Multiply rows by columns: first row gives (1×2+2×3, 1×0+2×1) = (8, 2); second row gives (3, 1).",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 26,
+      "question": "If A = [[2, 1], [3, 2]], find the element in row 1, column 2 of 3A.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "6"
+      },
+      "correct_answer": "C",
+      "explanation": "The row 1, column 2 element of A is 1. Multiplying by 3 gives 3.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 26,
+      "question": "If A = [[1, 0], [2, 1]] and B = [[3, 1], [0, 2]], find the element in row 2, column 1 of AB.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "correct_answer": "B",
+      "explanation": "Row 2 of A multiplied by column 1 of B gives 2×3 + 1×0 = 6.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "topic_id": 8,
+      "subtopic_id": 26,
+      "question": "Find AB if A = [[1, 2], [3, 4]] and B = [[0, 1], [2, 3]].",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "[[2, 5], [6, 11]]",
+        "B": "[[4, 7], [8, 15]]",
+        "C": "[[3, 7], [8, 12]]",
+        "D": "[[4, 6], [8, 14]]"
+      },
+      "correct_answer": "B",
+      "explanation": "Multiply rows of A by columns of B. AB = [[1?0+2?2, 1?1+2?3], [3?0+4?2, 3?1+4?3]] = [[4, 7], [8, 15]].",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

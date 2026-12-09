@@ -1,0 +1,2057 @@
+{
+  "board": "ICSE",
+  "schema_version": 1,
+  "syllabus": [
+    {
+      "year": 2027,
+      "subjects": [
+        {
+          "code": "MAT",
+          "name": "Mathematics",
+          "version": 1,
+          "source": {
+            "title": "CISCE ICSE Mathematics Syllabus - Examination Year 2027",
+            "url": "https://cisce.org/wp-content/uploads/2025/02/9.-Mathematics.pdf"
+          },
+          "chapters": [
+            {
+              "number": 1,
+              "title": "Commercial Mathematics",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Goods and Services Tax (GST)",
+                  "description": "Tax computation involving discounts, list price, profit, loss, cost price, SGST, CGST and inverse problems."
+                },
+                {
+                  "number": 2,
+                  "title": "Banking",
+                  "description": "Recurring Deposit Accounts, computation of interest and maturity value."
+                },
+                {
+                  "number": 3,
+                  "title": "Shares and Dividends",
+                  "description": "Face value, market value, dividend, rate of dividend, premium, income and return on investment."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "title": "Algebra",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Linear Inequations",
+                  "description": "Linear inequations in one unknown over natural, whole, integer and real number sets; algebraic solutions, set notation and number-line representation."
+                },
+                {
+                  "number": 2,
+                  "title": "Quadratic Equations",
+                  "description": "Nature of roots using the discriminant, solving by factorisation and formula, and simple word problems."
+                },
+                {
+                  "number": 3,
+                  "title": "Ratio and Proportion",
+                  "description": "Proportion, continued proportion, mean proportion, componendo, dividendo, alternendo, invertendo and direct applications."
+                },
+                {
+                  "number": 4,
+                  "title": "Factorisation of Polynomials",
+                  "description": "Factor Theorem, Remainder Theorem and complete factorisation of polynomials of degree not exceeding three."
+                },
+                {
+                  "number": 5,
+                  "title": "Matrices",
+                  "description": "Order, row and column matrices, compatibility, null and identity matrices, addition, subtraction and multiplication of 2x2 matrices."
+                },
+                {
+                  "number": 6,
+                  "title": "Arithmetic and Geometric Progression",
+                  "description": "Finding the general term, sum of the first n terms and simple applications of AP and GP."
+                },
+                {
+                  "number": 7,
+                  "title": "Coordinate Geometry",
+                  "description": "Reflection of points, section and midpoint formulae, centroid coordinates, slope, equations of straight lines, and conditions for parallel and perpendicular lines."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "title": "Geometry",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Similarity",
+                  "description": "Similar triangles, conditions of similarity, Basic Proportionality Theorem, proportional sides, areas of similar triangles, maps and models."
+                },
+                {
+                  "number": 2,
+                  "title": "Loci",
+                  "description": "Definition and meaning of loci, standard locus theorems and constructions."
+                },
+                {
+                  "number": 3,
+                  "title": "Circles",
+                  "description": "Angle properties, cyclic properties, tangent and secant properties, intersecting chords and alternate segment theorem."
+                },
+                {
+                  "number": 4,
+                  "title": "Constructions",
+                  "description": "Construction of tangents to a circle from an external point; inscribing and circumscribing circles on a triangle and a regular hexagon."
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "title": "Mensuration",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Cylinder, Cone and Sphere",
+                  "description": "Curved and total surface areas and volumes of right circular cylinders, right circular cones and spheres; combinations of solids, cost, inner and outer measurements, melting and recasting. Frustum problems are excluded."
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "title": "Trigonometry",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Trigonometric Identities",
+                  "description": "Using the prescribed trigonometric identities to solve and prove simple algebraic trigonometric expressions."
+                },
+                {
+                  "number": 2,
+                  "title": "Heights and Distances",
+                  "description": "Two-dimensional problems involving angles of elevation and depression using trigonometric tables. Problems involving more than two right-angled triangles are excluded."
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "title": "Statistics",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Measures of Central Tendency",
+                  "description": "Mean, median and mode for raw and arrayed data; mean, median class and modal class for grouped continuous and discontinuous data. Direct, short-cut and step-deviation methods for mean."
+                },
+                {
+                  "number": 2,
+                  "title": "Histograms and Ogives",
+                  "description": "Drawing histograms and less-than ogives, finding mode from a histogram, reading quartiles and median from an ogive, and calculating interquartile range."
+                }
+              ]
+            },
+            {
+              "number": 7,
+              "title": "Probability",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Probability",
+                  "description": "Random experiments, sample spaces, events, definition of probability and simple problems on single events."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "PHY",
+          "name": "Physics",
+          "version": 1,
+          "source": {
+            "title": "CISCE ICSE Physics Syllabus - Examination Year 2027",
+            "url": "https://cisce.org/wp-content/uploads/2025/03/9.-Physics.pdf"
+          },
+          "chapters": [
+            {
+              "number": 1,
+              "title": "Force, Work, Power and Energy",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Turning Forces, Equilibrium and Centre of Gravity",
+                  "description": "Translational and rotational motion, moment or torque of a force, clockwise and anticlockwise moments, principle of moments, conditions for translational and rotational equilibrium, simple numerical problems and qualitative study of centre of gravity."
+                },
+                {
+                  "number": 2,
+                  "title": "Uniform Circular Motion",
+                  "description": "Uniform circular motion as motion at constant speed with acceleration, centripetal and centrifugal forces and their differences."
+                },
+                {
+                  "number": 3,
+                  "title": "Work, Energy and Power",
+                  "description": "Work done by a force, work and displacement, work against gravity, units of work and energy, power, SI and other units, and simple numerical problems."
+                },
+                {
+                  "number": 4,
+                  "title": "Forms and Transformation of Energy",
+                  "description": "Kinetic and potential energy, derivations of translational kinetic energy and gravitational potential energy, rotational and vibrational kinetic energy as simple examples, chemical, mechanical, heat, electrical, nuclear, sound and light energy, and energy transformations."
+                },
+                {
+                  "number": 5,
+                  "title": "Machines",
+                  "description": "Load, effort, mechanical advantage, velocity ratio, input and output work, efficiency and their relationships; single fixed pulley, single movable pulley and block and tackle systems."
+                },
+                {
+                  "number": 6,
+                  "title": "Principle of Conservation of Energy",
+                  "description": "Statement and application of conservation of energy, verification using a freely falling body, conservation of mechanical energy and qualitative application to a simple pendulum."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "title": "Light",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Refraction of Light",
+                  "description": "Refraction through glass blocks and triangular prisms, laws of refraction, refractive index, speed, wavelength and frequency changes, lateral displacement, real and apparent depth, and simple numerical problems."
+                },
+                {
+                  "number": 2,
+                  "title": "Total Internal Reflection",
+                  "description": "Critical angle, conditions for total internal reflection, ray diagrams through triangular prisms, comparison with reflection from a plane mirror and applications."
+                },
+                {
+                  "number": 3,
+                  "title": "Lenses",
+                  "description": "Convex and concave lenses, terminology, principal rays, image formation and characteristics using ray diagrams, magnifying glass, sign convention, lens formula, magnification, power of a lens and simple numerical problems."
+                },
+                {
+                  "number": 4,
+                  "title": "Spectrum and Electromagnetic Spectrum",
+                  "description": "Dispersion of white light through a triangular prism, spectrum, deviation and wavelength dependence, electromagnetic spectrum in order of increasing wavelength, common properties of electromagnetic radiation and uses of infrared and ultraviolet radiation."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "title": "Sound",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Reflection of Sound",
+                  "description": "Reflection of sound waves, echoes, conditions for formation of echoes, simple numerical problems and applications including bats, dolphins, fishermen, medical applications and SONAR."
+                },
+                {
+                  "number": 2,
+                  "title": "Vibrations and Resonance",
+                  "description": "Natural vibrations, damped vibrations, forced vibrations and resonance, with meanings and simple applications."
+                },
+                {
+                  "number": 3,
+                  "title": "Characteristics of Sound",
+                  "description": "Loudness, pitch and quality of sound, their definitions and the factors affecting each characteristic."
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "title": "Electricity and Magnetism",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Electric Current and Electric Charge",
+                  "description": "Electric charge, electric current, quantity of charge, current measurement and their SI units."
+                },
+                {
+                  "number": 2,
+                  "title": "Potential Difference, Resistance and EMF",
+                  "description": "Potential difference, electromotive force, resistance, resistivity or specific resistance, factors affecting resistance, internal resistance and superconductors."
+                },
+                {
+                  "number": 3,
+                  "title": "Ohm's Law and Combination of Resistances",
+                  "description": "Statement and verification of Ohm's law, voltage-current graphs, ohmic and non-ohmic resistors, resistances in series and parallel, simple resistor networks and numerical problems."
+                },
+                {
+                  "number": 4,
+                  "title": "Electrical Power and Energy",
+                  "description": "Electrical power, electrical energy, power ratings of appliances, energy consumption, SI and commercial units, and numerical problems involving electrical appliances."
+                },
+                {
+                  "number": 5,
+                  "title": "Household Circuits",
+                  "description": "Main circuit, live, neutral and earth wires, switches, fuses, MCB, earthing, three-pin plugs and sockets, wire colour coding and household electrical safety precautions."
+                },
+                {
+                  "number": 6,
+                  "title": "Electromagnetism and Electromagnetic Induction",
+                  "description": "Oersted's experiment, magnetic field around a current-carrying conductor and coil, right-hand thumb rule, electromagnets, force on a current-carrying conductor, Fleming's left-hand rule, electromagnetic induction, Fleming's right-hand rule, Lenz's law and comparison of AC and DC."
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "title": "Heat",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Calorimetry and Heat Capacity",
+                  "description": "Heat and temperature, units, thermal capacity, specific heat capacity, relationship between heat capacity and specific heat capacity, method of mixtures, heat loss and heat gain, consequences of the high specific heat capacity of water and numerical problems."
+                },
+                {
+                  "number": 2,
+                  "title": "Change of State",
+                  "description": "Changes of physical state, heating curve for water, melting and solidification, latent heat and physical phenomena involving changes of state."
+                },
+                {
+                  "number": 3,
+                  "title": "Latent Heat of Fusion",
+                  "description": "Specific latent heat of fusion, heat absorbed or released during melting and freezing, SI unit and simple numerical problems involving ice."
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "title": "Modern Physics",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Radioactivity and Nuclear Radiation",
+                  "description": "Basic nuclear structure, atomic number, mass number, spontaneous disintegration, alpha, beta and gamma radiations, their properties, nuclear changes during alpha and beta decay, radioisotopes, uses, harmful effects, background radiation, safety precautions, X-rays and radioactive fallout."
+                },
+                {
+                  "number": 2,
+                  "title": "Nuclear Energy",
+                  "description": "Introduction to nuclear energy, applications and environmental concerns, radioactive waste disposal and necessary nuclear safety measures."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "CHE",
+          "name": "Chemistry",
+          "version": 1,
+          "source": {
+            "title": "CISCE ICSE Chemistry Syllabus - Examination Year 2027",
+            "url": "https://cisce.org/wp-content/uploads/2025/02/11.-Chemistry.pdf"
+          },
+          "chapters": [
+            {
+              "number": 1,
+              "title": "Periodic Properties and Variations of Properties",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Modern Periodic Table",
+                  "description": "Modern Periodic Law, arrangement of elements by atomic number, groups and periods. Study up to period 4 for examination questions, with exposure to the complete table."
+                },
+                {
+                  "number": 2,
+                  "title": "Periodic Trends",
+                  "description": "Definitions and variations across groups and periods of atomic size, metallic character, non-metallic character, ionisation potential, electron affinity and electronegativity."
+                },
+                {
+                  "number": 3,
+                  "title": "Periodicity and Electronic Structure",
+                  "description": "Relationship between periodic properties, nuclear charge and electron shells, with special reference to alkali metals and halogens."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "title": "Chemical Bonding",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Electrovalent Bonding",
+                  "description": "Formation and electron-dot structures of sodium chloride, magnesium chloride and calcium oxide; characteristic properties of electrovalent compounds."
+                },
+                {
+                  "number": 2,
+                  "title": "Covalent Bonding",
+                  "description": "Duplet and octet rule, electron-dot structures, non-polar and polar covalent compounds, and examples including hydrogen, chlorine, oxygen, nitrogen, HCl, NH3, H2O, methane and carbon tetrachloride."
+                },
+                {
+                  "number": 3,
+                  "title": "Coordinate Bonding",
+                  "description": "Definition of coordinate bonding and the role of lone pairs in the formation of hydronium and ammonium ions, supported by electron-dot diagrams."
+                },
+                {
+                  "number": 4,
+                  "title": "Properties and Comparison of Compounds",
+                  "description": "Comparison of electrovalent and covalent compounds based on physical state, melting and boiling points, conductivity, dissociation and ionisation."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "title": "Study of Acids, Bases and Salts",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Definitions and Properties",
+                  "description": "Definitions of acids, bases and alkalis in terms of molecules and characteristic properties; ions present in mineral acids, alkalis and salts."
+                },
+                {
+                  "number": 2,
+                  "title": "Indicators and pH Scale",
+                  "description": "Litmus, methyl orange, phenolphthalein, pH paper and universal indicator; testing acidity, neutrality and alkalinity."
+                },
+                {
+                  "number": 3,
+                  "title": "Types and Formation of Salts",
+                  "description": "Definition and types of salts: normal, acid, basic and complex salts; partial or complete replacement of hydrogen ions; preparation of normal salts by direct combination, displacement, precipitation, neutralisation of insoluble bases and titration."
+                },
+                {
+                  "number": 4,
+                  "title": "Action of Acids and Alkalis",
+                  "description": "Action of dilute acids on metals, carbonates, hydrogen carbonates, sulphides and sulphites; action of sodium hydroxide and potassium hydroxide on aluminium, zinc and lead and their oxides and hydroxides, demonstrating amphoteric behaviour."
+                },
+                {
+                  "number": 5,
+                  "title": "Ionisation and Chemical Reactions",
+                  "description": "Ionisation and dissociation of acids, bases and salts; formation of hydronium and hydroxyl ions; relevant chemical equations and observations."
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "title": "Analytical Chemistry",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Action of Sodium Hydroxide on Salt Solutions",
+                  "description": "Action of sodium hydroxide on solutions containing iron, copper, zinc and lead ions; formation and colours of hydroxide precipitates, including behaviour in excess reagent."
+                },
+                {
+                  "number": 2,
+                  "title": "Action of Ammonium Hydroxide on Salt Solutions",
+                  "description": "Action of ammonium hydroxide on solutions containing iron, copper, zinc and lead ions; formation and colours of precipitates, including behaviour in excess reagent."
+                },
+                {
+                  "number": 3,
+                  "title": "Special Reactions and Identification",
+                  "description": "Special action of ammonium hydroxide on copper salt solutions and sodium hydroxide on ammonium salts; observations and equations used to identify the ions."
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "title": "Mole Concept and Stoichiometry",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Avogadro's Law and Gay-Lussac's Law",
+                  "description": "Statements and explanations of Avogadro's Law and Gay-Lussac's Law of Combining Volumes; simple calculations and applications."
+                },
+                {
+                  "number": 2,
+                  "title": "Mole and Avogadro's Number",
+                  "description": "Meaning of a mole, Avogadro's number, atomicity of hydrogen, oxygen, nitrogen and chlorine, and the relationship between particles and amount of substance."
+                },
+                {
+                  "number": 3,
+                  "title": "Molar Volume and Vapour Density",
+                  "description": "Molar volume of gases at STP, simple calculations using 22.4 litres, vapour density and its relationship with relative molecular mass."
+                },
+                {
+                  "number": 4,
+                  "title": "Mole and Mass Relationships",
+                  "description": "Gram atomic mass, gram atom, gram molecular mass and gram molecule; calculations relating moles to mass, gas volume and Avogadro's number."
+                },
+                {
+                  "number": 5,
+                  "title": "Chemical Formulae and Stoichiometric Calculations",
+                  "description": "Empirical and molecular formulae from percentage composition and combining masses; balanced chemical equations and calculations involving reactant and product masses or volumes."
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "title": "Electrolysis",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Electrolytes and Non-electrolytes",
+                  "description": "Definitions and examples; substances containing molecules, ions or both; strong and weak electrolytes and non-electrolytes."
+                },
+                {
+                  "number": 2,
+                  "title": "Electrolysis and Ionic Migration",
+                  "description": "Electrolysis, electrolyte, electrodes, anode, cathode, anions, cations, oxidation and reduction; migration of ions and factors affecting selective discharge, with reference to the activity series."
+                },
+                {
+                  "number": 3,
+                  "title": "Electrolysis of Selected Compounds",
+                  "description": "Electrolysis of molten lead bromide, acidified water using platinum electrodes, and aqueous copper sulphate using copper and platinum electrodes; electrode reactions and electron transfer."
+                },
+                {
+                  "number": 4,
+                  "title": "Applications of Electrolysis",
+                  "description": "Electroplating with nickel and silver, suitable electrolytes and electrodes, electrode reactions and electro-refining of copper."
+                }
+              ]
+            },
+            {
+              "number": 7,
+              "title": "Metallurgy",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Occurrence of Metals and Ores",
+                  "description": "Meaning of minerals and ores; common ores of iron, aluminium and zinc."
+                },
+                {
+                  "number": 2,
+                  "title": "Stages in Metal Extraction",
+                  "description": "Pulverisation, concentration of ores by hydrolytic method, magnetic separation and froth flotation; roasting, calcination and reduction of metallic oxides."
+                },
+                {
+                  "number": 3,
+                  "title": "Extraction of Aluminium",
+                  "description": "Purification of bauxite by Baeyer's process and electrolytic extraction by Hall-Heroult's process, including the cell, electrolyte, electrodes and electrode reactions."
+                },
+                {
+                  "number": 4,
+                  "title": "Alloys and Amalgams",
+                  "description": "Definitions, composition and uses of stainless steel, magnalium, duralumin, brass, bronze and fuse metal or solder."
+                }
+              ]
+            },
+            {
+              "number": 8,
+              "title": "Study of Compounds",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Hydrogen Chloride and Hydrochloric Acid",
+                  "description": "Laboratory preparation from sodium chloride, apparatus, collection, density and solubility, fountain experiment, preparation of hydrochloric acid, acidic properties, reactions with ammonia, aqua regia, precipitation reactions and tests."
+                },
+                {
+                  "number": 2,
+                  "title": "Ammonia",
+                  "description": "Laboratory preparation from ammonium chloride, nitrides and ammonium salts; Haber process; density, solubility and fountain experiment; reactions with hydrogen chloride, metal oxides and chlorine; oxidation, uses and tests."
+                },
+                {
+                  "number": 3,
+                  "title": "Nitric Acid",
+                  "description": "Laboratory and industrial preparation by the Ostwald process; acidic properties, oxidising action on copper, carbon and sulphur, reactions, equations and tests."
+                },
+                {
+                  "number": 4,
+                  "title": "Sulphuric Acid",
+                  "description": "Manufacture by the Contact process; dilute acid properties, dibasic nature, concentrated acid as an oxidising and dehydrating agent, non-volatile nature, reactions, equations and tests."
+                }
+              ]
+            },
+            {
+              "number": 9,
+              "title": "Organic Chemistry",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Introduction to Organic Compounds",
+                  "description": "Unique properties of carbon, tetravalency, catenation, single, double and triple bonds, straight-chain and branched-chain structures, and cyclic compounds with benzene structure."
+                },
+                {
+                  "number": 2,
+                  "title": "Structure and Isomerism",
+                  "description": "Structural formulae of alkanes, alkenes and alkynes up to five carbon atoms; chain and position isomerism."
+                },
+                {
+                  "number": 3,
+                  "title": "Homologous Series",
+                  "description": "Characteristics of homologous series; alkane, alkene and alkyne families; general formulae and gradation in physical and chemical properties."
+                },
+                {
+                  "number": 4,
+                  "title": "Nomenclature and Functional Groups",
+                  "description": "Simple IUPAC and trivial nomenclature using the longest-chain and lowest-number rules; halides, double and triple bonds, alcohols, aldehydes, carboxylic acids, ketones, ethers and esters."
+                },
+                {
+                  "number": 5,
+                  "title": "Hydrocarbons",
+                  "description": "Alkanes, alkenes and alkynes; preparation and reactions of methane, ethane, ethene and ethyne; combustion, substitution and addition reactions with hydrogen and halogens; uses."
+                },
+                {
+                  "number": 6,
+                  "title": "Alcohols and Carboxylic Acids",
+                  "description": "Ethanol preparation by hydrolysis of alkyl halides, physical and chemical properties, reactions and uses; acetic acid structure, physical and chemical properties, esterification, glacial acetic acid and uses."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "BIO",
+          "name": "Biology",
+          "version": 1,
+          "source": {
+            "title": "CISCE ICSE Biology Syllabus - Examination Year 2027",
+            "url": "https://cisce.org/wp-content/uploads/2025/02/12.-Biology.pdf"
+          },
+          "chapters": [
+            {
+              "number": 1,
+              "title": "Basic Biology",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Cell Cycle and Cell Division",
+                  "description": "Interphase (G1, S and G2), mitotic phase, stages and significance of mitosis, basic understanding of meiosis as reduction division, differences between mitosis and meiosis, homologous chromosomes and crossing over."
+                },
+                {
+                  "number": 2,
+                  "title": "Structure of Chromosomes",
+                  "description": "Basic chromosome structure and elementary understanding of chromatin, chromatid, gene, DNA structure and centromere."
+                },
+                {
+                  "number": 3,
+                  "title": "Genetics",
+                  "description": "Mendel's three laws, monohybrid crosses with genotype and phenotype, dihybrid crosses with phenotype only, genes, alleles, dominant and recessive traits, homozygous and heterozygous conditions, mutation, variation, sex determination in humans and X-linked inheritance including haemophilia and colour blindness."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "title": "Plant Physiology",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Absorption by Roots",
+                  "description": "Root structure and root hairs, absorption of water and minerals, root pressure, active and passive transport, ascent of sap, xylem conduction and cohesive, adhesive and transpirational pull."
+                },
+                {
+                  "number": 2,
+                  "title": "Imbibition, Diffusion and Osmosis",
+                  "description": "Imbibition, diffusion, osmosis, osmotic pressure, turgidity, flaccidity, plasmolysis and deplasmolysis, with relevant experiments and applications."
+                },
+                {
+                  "number": 3,
+                  "title": "Transpiration",
+                  "description": "Process and significance of transpiration, factors affecting its rate, Ganong's potometer and limitations, potassium ion exchange theory of stomatal movement, experiments, adaptations that reduce transpiration, guttation and bleeding."
+                },
+                {
+                  "number": 4,
+                  "title": "Photosynthesis",
+                  "description": "Importance and process of photosynthesis, chloroplast structure, light and dark phases, photolysis, ATP and NADPH formation, balanced equation, experiments showing the necessity of light, carbon dioxide and chlorophyll, starch test, oxygen release and carbon cycle."
+                },
+                {
+                  "number": 5,
+                  "title": "Chemical Coordination in Plants",
+                  "description": "Plant growth regulators: auxins, gibberellins, cytokinins, abscisic acid and ethylene; tropic movements including phototropism, geotropism, hydrotropism, thigmotropism and chemotropism."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "title": "Human Anatomy and Physiology",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Circulatory System",
+                  "description": "Blood and lymph, blood cells and their functions, heart structure and working, blood vessels, systole and diastole, double circulation, pulse, blood pressure, ABO blood groups, Rh factor, lymphatic organs and hepatic portal system."
+                },
+                {
+                  "number": 2,
+                  "title": "Excretory System",
+                  "description": "Human excretory organs, urinary system, internal and external structure of kidneys, nephron, associated blood vessels, ultrafiltration, selective reabsorption and tubular secretion."
+                },
+                {
+                  "number": 3,
+                  "title": "Nervous System",
+                  "description": "Structure of a neuron, central, peripheral and autonomic nervous systems, brain and spinal cord, functions of major brain regions, reflex action, reflex arc, voluntary and involuntary actions, natural and acquired reflexes."
+                },
+                {
+                  "number": 4,
+                  "title": "Sense Organs",
+                  "description": "Structure, functions and defects of the eye and corrective measures; accommodation, adaptation and stereoscopic vision; structure and functions of the ear, hearing process and role of the ear in maintaining body balance."
+                },
+                {
+                  "number": 5,
+                  "title": "Endocrine System",
+                  "description": "Endocrine and exocrine glands, locations and functions of the pituitary, thyroid, pancreas and adrenal glands, their prescribed hormones, hypo- and hypersecretion effects and feedback mechanism with reference to TSH."
+                },
+                {
+                  "number": 6,
+                  "title": "Reproductive System",
+                  "description": "Male and female reproductive organs, sperm and egg, fertilisation, implantation, placenta, gestation, parturition, menstrual cycle, secondary sexual characteristics, reproductive hormones, foetal membranes, amniotic fluid and identical and fraternal twins."
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "title": "Population",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Population Growth and Demography",
+                  "description": "Demography, population density, birth rate, death rate and population growth rate; trends in human population."
+                },
+                {
+                  "number": 2,
+                  "title": "Population Explosion",
+                  "description": "Causes of population explosion in India and the world and its effects, including unemployment, pressure on natural resources, low per capita income, price rise, pollution and unequal distribution of wealth."
+                },
+                {
+                  "number": 3,
+                  "title": "Population Control",
+                  "description": "Need for population control and prescribed control measures, including tubectomy and vasectomy."
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "title": "Human Evolution",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Theories of Evolution",
+                  "description": "Basic introduction to evolution, Lamarck's theory of inheritance of acquired characteristics and Darwin's theory of natural selection, including survival of the fittest."
+                },
+                {
+                  "number": 2,
+                  "title": "Stages of Human Evolution",
+                  "description": "Human ancestors: Australopithecus, Homo habilis, Homo erectus, Neanderthals, Cro-Magnon and modern Homo sapiens; comparison of bipedalism, cranial capacity, teeth, forehead, chin, body hair, height and posture."
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "title": "Pollution",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Types and Sources of Pollution",
+                  "description": "Air, water, thermal, soil, biomedical, radiation and noise pollution; major sources and pollutants."
+                },
+                {
+                  "number": 2,
+                  "title": "Biodegradable and Non-biodegradable Wastes",
+                  "description": "Meaning, characteristics and examples of biodegradable and non-biodegradable waste, including domestic and environmental examples."
+                },
+                {
+                  "number": 3,
+                  "title": "Effects and Control of Pollution",
+                  "description": "Effects on climate, environment, human health and organisms; greenhouse effect, global warming, acid rain and ozone depletion; prescribed pollution control measures and Swachh Bharat Abhiyan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "ENG-L",
+          "name": "English Language",
+          "version": 1,
+          "source": {
+            "title": "CISCE ICSE Regulations and Syllabuses 2027 - English",
+            "url": "https://cisce.org/wp-content/uploads/2025/02/2.-English.pdf"
+          },
+          "paper": "English (01) - Paper 1",
+          "chapters": [
+            {
+              "number": 1,
+              "title": "Composition",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Descriptive and Narrative Writing",
+                  "description": "Writing compositions that describe people, places, events and experiences, or narrate a sequence of events.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "Argumentative and Persuasive Writing",
+                  "description": "Presenting opinions, developing relevant arguments, persuading the reader and reaching logical conclusions.",
+                  "subtopics": []
+                },
+                {
+                  "number": 3,
+                  "title": "Report and Explanatory Writing",
+                  "description": "Reporting events, explaining ideas and presenting information clearly and coherently.",
+                  "subtopics": []
+                },
+                {
+                  "number": 4,
+                  "title": "Organisation and Expression",
+                  "description": "Organising ideas into coherent paragraphs, comparing and contrasting ideas, and using appropriate grammar, vocabulary, punctuation and spelling.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "title": "Letter Writing",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Formal Letter Writing",
+                  "description": "Writing formal letters using the appropriate format, tone, vocabulary and content.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "Friendly and Informal Letter Writing",
+                  "description": "Writing friendly letters with an appropriate format, personal tone and relevant content.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "title": "Notice and Email Writing",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Notice Writing",
+                  "description": "Preparing a notice based on given directions and a specified situation.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "Email Writing",
+                  "description": "Writing an email based on the same content and situation as the notice.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "title": "Unseen Comprehension",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Reading Comprehension",
+                  "description": "Understanding explicit information, passage organisation, inferred information, intention and attitude.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "Vocabulary in Context",
+                  "description": "Understanding the meaning of words and phrases according to their context in the passage.",
+                  "subtopics": []
+                },
+                {
+                  "number": 3,
+                  "title": "Summary Writing",
+                  "description": "Identifying main ideas, separating supporting details and rewriting the important points concisely.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "title": "Functional Grammar, Structure and Usage",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Structure of Sentences",
+                  "description": "Understanding and using correct sentence structures and grammatical constructions.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "Prepositions",
+                  "description": "Using prepositions correctly in sentences and different contexts.",
+                  "subtopics": []
+                },
+                {
+                  "number": 3,
+                  "title": "Conjunctions",
+                  "description": "Using conjunctions correctly to connect words, phrases and clauses.",
+                  "subtopics": []
+                },
+                {
+                  "number": 4,
+                  "title": "Verbs and Tenses",
+                  "description": "Using verbs and appropriate tense forms correctly in different sentence contexts.",
+                  "subtopics": []
+                }
+              ]
+            }
+          ],
+          "internal_assessment": {
+            "marks": 20,
+            "areas": [
+              "Listening Skills",
+              "Speaking Skills"
+            ]
+          }
+        },
+        {
+          "code": "ENG-LIT",
+          "name": "English Literature",
+          "version": 1,
+          "source": {
+            "title": "CISCE ICSE Regulations and Syllabuses 2027 - English Prescribed Texts",
+            "url": "https://cisce.org/wp-content/uploads/2025/02/34.-Appendix-I-List-of-Prescribed-Books.pdf"
+          },
+          "paper": "English (01) - Paper 2",
+          "chapters": [
+            {
+              "number": 1,
+              "title": "Julius Caesar - William Shakespeare",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Act III",
+                  "description": "Study of the prescribed events, characters, dialogue and themes in Act III.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "Act IV",
+                  "description": "Study of the prescribed events, characters, dialogue and themes in Act IV.",
+                  "subtopics": []
+                },
+                {
+                  "number": 3,
+                  "title": "Act V",
+                  "description": "Study of the prescribed events, characters, dialogue and themes in Act V.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "title": "Treasure Chest - Short Stories",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "With the Photographer - Stephen Leacock",
+                  "subtopics": [],
+                  "description": "Study Stephen Leacock's humorous and satirical short story. Examine the narrator's experience at a photographer's studio, the photographer's behaviour, the contrast between natural appearance and artificial presentation, and the use of irony and humour."
+                },
+                {
+                  "number": 2,
+                  "title": "The Elevator - William Sleator",
+                  "subtopics": [],
+                  "description": "Study William Sleator's suspenseful short story, focusing on Martin's fear of the elevator and its occupants, his relationship with his father, the development of tension, and the story's atmosphere and ending."
+                },
+                {
+                  "number": 3,
+                  "title": "The Girl Who Can - Ama Ata Aidoo",
+                  "subtopics": [],
+                  "description": "Study Ama Ata Aidoo's story through the experiences of Adjoa and her family. Examine expectations about girls and women, traditional beliefs, family relationships, education, personal ability and the importance of recognising individual potential."
+                },
+                {
+                  "number": 4,
+                  "title": "The Pedestrian - Ray Bradbury",
+                  "subtopics": [],
+                  "description": "Study Ray Bradbury's science-fiction short story about Leonard Mead and his unusual habit of walking in a highly automated society. Examine conformity, technology, isolation, individual freedom and the dangers of a society that discourages independent behaviour."
+                },
+                {
+                  "number": 5,
+                  "title": "The Last Lesson - Alphonse Daudet",
+                  "subtopics": [],
+                  "description": "Study Alphonse Daudet's short story set during the final French lesson under foreign rule. Examine Franz's changing attitude towards learning, M. Hamel's role, the importance of language and education, patriotism and cultural identity."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "title": "Treasure Chest - Poetry",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Haunted Houses - H.W. Longfellow",
+                  "subtopics": [],
+                  "description": "Study Longfellow's poem about the presence of memories and unseen spiritual influences in familiar places. Examine its central idea, imagery, personification, atmosphere, tone and the relationship between the visible and invisible worlds."
+                },
+                {
+                  "number": 2,
+                  "title": "The Glove and the Lions - Leigh Hunt",
+                  "subtopics": [],
+                  "description": "Study Leigh Hunt's narrative poem about a public spectacle involving lions and a glove. Examine courage, pride, vanity, honour and the response to a challenge. Pay attention to narrative development, characterisation, imagery and irony."
+                },
+                {
+                  "number": 3,
+                  "title": "When Great Trees fall - Maya Angelou",
+                  "subtopics": [],
+                  "description": "Study Maya Angelou's poem on the loss of great and influential people. Examine grief, remembrance, the lasting influence of individuals, healing and hope. Explore the poem's imagery, symbolism, repetition and changes in tone."
+                },
+                {
+                  "number": 4,
+                  "title": "A Considerable Speck - Robert Frost",
+                  "subtopics": [],
+                  "description": "Study Robert Frost's poem about the discovery of a tiny living creature on a sheet of paper. Examine the speaker's response, the value of individual life, intelligence in nature, observation, humour and the poem's use of imagery and irony."
+                },
+                {
+                  "number": 5,
+                  "title": "The Power of Music - Sukumar Ray",
+                  "subtopics": [],
+                  "description": "Study Sukumar Ray's humorous poem about the effect of music on people and surroundings. Examine its comic situations, exaggeration, sound effects, rhythm, wordplay and the use of satire to create humour."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "HIS",
+          "name": "History and Civics",
+          "version": 1,
+          "source": {
+            "title": "CISCE ICSE Regulations and Syllabuses 2027 - History and Civics",
+            "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-History-Civics.pdf"
+          },
+          "paper": "H.C.G. (50) - Paper 1",
+          "chapters": [
+            {
+              "number": 1,
+              "title": "The Union Legislature",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Lok Sabha",
+                  "description": "Term, composition and qualifications of members; parliamentary sessions, quorum, Question Hour, starred, unstarred and short-notice questions, Zero Hour, adjournment and no-confidence motion; Anti-Defection Law; ordinary and Money Bills; election, removal and functions of the Speaker.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "Rajya Sabha",
+                  "description": "Composition, qualifications for membership, election, term of office and the role of the Presiding Officer.",
+                  "subtopics": []
+                },
+                {
+                  "number": 3,
+                  "title": "Powers and Functions of Union Parliament",
+                  "description": "Legislative, financial, judicial and constitutional amendment powers; control over the executive; exclusive powers of the Lok Sabha and Rajya Sabha; meaning of the federal setup in India.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "title": "The Union Executive",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "The President",
+                  "description": "Qualifications, Electoral College, indirect election, term and impeachment; executive, legislative, financial, judicial, discretionary and emergency powers; effects of the different types of emergency as prescribed.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "The Vice-President",
+                  "description": "Qualifications for election, removal, term of office and powers of the Vice-President.",
+                  "subtopics": []
+                },
+                {
+                  "number": 3,
+                  "title": "Prime Minister and Council of Ministers",
+                  "description": "Appointment, formation and tenure of the Council of Ministers; policy-making, administrative, legislative, financial and emergency functions; position and powers of the Prime Minister; collective and individual responsibility; distinction between the Council of Ministers and the Cabinet.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "title": "The Judiciary",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "The Supreme Court",
+                  "description": "Composition, qualifications and appointment of judges; independence of the judiciary; original, appellate, advisory and revisory jurisdiction; judicial review, Court of Record, enforcement of Fundamental Rights and writs.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "The High Courts",
+                  "description": "Composition, qualifications and appointment of judges; original, appellate and revisory jurisdiction; judicial review, Court of Record, enforcement of Fundamental Rights and writs.",
+                  "subtopics": []
+                },
+                {
+                  "number": 3,
+                  "title": "Subordinate Courts",
+                  "description": "Structure and role of subordinate courts; distinction between the Court of the District Judge and the Sessions Court.",
+                  "subtopics": []
+                },
+                {
+                  "number": 4,
+                  "title": "Lok Adalats",
+                  "description": "Meaning, purpose and advantages of Lok Adalats in providing accessible dispute resolution.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "title": "The Indian National Movement (1857?1917)",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "The First War of Independence, 1857",
+                  "description": "Political, socio-religious, economic and military causes; consequences limited to changes in administration, Queen Victoria's Proclamation, relations with princely states and changes in the army. Events are studied for historical continuity.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "Factors Leading to the Growth of Nationalism",
+                  "description": "Economic exploitation, repressive colonial policies, contributions of Raja Rammohan Roy, Jyotiba Phule, Swami Dayananda Saraswathi and Swami Vivekananda (any two contributions of each as prescribed), and the role of the Press.",
+                  "subtopics": []
+                },
+                {
+                  "number": 3,
+                  "title": "Foundation of the Indian National Congress",
+                  "description": "Year of formation, founder, immediate objectives, first two sessions and their Presidents.",
+                  "subtopics": []
+                },
+                {
+                  "number": 4,
+                  "title": "First Phase of the Indian National Movement (1885?1907)",
+                  "description": "Objectives and methods of struggle of the Early Nationalists; contributions of Dadabhai Naoroji, Surendranath Banerjee and Gopal Krishna Gokhale (any two contributions of each).",
+                  "subtopics": []
+                },
+                {
+                  "number": 5,
+                  "title": "Second Phase of the Indian National Movement (1905?1916)",
+                  "description": "Causes of the Partition of Bengal and nationalist response; Surat Split of 1907; objectives and methods of Assertive Nationalists; contributions of Bal Gangadhar Tilak, Bipin Chandra Pal and Lala Lajpat Rai; formation, factors and objectives of the Muslim League; Lucknow Pact of 1916, signatories and impact.",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "title": "Mass Phase of the National Movement (1915?1947)",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Mahatma Gandhi and the Non-Cooperation Movement",
+                  "description": "Causes including the Khilafat Movement, Rowlatt Act and Jallianwala Bagh Tragedy; programme, suspension, Chauri Chaura incident and impact of the movement.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "Civil Disobedience Movement",
+                  "description": "Reaction to the Simon Commission, Declaration of Poorna Swaraj at the Lahore Session of 1929, Dandi March, programme and impact; Gandhi-Irwin Pact, Second Round Table Conference and reasons for renewal of the movement.",
+                  "subtopics": []
+                },
+                {
+                  "number": 3,
+                  "title": "Quit India Movement",
+                  "description": "Causes including failure of the Cripps Mission and the Japanese threat; Quit India Resolution and significance of the movement.",
+                  "subtopics": []
+                },
+                {
+                  "number": 4,
+                  "title": "Forward Bloc",
+                  "description": "Formation and objectives of the Forward Bloc.",
+                  "subtopics": []
+                },
+                {
+                  "number": 5,
+                  "title": "Indian National Army (INA)",
+                  "description": "Founder of the INA, its objectives and the contribution of Subhas Chandra Bose.",
+                  "subtopics": []
+                },
+                {
+                  "number": 6,
+                  "title": "Independence and Partition of India",
+                  "description": "Cabinet Mission Plan (clauses only); Mountbatten Plan, its clauses and acceptance; Indian Independence Act of 1947 (clauses only).",
+                  "subtopics": []
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "title": "The Contemporary World",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "The First World War",
+                  "description": "Causes including nationalism, imperialism, armament race, division of Europe and Sarajevo crisis; results including Treaty of Versailles, formation of the League of Nations and its objectives.",
+                  "subtopics": []
+                },
+                {
+                  "number": 2,
+                  "title": "Rise of Dictatorships",
+                  "description": "Causes for the rise of Fascism in Italy and Nazism in Germany; similarities between the ideologies of Fascism and Nazism.",
+                  "subtopics": []
+                },
+                {
+                  "number": 3,
+                  "title": "The Second World War and the Cold War",
+                  "description": "Causes of the Second World War, including dissatisfaction with the Treaty of Versailles, Fascism, Nazism, appeasement, Japanese invasion of China, failure of the League of Nations and invasion of Poland; brief mention of Pearl Harbour and Hiroshima and Nagasaki; consequences, defeat of Axis Powers, formation of the United Nations and Cold War; meaning of NATO and Warsaw Pact.",
+                  "subtopics": []
+                },
+                {
+                  "number": 4,
+                  "title": "United Nations",
+                  "description": "Objectives of the UN; composition and functions of the General Assembly, Security Council and International Court of Justice; headquarters and functions of UNICEF, WHO and UNESCO; meaning of the Universal Declaration of Human Rights.",
+                  "subtopics": []
+                },
+                {
+                  "number": 5,
+                  "title": "Non-Aligned Movement",
+                  "description": "Meaning and objectives of NAM; meaning of Panchsheel; role of Jawaharlal Nehru and names of the architects of the Non-Aligned Movement.",
+                  "subtopics": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "GEO",
+          "name": "Geography",
+          "version": 1,
+          "source": {
+            "title": "CISCE ICSE Regulations and Syllabuses 2027 - Geography",
+            "url": "https://cisce.org/wp-content/uploads/2025/03/ICSE-Geography.pdf"
+          },
+          "paper": "H.C.G. (50) - Paper 2",
+          "chapters": [
+            {
+              "number": 1,
+              "title": "Interpretation of Topographical Maps",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Grid references",
+                  "description": "Locating features using four-figure and six-figure grid references."
+                },
+                {
+                  "number": 2,
+                  "title": "Contours and landforms",
+                  "description": "Contours and contour intervals; steep and gentle slopes, hills, ridges, escarpments, triangulated heights, spot heights and relative heights or depths."
+                },
+                {
+                  "number": 3,
+                  "title": "Conventional symbols and colour tints",
+                  "description": "Interpreting conventional signs, symbols and colour tints used on Survey of India topographical maps."
+                },
+                {
+                  "number": 4,
+                  "title": "Scales and distances",
+                  "description": "Statement scale, Representative Fraction and Linear Scale; measuring direct distances and calculating areas using full grid squares."
+                },
+                {
+                  "number": 5,
+                  "title": "Directions and drainage",
+                  "description": "Using eight cardinal directions; identifying direction of river flow and dendritic, trellised and radial drainage patterns."
+                },
+                {
+                  "number": 6,
+                  "title": "Settlement, transport and land use",
+                  "description": "Identifying settlements, services, land use and land cover; metalled and unmetalled roads, cart tracks, pack tracks, footpaths, communication, clustered and dispersed settlements, and natural and man-made features."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "title": "Map of India",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Mountains, peaks and plateaus",
+                  "description": "Map marking: Himalayas, Karakoram, Aravali, Vindhyas, Satpura, Western Ghats, Eastern Ghats, Nilgiris, Khasi Hills, Mount Godwin Austin (K2), Mount Kanchenjunga, Deccan Plateau and Chota Nagpur Plateau."
+                },
+                {
+                  "number": 2,
+                  "title": "Plains and deserts",
+                  "description": "Map marking: Gangetic Plains, Konkan Coast, Malabar Coast, Coromandel Coast, Northern Circars and the Thar Desert (Great Indian Desert)."
+                },
+                {
+                  "number": 3,
+                  "title": "Rivers, water bodies and passes",
+                  "description": "River identification: Indus, Ravi, Beas, Chenab, Jhelum, Satluj, Ganga, Yamuna, Ghaghra, Gomti, Gandak, Kosi, Chambal, Betwa, Brahmaputra, Narmada, Tapti, Mahanadi, Godavari, Krishna and Cauveri. Marking: Gulf of Kutch, Gulf of Khambhat, Gulf of Mannar, Palk Strait, Andaman Sea, Wular Lake and Karakoram Pass."
+                },
+                {
+                  "number": 4,
+                  "title": "Latitudes, winds, cities and population",
+                  "description": "Identify the Tropic of Cancer and Standard Meridian (82?30'E). Mark Southwest Monsoon branches from the Arabian Sea and Bay of Bengal, North East Monsoon and Western Disturbances. Identify Delhi, Mumbai, Kolkata, Chennai, Hyderabad, Bengaluru, Kochi and Allahabad. Mark areas of dense and sparse population distribution."
+                },
+                {
+                  "number": 5,
+                  "title": "Distribution of minerals",
+                  "description": "Identify Mumbai High (offshore oil field), Digboi oil field, Singhbhum iron ore region and Jharia coalfield."
+                },
+                {
+                  "number": 6,
+                  "title": "Distribution of soils",
+                  "description": "Map marking and identification of the distribution of Alluvial, Black and Red soils in India."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "title": "Climate",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Factors affecting the climate of India",
+                  "description": "Distribution of temperature, rainfall and winds in summer and winter; effects of latitude, altitude, distance from the sea, winds, Himalayas, jet streams and El Nino."
+                },
+                {
+                  "number": 2,
+                  "title": "Monsoon mechanism",
+                  "description": "Mechanism of the Indian monsoon, seasonal wind movements, pressure conditions and precipitation."
+                },
+                {
+                  "number": 3,
+                  "title": "Seasons of India",
+                  "description": "Summer, Monsoon, Retreating Monsoon and Winter; temperature and pressure conditions and local winds in different seasons."
+                },
+                {
+                  "number": 4,
+                  "title": "Rainfall and climate data",
+                  "description": "Distribution of rainfall, precipitation and interpretation of climatic data, including temperature and rainfall information."
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "title": "Soil Resources",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Types and characteristics of soil",
+                  "description": "Alluvial, Black, Red and Laterite soils; their formation, distribution, composition, colour, texture, minerals and associated crops."
+                },
+                {
+                  "number": 2,
+                  "title": "Soil erosion",
+                  "description": "Meaning of soil erosion, its agents and causes."
+                },
+                {
+                  "number": 3,
+                  "title": "Soil conservation",
+                  "description": "Importance of soil conservation and methods used to prevent or reduce soil erosion."
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "title": "Natural Vegetation",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Importance of forests",
+                  "description": "Importance of forests and their role in maintaining environmental balance."
+                },
+                {
+                  "number": 2,
+                  "title": "Types and distribution of natural vegetation",
+                  "description": "Types and distribution of natural vegetation in India: tropical evergreen, tropical deciduous, tropical desert, littoral and mountain forests; forest conservation through afforestation, reforestation, social forestry, agroforestry and Van Mahotsav."
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "title": "Water Resources",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Sources of water",
+                  "description": "Surface water and groundwater as the main sources of water."
+                },
+                {
+                  "number": 2,
+                  "title": "Water conservation and rainwater harvesting",
+                  "description": "Need for water conservation, rainwater harvesting and its importance."
+                },
+                {
+                  "number": 3,
+                  "title": "Irrigation and its methods",
+                  "description": "Importance of irrigation and methods including wells, tube wells, tanks, canals, drip irrigation and sprinkler irrigation."
+                }
+              ]
+            },
+            {
+              "number": 7,
+              "title": "Mineral and Energy Resources",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Metallic minerals",
+                  "description": "Uses and distribution of Iron Ore, Manganese, Copper and Bauxite, including two leading states and their prominent mining areas."
+                },
+                {
+                  "number": 2,
+                  "title": "Conventional energy resources",
+                  "description": "Distribution, advantages and disadvantages of Coal, Petroleum and Natural Gas; Hydel Power, including Bhakra Nangal Dam and Hirakud Project and their benefits."
+                },
+                {
+                  "number": 3,
+                  "title": "Non-conventional energy resources",
+                  "description": "Solar, Wind, Tidal, Geothermal, Nuclear and Biogas energy; important areas, advantages and disadvantages."
+                }
+              ]
+            },
+            {
+              "number": 8,
+              "title": "Agriculture",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Importance and types of agriculture",
+                  "description": "Importance, problems and benefits of Indian agriculture; meaning and impact of the First Green Revolution; subsistence and commercial farming, including intensive, extensive, plantation and mixed farming."
+                },
+                {
+                  "number": 2,
+                  "title": "Agricultural seasons",
+                  "description": "Characteristics and timing of the Rabi, Kharif and Zayad agricultural seasons."
+                },
+                {
+                  "number": 3,
+                  "title": "Food crops",
+                  "description": "Food crops (rice, wheat, millets and pulses) and commercial crops (sugarcane, oilseeds including groundnut, mustard and soya bean, cotton, jute and tea): climatic conditions, soil requirements, cultivation methods and major producing states."
+                }
+              ]
+            },
+            {
+              "number": 9,
+              "title": "Manufacturing Industries",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Importance and classification of industries",
+                  "description": "Importance and classification of industries: large-scale, small-scale, mineral-based, agro-based, public-sector and private-sector industries."
+                },
+                {
+                  "number": 2,
+                  "title": "Agro-based industries",
+                  "description": "Sugar and Textile industries, including Cotton and Silk textiles."
+                },
+                {
+                  "number": 3,
+                  "title": "Mineral-based industries",
+                  "description": "Integrated Iron and Steel plants: Tata Steel, Rourkela and Visakhapatnam; Petrochemical and Electronics industries, including key centres and their relevance in the modern world."
+                }
+              ]
+            },
+            {
+              "number": 10,
+              "title": "Transport",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Roadways",
+                  "description": "Importance, factors affecting development, advantages and disadvantages of road transport; Expressways, National Highways, North-South and East-West Corridor and Golden Quadrilateral."
+                },
+                {
+                  "number": 2,
+                  "title": "Railways",
+                  "description": "Importance of railways and factors affecting their development, advantages and disadvantages."
+                },
+                {
+                  "number": 3,
+                  "title": "Airways and waterways",
+                  "description": "Importance, advantages and disadvantages of air transport and inland and coastal waterways."
+                }
+              ]
+            },
+            {
+              "number": 11,
+              "title": "Waste Management",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Impact of waste accumulation",
+                  "description": "Effects of waste accumulation, including spoilage of landscapes, pollution and health hazards; need for waste management."
+                },
+                {
+                  "number": 2,
+                  "title": "Environmental terms and safe disposal",
+                  "description": "Brief understanding of global warming, acid rain, eutrophication, biomagnification and thermal pollution; safe disposal methods including segregation, dumping and composting."
+                },
+                {
+                  "number": 3,
+                  "title": "Reduce, reuse and recycle",
+                  "description": "Need for reducing, reusing and recycling waste and methods of applying these practices."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "COMP",
+          "name": "Computer Applications",
+          "version": 1,
+          "source": {
+            "title": "CISCE ICSE Regulations and Syllabuses 2027 - Computer Applications",
+            "url": "https://cisce.org/wp-content/uploads/2025/02/18.-Computer-Applications.pdf"
+          },
+          "chapters": [
+            {
+              "number": 1,
+              "title": "Revision of Class IX Syllabus",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Object-oriented programming",
+                  "subtopics": [],
+                  "description": "Introduction to object-oriented programming: objects, classes, state, behaviour, abstraction, encapsulation, inheritance and polymorphism. Understand the difference between procedure-oriented and object-oriented programming."
+                },
+                {
+                  "number": 2,
+                  "title": "Objects and classes",
+                  "subtopics": [],
+                  "description": "Objects represent entities with state and behaviour. Classes define the common structure and functionality of objects. Understand classes as blueprints and objects as their instances."
+                },
+                {
+                  "number": 3,
+                  "title": "Values and data types",
+                  "subtopics": [],
+                  "description": "Character set, ASCII, Unicode, escape sequences, tokens, constants, variables and Java data types. Study primitive data types, their sizes, and implicit and explicit type conversion."
+                },
+                {
+                  "number": 4,
+                  "title": "Operators",
+                  "subtopics": [],
+                  "description": "Unary, binary and ternary forms; arithmetic, relational, logical, assignment, increment, decrement and shorthand operators. Study precedence, associativity, prefix and postfix operations, counters, accumulators, new and dot operators. Bitwise and shift operators are excluded."
+                },
+                {
+                  "number": 5,
+                  "title": "Input",
+                  "subtopics": [],
+                  "description": "Input in Java using parameters and the Scanner class. Study nextShort(), nextInt(), nextLong(), nextFloat(), nextDouble(), next(), nextLine() and next().charAt(0). Understand initialization, parameters, input streams, comments and syntax, runtime and logical errors."
+                },
+                {
+                  "number": 6,
+                  "title": "Math library",
+                  "subtopics": [],
+                  "description": "The java.lang package and Math class methods: pow(), sqrt(), cbrt(), ceil(), floor(), round(), abs(), max(), min() and random(). Practise Java expressions using operators and mathematical methods."
+                },
+                {
+                  "number": 7,
+                  "title": "Conditional constructs",
+                  "subtopics": [],
+                  "description": "Conditional statements: if, if-else, if-else-if ladder, nested if and switch-case. Study default, break, fall-through, menu-driven programs and System.exit(0)."
+                },
+                {
+                  "number": 8,
+                  "title": "Iterative constructs",
+                  "subtopics": [],
+                  "description": "Entry-controlled loops (for and while) and exit-controlled loops (do-while). Study loop syntax, variations, break and continue, conversions between loop forms, counters, accumulators, series and number-based programs."
+                },
+                {
+                  "number": 9,
+                  "title": "Nested for loops",
+                  "subtopics": [],
+                  "description": "Nested for loops, including rectangular and right-angled triangular patterns and series involving a single variable. Practise break and continue in nested loops. Nested while and nested do-while loops are excluded."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "title": "Class as the Basis of all Computation",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Objects and classes",
+                  "subtopics": [],
+                  "description": "Understand a class as a blueprint, specification and object factory. Study objects as instances of classes and use real-life examples to distinguish classes from objects."
+                },
+                {
+                  "number": 2,
+                  "title": "State and behaviour",
+                  "subtopics": [],
+                  "description": "An object's state is represented by its attributes or data members, while its behaviour is represented by methods or operations. Understand how objects communicate through method calls or messages."
+                },
+                {
+                  "number": 3,
+                  "title": "Member variables and attributes",
+                  "subtopics": [],
+                  "description": "Member variables describe the attributes or features of an object. Understand how variables store the state of an object and how their data types are selected."
+                },
+                {
+                  "number": 4,
+                  "title": "Member methods and operations",
+                  "subtopics": [],
+                  "description": "Member methods define the operations an object can perform. Understand how methods implement behaviour and how an object's methods can be invoked."
+                },
+                {
+                  "number": 5,
+                  "title": "Classes as abstractions",
+                  "subtopics": [],
+                  "description": "Classes act as abstractions for sets of similar objects. Understand how a class represents common features while individual objects hold their own data."
+                },
+                {
+                  "number": 6,
+                  "title": "Primitive and composite data types",
+                  "subtopics": [],
+                  "description": "Primitive data types store basic values, while composite or class types represent more complex data. Compare their declarations and usage, including user-defined types and wrapper classes."
+                },
+                {
+                  "number": 7,
+                  "title": "Object declarations and instances",
+                  "subtopics": [],
+                  "description": "Objects are instances of classes. Study declaring object reference variables, creating objects using new, assigning objects and accessing members using the dot operator."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "title": "User-defined Methods",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Need for methods",
+                  "subtopics": [],
+                  "description": "Understand why methods are needed to divide a program into manageable, reusable tasks and reduce repeated code."
+                },
+                {
+                  "number": 2,
+                  "title": "Method definition and syntax",
+                  "subtopics": [],
+                  "description": "Method definition and syntax, including return type, method name, parameter list and method body. Understand how a method is declared and implemented."
+                },
+                {
+                  "number": 3,
+                  "title": "Types of methods",
+                  "subtopics": [],
+                  "description": "Forms of methods based on parameters and return values. Study methods that accept arguments, return values, do both or neither, as prescribed in the course."
+                },
+                {
+                  "number": 4,
+                  "title": "Method calling",
+                  "subtopics": [],
+                  "description": "Method invocation through an object or class as appropriate. Understand how control passes to a method, arguments are supplied and execution returns to the calling code."
+                },
+                {
+                  "number": 5,
+                  "title": "Method overloading",
+                  "subtopics": [],
+                  "description": "Method overloading allows multiple methods in the same class to share a name with different parameter lists. Understand how the compiler distinguishes overloaded methods."
+                },
+                {
+                  "number": 6,
+                  "title": "Method declaration and prototype",
+                  "subtopics": [],
+                  "description": "Method declaration, prototype and signature. Identify the method name and parameter types, and understand how the declaration describes the method's interface."
+                },
+                {
+                  "number": 7,
+                  "title": "Static and non-static methods",
+                  "subtopics": [],
+                  "description": "Static methods belong to the class and can be called using the class name. Non-static methods are associated with objects and are invoked through object instances."
+                },
+                {
+                  "number": 8,
+                  "title": "Pure and impure methods",
+                  "subtopics": [],
+                  "description": "Pure methods do not modify the state of an object and produce results from their inputs. Impure methods may change object state or have other side effects."
+                },
+                {
+                  "number": 9,
+                  "title": "Actual and formal parameters",
+                  "subtopics": [],
+                  "description": "Formal parameters appear in a method declaration; actual parameters or arguments are supplied when the method is called. Understand how values are passed between them."
+                },
+                {
+                  "number": 10,
+                  "title": "Return values",
+                  "subtopics": [],
+                  "description": "Methods may return a value using a return statement or may use void when no value is returned. Study return types and the relationship between returned values and method calls."
+                },
+                {
+                  "number": 11,
+                  "title": "Call by value and call by reference",
+                  "subtopics": [],
+                  "description": "Study call by value with programs. Understand the syllabus-level definition and example of call by reference; distinguish the conceptual explanation from Java's actual argument-passing behaviour."
+                },
+                {
+                  "number": 12,
+                  "title": "Modular programming",
+                  "subtopics": [],
+                  "description": "Modular programming divides a larger task into smaller methods. Practise using multiple methods with different names, data members and member methods to organise a program."
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "title": "Constructors",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Definition and characteristics",
+                  "subtopics": [],
+                  "description": "A constructor is a special member used to initialise an object when it is created. Study its name, lack of return type, purpose and characteristics."
+                },
+                {
+                  "number": 2,
+                  "title": "Default constructors",
+                  "subtopics": [],
+                  "description": "A default constructor has no parameters and initialises an object with default or specified initial values. Understand when a default constructor is supplied or explicitly defined."
+                },
+                {
+                  "number": 3,
+                  "title": "Parameterized constructors",
+                  "subtopics": [],
+                  "description": "A parameterized constructor accepts arguments to initialise an object with values supplied during object creation."
+                },
+                {
+                  "number": 4,
+                  "title": "Constructor overloading",
+                  "subtopics": [],
+                  "description": "Constructor overloading uses multiple constructors in the same class with different parameter lists. Understand how the appropriate constructor is selected."
+                },
+                {
+                  "number": 5,
+                  "title": "Constructors and methods",
+                  "subtopics": [],
+                  "description": "Compare constructors and methods by purpose, naming, return type, invocation and role in object creation. Practise programs using constructors."
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "title": "Library Classes",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Wrapper classes",
+                  "subtopics": [],
+                  "description": "Wrapper classes represent primitive data types as objects. Understand the relationship between primitive types and their corresponding wrapper classes, with numeric and character examples."
+                },
+                {
+                  "number": 2,
+                  "title": "Numeric wrapper methods",
+                  "subtopics": [],
+                  "description": "Study numeric wrapper classes and the prescribed conversion methods: Integer.parseInt(String), Long.parseLong(String), Float.parseFloat(String) and Double.parseDouble(String). Practise their use in programs."
+                },
+                {
+                  "number": 3,
+                  "title": "Character class methods",
+                  "subtopics": [],
+                  "description": "Study the prescribed Character methods: isDigit(), isLetter(), isLetterOrDigit(), isLowerCase(), isUpperCase(), isWhitespace(), toLowerCase() and toUpperCase()."
+                },
+                {
+                  "number": 4,
+                  "title": "Autoboxing and unboxing",
+                  "subtopics": [],
+                  "description": "Autoboxing automatically converts a primitive value into its corresponding wrapper object. Unboxing converts a wrapper object back into its primitive value. Understand both with simple examples."
+                },
+                {
+                  "number": 5,
+                  "title": "Parsing methods",
+                  "subtopics": [],
+                  "description": "Parsing converts a String representation of a number into a numeric value. Practise the prescribed parseInt(), parseLong(), parseFloat() and parseDouble() methods."
+                }
+              ]
+            },
+            {
+              "number": 6,
+              "title": "Encapsulation",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Access specifiers",
+                  "subtopics": [],
+                  "description": "Encapsulation combines data and methods within a class. Understand access control and why the visibility of class members needs to be managed."
+                },
+                {
+                  "number": 2,
+                  "title": "Private, protected and public",
+                  "subtopics": [],
+                  "description": "Study private, protected and public access specifiers and the visibility rules governing access to class members."
+                },
+                {
+                  "number": 3,
+                  "title": "Scope and visibility",
+                  "subtopics": [],
+                  "description": "Scope describes where a variable can be accessed, while visibility is controlled by access rules. Understand the scope of class, instance, argument and local variables."
+                },
+                {
+                  "number": 4,
+                  "title": "Instance and local variables",
+                  "subtopics": [],
+                  "description": "Distinguish class variables (static), instance variables, argument variables and local variables. Identify where each is declared, its scope and its role in a program."
+                }
+              ]
+            },
+            {
+              "number": 7,
+              "title": "Arrays",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Single-dimensional arrays",
+                  "subtopics": [],
+                  "description": "An array stores multiple values of the same data type under one variable name. Study single-dimensional array declaration, creation, initialization, accessing elements and using the length property."
+                },
+                {
+                  "number": 2,
+                  "title": "Double-dimensional arrays",
+                  "subtopics": [],
+                  "description": "A double-dimensional array stores data in rows and columns. Study its declaration, creation, initialization, accessing elements and accepting input."
+                },
+                {
+                  "number": 3,
+                  "title": "Array declaration and initialization",
+                  "subtopics": [],
+                  "description": "Practise array declarations and initialization for both single-dimensional and double-dimensional arrays, including accepting values from the user."
+                },
+                {
+                  "number": 4,
+                  "title": "Array traversal and processing",
+                  "subtopics": [],
+                  "description": "Traverse arrays using loops and access individual elements by index. Practise displaying elements and processing values in one-dimensional and two-dimensional arrays."
+                },
+                {
+                  "number": 5,
+                  "title": "Selection sort",
+                  "subtopics": [],
+                  "description": "Selection sort arranges a one-dimensional array in ascending order by repeatedly selecting the smallest remaining element and placing it in its correct position."
+                },
+                {
+                  "number": 6,
+                  "title": "Bubble sort",
+                  "subtopics": [],
+                  "description": "Bubble sort arranges a one-dimensional array by repeatedly comparing adjacent elements and swapping them when they are in the wrong order."
+                },
+                {
+                  "number": 7,
+                  "title": "Linear search",
+                  "subtopics": [],
+                  "description": "Linear search checks array elements sequentially until the required value is found or the array ends. Practise searching in a one-dimensional array."
+                },
+                {
+                  "number": 8,
+                  "title": "Binary search",
+                  "subtopics": [],
+                  "description": "Binary search locates an element in a sorted one-dimensional array by repeatedly reducing the search interval. Understand the requirement that the array must be sorted."
+                },
+                {
+                  "number": 9,
+                  "title": "Matrix operations",
+                  "subtopics": [],
+                  "description": "Two-dimensional array operations: display elements in matrix form and calculate the sum of elements in each row, each column, and both the left and right diagonals."
+                }
+              ]
+            },
+            {
+              "number": 8,
+              "title": "String Handling",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "String class and methods",
+                  "subtopics": [],
+                  "description": "The String class represents sequences of characters. Study the prescribed methods: trim(), toLowerCase(), toUpperCase(), length(), charAt(), indexOf(), lastIndexOf(), concat(), equals(), equalsIgnoreCase() and compareTo()."
+                },
+                {
+                  "number": 2,
+                  "title": "String comparison",
+                  "subtopics": [],
+                  "description": "Compare strings using equals(), equalsIgnoreCase(), compareTo() and compareToIgnoreCase(). Understand equality checks and alphabetical or lexicographical comparison."
+                },
+                {
+                  "number": 3,
+                  "title": "String searching",
+                  "subtopics": [],
+                  "description": "Search within strings using indexOf() and lastIndexOf(). Understand the returned index and the result when a character is not found."
+                },
+                {
+                  "number": 4,
+                  "title": "String manipulation",
+                  "subtopics": [],
+                  "description": "Modify and combine strings using trim(), toLowerCase(), toUpperCase(), concat() and replace(). Practise extracting and modifying characters."
+                },
+                {
+                  "number": 5,
+                  "title": "Substring operations",
+                  "subtopics": [],
+                  "description": "Extract portions of a string using substring(beginIndex) and substring(beginIndex, endIndex). Understand the starting index and exclusive ending index."
+                },
+                {
+                  "number": 6,
+                  "title": "String arrays",
+                  "subtopics": [],
+                  "description": "Declare and use arrays of String objects. Accept, access and process multiple strings stored in a one-dimensional String array."
+                },
+                {
+                  "number": 7,
+                  "title": "Sorting and searching strings",
+                  "subtopics": [],
+                  "description": "Arrange strings in alphabetical order using bubble sort and selection sort on a String array. Search for a string using linear search. Practise character extraction, manipulation, palindrome strings and Pig Latin as suggested programming applications."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "KAN",
+          "name": "Kannada",
+          "version": 1,
+          "source": {
+            "title": "CISCE ICSE Second Language Kannada — Examination Year 2027",
+            "url": "https://cisce.org/wp-content/uploads/2026/04/34.-Appendix-I-List-of-Prescribed-Books.pdf"
+          },
+          "chapters": [
+            {
+              "number": 1,
+              "title": "Language",
+              "description": "Section A of the ICSE Kannada Second Language paper. This compulsory section carries 40 marks and covers language use, composition, letter writing, comprehension and grammar.",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Composition",
+                  "description": "Write a composition in Kannada. Tasks may include short explanations, directions, descriptions or narratives."
+                },
+                {
+                  "number": 2,
+                  "title": "Letter Writing",
+                  "description": "Write a letter in Kannada using the appropriate layout, address, introduction, body and conclusion."
+                },
+                {
+                  "number": 3,
+                  "title": "Comprehension",
+                  "description": "Read an unseen passage of about 250 words and answer questions in Kannada to demonstrate understanding."
+                },
+                {
+                  "number": 4,
+                  "title": "Grammar and Language Usage",
+                  "description": "Practise vocabulary, syntax, idioms, synthesis in sentence construction and forming grammatically correct sentences using given words or forms."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "title": "Prescribed Texts",
+              "description": "Section B carries 40 marks. Candidates answer four questions from only two prescribed textbooks. The school’s selected pair must be confirmed; the topic tree lists the official Class X options.",
+              "topics": [
+                {
+                  "number": 1,
+                  "title": "Sahitya Sangama — Short Stories",
+                  "description": "Study the five Class X short stories listed for the Kannada anthology.",
+                  "subtopics": [
+                    {
+                      "number": 1,
+                      "title": "Stainless Steel Patregalu",
+                      "description": "Class X short story by Vasudhendra."
+                    },
+                    {
+                      "number": 2,
+                      "title": "Kalavida",
+                      "description": "Class X short story by T. A. Ra. Subha Rao."
+                    },
+                    {
+                      "number": 3,
+                      "title": "Tollu Gatti",
+                      "description": "Class X short story by Kailasam."
+                    },
+                    {
+                      "number": 4,
+                      "title": "Kathegaara Manjanna",
+                      "description": "Class X short story by Kuvempu."
+                    },
+                    {
+                      "number": 5,
+                      "title": "Sevaashramada Linganna",
+                      "description": "Class X short story by Belagere Krishna Shastri."
+                    }
+                  ]
+                },
+                {
+                  "number": 2,
+                  "title": "Sahitya Sangama — Poems",
+                  "description": "Study the five Class X poems listed for the Kannada anthology.",
+                  "subtopics": [
+                    {
+                      "number": 1,
+                      "title": "Aaru Hitavaru Ninage",
+                      "description": "Class X poem by Purandara Dasaru."
+                    },
+                    {
+                      "number": 2,
+                      "title": "Vashistha Vishwamitra Vivada",
+                      "description": "Class X poem by Raghavaanka."
+                    },
+                    {
+                      "number": 3,
+                      "title": "Keladi Arasara Kathe",
+                      "description": "Class X poem by Lavani."
+                    },
+                    {
+                      "number": 4,
+                      "title": "Mankuthimmana Kagga",
+                      "description": "Class X poem by D. V. Gundappa."
+                    },
+                    {
+                      "number": 5,
+                      "title": "Mithile",
+                      "description": "Class X poem by S. R. Yekkundi."
+                    }
+                  ]
+                },
+                {
+                  "number": 3,
+                  "title": "Natya Mayuri — Novel",
+                  "description": "The prescribed Class X portion covers Chapters 6 to 10.",
+                  "subtopics": [
+                    {
+                      "number": 6,
+                      "title": "Natya Mayuri — Chapter 6",
+                      "description": "Prescribed Class X novel portion."
+                    },
+                    {
+                      "number": 7,
+                      "title": "Natya Mayuri — Chapter 7",
+                      "description": "Prescribed Class X novel portion."
+                    },
+                    {
+                      "number": 8,
+                      "title": "Natya Mayuri — Chapter 8",
+                      "description": "Prescribed Class X novel portion."
+                    },
+                    {
+                      "number": 9,
+                      "title": "Natya Mayuri — Chapter 9",
+                      "description": "Prescribed Class X novel portion."
+                    },
+                    {
+                      "number": 10,
+                      "title": "Natya Mayuri — Chapter 10",
+                      "description": "Prescribed Class X novel portion."
+                    }
+                  ]
+                },
+                {
+                  "number": 4,
+                  "title": "Hoovi — Drama",
+                  "description": "The prescribed Class X portion covers Scenes 8 to 14.",
+                  "subtopics": [
+                    {
+                      "number": 8,
+                      "title": "Hoovi — Scene 8",
+                      "description": "Prescribed Class X drama portion."
+                    },
+                    {
+                      "number": 9,
+                      "title": "Hoovi — Scene 9",
+                      "description": "Prescribed Class X drama portion."
+                    },
+                    {
+                      "number": 10,
+                      "title": "Hoovi — Scene 10",
+                      "description": "Prescribed Class X drama portion."
+                    },
+                    {
+                      "number": 11,
+                      "title": "Hoovi — Scene 11",
+                      "description": "Prescribed Class X drama portion."
+                    },
+                    {
+                      "number": 12,
+                      "title": "Hoovi — Scene 12",
+                      "description": "Prescribed Class X drama portion."
+                    },
+                    {
+                      "number": 13,
+                      "title": "Hoovi — Scene 13",
+                      "description": "Prescribed Class X drama portion."
+                    },
+                    {
+                      "number": 14,
+                      "title": "Hoovi — Scene 14",
+                      "description": "Prescribed Class X drama portion."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

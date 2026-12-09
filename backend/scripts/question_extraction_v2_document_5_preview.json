@@ -1,0 +1,1234 @@
+{
+  "document_id": 5,
+  "parser_version": "v2-preview",
+  "total_questions": 100,
+  "note": "Preview only. Existing database records were not modified.",
+  "questions": [
+    {
+      "page_number": 1,
+      "question_number": "1",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "other",
+      "marks": 15,
+      "question_text": "Choose the correct answers to the questions from the given options. (Do not copy the questions, write the correct answers only.)",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 1,
+      "question_number": "1(i)",
+      "parent_question_number": "1",
+      "subpart": "i",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "If ቂ2 4ቃቂ𝑥𝑥 𝑦𝑦ቃ= ቂ2 −8ቃ, the value of x and y respectively are:",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 1,
+      "question_number": "1(i)(a)",
+      "parent_question_number": "1(i)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "1, –2",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 1,
+      "question_number": "1(i)(b)",
+      "parent_question_number": "1(i)",
+      "subpart": "b",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "–2, 1",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 1,
+      "question_number": "1(c)",
+      "parent_question_number": "1",
+      "subpart": "c",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "1, 2",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 1,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "–2, –1",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 2,
+      "question_number": "1(ii)",
+      "parent_question_number": "1",
+      "subpart": "ii",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "If x – 2 is a factor of x3 – kx – 12, then the value of k is:\nOptions: (a)  | (b) ",
+      "options": [
+        {
+          "label": "a",
+          "text": ""
+        },
+        {
+          "label": "b",
+          "text": ""
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 2,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "– 3",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 2,
+      "question_number": "1(iii)",
+      "parent_question_number": "1",
+      "subpart": "iii",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "In the given diagram RT is a tangent touching the circle at S. If ∠PST = 30o and ∠SPQ = 60o then ∠PSQ is equal to:\nOptions: (a) 40o | (b) 30o",
+      "options": [
+        {
+          "label": "a",
+          "text": "40o"
+        },
+        {
+          "label": "b",
+          "text": "30o"
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 2,
+      "question_number": "1(c)",
+      "parent_question_number": "1",
+      "subpart": "c",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "60o",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 2,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "90o",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 2,
+      "question_number": "1(iv)",
+      "parent_question_number": "1",
+      "subpart": "iv",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "A letter is chosen at random from all the letters of the English alphabets. The probability that the letter chosen is a vowel, is:\nOptions: (a) 4 | (b) 5",
+      "options": [
+        {
+          "label": "a",
+          "text": "4"
+        },
+        {
+          "label": "b",
+          "text": "5"
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 2,
+      "question_number": "1(v)",
+      "parent_question_number": "1",
+      "subpart": "v",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "If 3 is a root of the quadratic equation x2 – px + 3 = 0 then p is equal to:\nOptions: (a)  | (b) ",
+      "options": [
+        {
+          "label": "a",
+          "text": ""
+        },
+        {
+          "label": "b",
+          "text": ""
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(vi)",
+      "parent_question_number": "1",
+      "subpart": "vi",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "In the given figure ∠BAP = ∠DCP = 70o, PC = 6 cm and CA = 4 cm, then PD : DB is:\nOptions: (a) 5 : 3 | (b) 3 : 5",
+      "options": [
+        {
+          "label": "a",
+          "text": "5 : 3"
+        },
+        {
+          "label": "b",
+          "text": "3 : 5"
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(c)",
+      "parent_question_number": "1",
+      "subpart": "c",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "3 : 2",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "2 : 3",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(vii)",
+      "parent_question_number": "1",
+      "subpart": "vii",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "The printed price of an article is ` 3080. If the rate of GST is 10% then the GST charged is:\nOptions: (a) ` 154 | (b) ` 308",
+      "options": [
+        {
+          "label": "a",
+          "text": "` 154"
+        },
+        {
+          "label": "b",
+          "text": "` 308"
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(c)",
+      "parent_question_number": "1",
+      "subpart": "c",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "` 30.80",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "` 15.40",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(viii)",
+      "parent_question_number": "1",
+      "subpart": "viii",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "(1 + sinA) (1 – sinA) is equal to:\nOptions: (a) cosec2A | (b) sin2A",
+      "options": [
+        {
+          "label": "a",
+          "text": "cosec2A"
+        },
+        {
+          "label": "b",
+          "text": "sin2A"
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(c)",
+      "parent_question_number": "1",
+      "subpart": "c",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "sec2A",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "cos2A",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(ix)",
+      "parent_question_number": "1",
+      "subpart": "ix",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "The coordinates of the vertices of ∆ABC are respectively (–4, –2), (6, 2) and (4, 6). The centroid G of ∆ABC is:\nOptions: (a) (2, 2) | (b) (2, 3)",
+      "options": [
+        {
+          "label": "a",
+          "text": "(2, 2)"
+        },
+        {
+          "label": "b",
+          "text": "(2, 3)"
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(c)",
+      "parent_question_number": "1",
+      "subpart": "c",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "(3, 3)",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 3,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "(0, –1)",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(x)",
+      "parent_question_number": "1",
+      "subpart": "x",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "The nth term of an Arithmetic Progression (A.P.) is 2n + 5. The 10th term is:\nOptions: (a)  | (b) ",
+      "options": [
+        {
+          "label": "a",
+          "text": ""
+        },
+        {
+          "label": "b",
+          "text": ""
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(xi)",
+      "parent_question_number": "1",
+      "subpart": "xi",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "The mean proportional between 4 and 9 is:\nOptions: (a)  | (b) ",
+      "options": [
+        {
+          "label": "a",
+          "text": ""
+        },
+        {
+          "label": "b",
+          "text": ""
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(xii)",
+      "parent_question_number": "1",
+      "subpart": "xii",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "Which of the following cannot be determined graphically for a grouped frequency distribution?\nOptions: (a) Median | (b) Mode",
+      "options": [
+        {
+          "label": "a",
+          "text": "Median"
+        },
+        {
+          "label": "b",
+          "text": "Mode"
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(c)",
+      "parent_question_number": "1",
+      "subpart": "c",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "Quartiles",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "Mean",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(xiii)",
+      "parent_question_number": "1",
+      "subpart": "xiii",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "Volume of a cylinder of height 3 cm is 48π. Radius of the cylinder is:\nOptions: (a) 48 cm | (b) 16 cm",
+      "options": [
+        {
+          "label": "a",
+          "text": "48 cm"
+        },
+        {
+          "label": "b",
+          "text": "16 cm"
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(c)",
+      "parent_question_number": "1",
+      "subpart": "c",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "4 cm",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "24 cm",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(xiv)",
+      "parent_question_number": "1",
+      "subpart": "xiv",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "Naveen deposits ` 800 every month in a recurring deposit account for 6 months. If he receives ` 4884 at the time of maturity, then the interest he earns is:\nOptions: (a) ` 84 | (b) ` 42",
+      "options": [
+        {
+          "label": "a",
+          "text": "` 84"
+        },
+        {
+          "label": "b",
+          "text": "` 42"
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(c)",
+      "parent_question_number": "1",
+      "subpart": "c",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "` 24",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 4,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "` 284",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "1(xv)",
+      "parent_question_number": "1",
+      "subpart": "xv",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "The solution set for the inequation 2x + 4 ≤ 14, x ε W is:\nOptions: (a) {1, 2, 3, 4, 5} | (b) {0, 1, 2, 3, 4, 5}",
+      "options": [
+        {
+          "label": "a",
+          "text": "{1, 2, 3, 4, 5}"
+        },
+        {
+          "label": "b",
+          "text": "{0, 1, 2, 3, 4, 5}"
+        }
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "1(c)",
+      "parent_question_number": "1",
+      "subpart": "c",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "{1, 2, 3, 4}",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "1(d)",
+      "parent_question_number": "1",
+      "subpart": "d",
+      "question_type": "mcq",
+      "marks": null,
+      "question_text": "{0, 1, 2, 3, 4}",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "2(i)",
+      "parent_question_number": "2",
+      "subpart": "i",
+      "question_type": "calculation",
+      "marks": 4,
+      "question_text": "Find the value of ‘a’ if x – a is a factor of the polynomial 3x3 + x2 – ax – 81.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "2(ii)",
+      "parent_question_number": "2",
+      "subpart": "ii",
+      "question_type": "calculation",
+      "marks": null,
+      "question_text": "Salman deposits ` 1000 every month in a recurring deposit account for 2 years.      If he receives ` 26000 on maturity, find:",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "2(ii)(a)",
+      "parent_question_number": "2(ii)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "the total interest Salman earns.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "2(ii)(b)",
+      "parent_question_number": "2(ii)",
+      "subpart": "b",
+      "question_type": "other",
+      "marks": 4,
+      "question_text": "the rate of interest.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "2(iii)",
+      "parent_question_number": "2",
+      "subpart": "iii",
+      "question_type": "geometry",
+      "marks": null,
+      "question_text": "In the given figure O, is the centre of the circle. CE is a tangent to the circle at A. If ∠ABD = 26o, then find:",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "2(iii)(a)",
+      "parent_question_number": "2(iii)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "∠BDA",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "2(iii)(b)",
+      "parent_question_number": "2(iii)",
+      "subpart": "b",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "∠BAD",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "2(c)",
+      "parent_question_number": "2",
+      "subpart": "c",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "∠CAD",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "2(d)",
+      "parent_question_number": "2",
+      "subpart": "d",
+      "question_type": "other",
+      "marks": 4,
+      "question_text": "∠ODB",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "3(i)",
+      "parent_question_number": "3",
+      "subpart": "i",
+      "question_type": "calculation",
+      "marks": 4,
+      "question_text": "Solve the following quadratic equation: x2 + 4x – 8 = 0 Give your answer correct to one decimal place. (Use mathematical tables if necessary.)",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "3(ii)",
+      "parent_question_number": "3",
+      "subpart": "ii",
+      "question_type": "proof",
+      "marks": 4,
+      "question_text": "Prove the following identity: (sin2θ – 1)(tan2 θ + 1) + 1 = 0",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "3(iii)",
+      "parent_question_number": "3",
+      "subpart": "iii",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "Use graph sheet to answer this question. Take 2 cm = 1 unit along both the axes.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "3(iii)(a)",
+      "parent_question_number": "3(iii)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "Plot A, B, C where A(0, 4), B(1, 1)  and C(4, 0)",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "3(iii)(b)",
+      "parent_question_number": "3(iii)",
+      "subpart": "b",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "Reflect A and B on the x-axis and name them as E and D respectively.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "3(c)",
+      "parent_question_number": "3",
+      "subpart": "c",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "Reflect B through the origin and name it F. Write down the coordinates of F.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "3(d)",
+      "parent_question_number": "3",
+      "subpart": "d",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "Reflect B and C on the y-axis and name them as H and G respectively.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "3(d)(e)",
+      "parent_question_number": "3(d)",
+      "subpart": "e",
+      "question_type": "other",
+      "marks": 5,
+      "question_text": "Join points A, B, C, D, E, F, G, H and A in order and name the closed figure formed.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "4(i)",
+      "parent_question_number": "4",
+      "subpart": "i",
+      "question_type": "other",
+      "marks": 3,
+      "question_text": "𝐼𝐼𝐼𝐼 𝐴𝐴= ቂ1 4ቃ, 𝐵𝐵= ቂ1 4ቃ, 𝐶𝐶= ቂ4 5ቃ𝑎𝑎𝑎𝑎𝑎𝑎 𝐼𝐼= ቂ1 1ቃ. 𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹 𝐴𝐴(𝐵𝐵+ 𝐶𝐶) −14𝐼𝐼",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "4(ii)",
+      "parent_question_number": "4",
+      "subpart": "ii",
+      "question_type": "geometry",
+      "marks": null,
+      "question_text": "ABC is a triangle whose vertices are A(1, –1), B(0, 4) and C(–6, 4). D is the midpoint of BC. Find the:",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "4(ii)(a)",
+      "parent_question_number": "4(ii)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "coordinates of D.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "4(ii)(b)",
+      "parent_question_number": "4(ii)",
+      "subpart": "b",
+      "question_type": "other",
+      "marks": 3,
+      "question_text": "equation of the median AD.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "4(iii)",
+      "parent_question_number": "4",
+      "subpart": "iii",
+      "question_type": "geometry",
+      "marks": null,
+      "question_text": "In the given figure, O is the centre of the circle. PQ is a tangent to the circle at T. Chord AB produced meets the tangent at P. AB = 9 cm, BP = 16 cm, ∠PTB = 50° ∠OBA = 45° Find:",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "4(iii)(a)",
+      "parent_question_number": "4(iii)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "length of PT",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "4(iii)(b)",
+      "parent_question_number": "4(iii)",
+      "subpart": "b",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "∠BAT",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "4(c)",
+      "parent_question_number": "4",
+      "subpart": "c",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "∠BOT",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "4(d)",
+      "parent_question_number": "4",
+      "subpart": "d",
+      "question_type": "other",
+      "marks": 4,
+      "question_text": "∠ABT",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 7,
+      "question_number": "5(i)",
+      "parent_question_number": "5",
+      "subpart": "i",
+      "question_type": "calculation",
+      "marks": null,
+      "question_text": "Mrs. Arora bought the following articles from a departmental store: S. No. Item Price Rate of GST Discount 1. Hair oil ₹ 1200 18% ₹ 100 2. Cashew nuts ₹ 600 12% – Find the:",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 7,
+      "question_number": "5(i)(a)",
+      "parent_question_number": "5(i)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "Total GST paid.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 7,
+      "question_number": "5(i)(b)",
+      "parent_question_number": "5(i)",
+      "subpart": "b",
+      "question_type": "other",
+      "marks": 3,
+      "question_text": "Total bill amount including GST.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 7,
+      "question_number": "5(ii)",
+      "parent_question_number": "5",
+      "subpart": "ii",
+      "question_type": "calculation",
+      "marks": 3,
+      "question_text": "Solve the following inequation. Write down the solution set and represent it on the real number line. −5(𝑥𝑥−9) ≥17 −9𝑥𝑥> 𝑥𝑥+ 2, 𝑥𝑥𝑥𝑥𝑥𝑥",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 7,
+      "question_number": "5(iii)",
+      "parent_question_number": "5",
+      "subpart": "iii",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "In the given figure, AC // DE // BF. If AC = 24 cm, EG=8 cm, GB=16 cm, BF=30 cm.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 7,
+      "question_number": "5(iii)(a)",
+      "parent_question_number": "5(iii)",
+      "subpart": "a",
+      "question_type": "proof",
+      "marks": null,
+      "question_text": "Prove ∆GED ~ ∆GBF",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 7,
+      "question_number": "5(iii)(b)",
+      "parent_question_number": "5(iii)",
+      "subpart": "b",
+      "question_type": "calculation",
+      "marks": null,
+      "question_text": "Find DE",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 7,
+      "question_number": "5(c)",
+      "parent_question_number": "5",
+      "subpart": "c",
+      "question_type": "other",
+      "marks": 4,
+      "question_text": "DB : AB",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 8,
+      "question_number": "6(i)",
+      "parent_question_number": "6",
+      "subpart": "i",
+      "question_type": "graph",
+      "marks": 3,
+      "question_text": "The following distribution gives the daily wages of 60 workers of a factory. Daily income in ` Number of workers (f) 200 – 300 300 – 400 400 – 500 500 – 600 600 – 700 700 – 800 Use graph paper to answer this question. Take 2 cm = ` 100 along one axis and 2 cm = 2 workers along the other axis. Draw a histogram and hence find the mode of the given distribution.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 8,
+      "question_number": "6(ii)",
+      "parent_question_number": "6",
+      "subpart": "ii",
+      "question_type": "calculation",
+      "marks": null,
+      "question_text": "The 5th term and the 9th term of an Arithmetic Progression are 4 and –12 respectively. Find:",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 8,
+      "question_number": "6(ii)(a)",
+      "parent_question_number": "6(ii)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "the first term",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 8,
+      "question_number": "6(ii)(b)",
+      "parent_question_number": "6(ii)",
+      "subpart": "b",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "common difference",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 8,
+      "question_number": "6(c)",
+      "parent_question_number": "6",
+      "subpart": "c",
+      "question_type": "other",
+      "marks": 3,
+      "question_text": "sum of 16 terms of the AP.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 8,
+      "question_number": "6(iii)",
+      "parent_question_number": "6",
+      "subpart": "iii",
+      "question_type": "other",
+      "marks": 4,
+      "question_text": "A and B are two points on the x-axis and y-axis respectively.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 9,
+      "question_number": "6(iii)(a)",
+      "parent_question_number": "6(iii)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "Write down the coordinates of A and B.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 9,
+      "question_number": "6(iii)(b)",
+      "parent_question_number": "6(iii)",
+      "subpart": "b",
+      "question_type": "calculation",
+      "marks": null,
+      "question_text": "P is a point on AB such that AP : PB = 3 : 1. Using section formula find the coordinates of point P.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 9,
+      "question_number": "6(c)",
+      "parent_question_number": "6",
+      "subpart": "c",
+      "question_type": "calculation",
+      "marks": null,
+      "question_text": "Find the equation of a line passing through P and perpendicular to AB.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 9,
+      "question_number": "7(i)",
+      "parent_question_number": "7",
+      "subpart": "i",
+      "question_type": "calculation",
+      "marks": null,
+      "question_text": "A bag contains 25 cards, numbered through 1 to 25. A card is drawn at random. What is the probability that the number on the card drawn is:",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 9,
+      "question_number": "7(i)(a)",
+      "parent_question_number": "7(i)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "multiple of 5",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 9,
+      "question_number": "7(i)(b)",
+      "parent_question_number": "7(i)",
+      "subpart": "b",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "a perfect square",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 9,
+      "question_number": "7(c)",
+      "parent_question_number": "7",
+      "subpart": "c",
+      "question_type": "other",
+      "marks": 3,
+      "question_text": "a prime number?",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 9,
+      "question_number": "7(ii)",
+      "parent_question_number": "7",
+      "subpart": "ii",
+      "question_type": "calculation",
+      "marks": 3,
+      "question_text": "A man covers a distance of 100 km, travelling with a uniform speed of x km/hr. Had the speed been 5 km/hr more it would have taken 1 hour less. Find x the original speed.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 9,
+      "question_number": "7(iii)",
+      "parent_question_number": "7",
+      "subpart": "iii",
+      "question_type": "calculation",
+      "marks": 4,
+      "question_text": "A solid is in the shape of a hemisphere of radius 7 cm, surmounted by a cone of height 4 cm. The solid is immersed completely in a cylindrical container filled with water to a certain height. If the radius of the cylinder is 14 cm, find the rise in the water level.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 10,
+      "question_number": "8(i)",
+      "parent_question_number": "8",
+      "subpart": "i",
+      "question_type": "calculation",
+      "marks": null,
+      "question_text": "The following table gives the marks scored by a set of students in an examination. Calculate the mean of the distribution by using the short cut method. Marks Number of Students",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 10,
+      "question_number": "8(i)(f)",
+      "parent_question_number": "8(i)",
+      "subpart": "f",
+      "question_type": "other",
+      "marks": 3,
+      "question_text": "0 – 10 10 – 20 20 – 30 30 – 40 40 – 50 50 – 60",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 10,
+      "question_number": "8(ii)",
+      "parent_question_number": "8",
+      "subpart": "ii",
+      "question_type": "other",
+      "marks": 3,
+      "question_text": "What number must be added to each of the numbers 4, 6, 8, 11 in order to get the four numbers in proportion?",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 10,
+      "question_number": "8(iii)",
+      "parent_question_number": "8",
+      "subpart": "iii",
+      "question_type": "construction",
+      "marks": 4,
+      "question_text": "Using ruler and compass construct a triangle ABC in which AB = 6 cm, ∠BAC =120o and AC = 5 cm. Construct a circle passing through A, B and C. Measure and write down the radius of the circle.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 10,
+      "question_number": "9(i)",
+      "parent_question_number": "9",
+      "subpart": "i",
+      "question_type": "calculation",
+      "marks": 3,
+      "question_text": "Using Componendo and Dividendo solve for x: √2𝑥𝑥+ 2 + √2𝑥𝑥−1 √2𝑥𝑥+ 2 −√2𝑥𝑥−1 = 3",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 10,
+      "question_number": "9(ii)",
+      "parent_question_number": "9",
+      "subpart": "ii",
+      "question_type": "calculation",
+      "marks": 3,
+      "question_text": "Which term of the Arithmetic Progression (A.P.) 15, 30, 45, 60… is 300? Hence find the sum of all the terms of the Arithmetic Progression (A.P.)",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 11,
+      "question_number": "9(iii)",
+      "parent_question_number": "9",
+      "subpart": "iii",
+      "question_type": "calculation",
+      "marks": 4,
+      "question_text": "From the top of a tower 100 m high a man observes the angles of depression of two ships A and B, on opposite sides of the tower as 45o and 38o respectively. If the foot of the tower and the ships are in the same horizontal line find the distance between the two ships A and B to the nearest metre. (Use Mathematical Tables for this question.)",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 11,
+      "question_number": "10(i)",
+      "parent_question_number": "10",
+      "subpart": "i",
+      "question_type": "calculation",
+      "marks": 4,
+      "question_text": "Factorize completely using factor theorem: 2x3 – x2 – 13x – 6",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 11,
+      "question_number": "10(ii)",
+      "parent_question_number": "10",
+      "subpart": "ii",
+      "question_type": "graph",
+      "marks": null,
+      "question_text": "Use graph paper to answer this question. During a medical checkup of 60 students in a school, weights were recorded as follows: Weight (in kg) Number of Students 28 – 30 30 – 32 32 – 34 34 – 36 36 – 38 38 – 40 40 – 42 42 – 44 Taking 2 cm = 2 kg along one axis and 2 cm = 10 students along the other axis draw an ogive. Use your graph to find the:",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 11,
+      "question_number": "10(ii)(a)",
+      "parent_question_number": "10(ii)",
+      "subpart": "a",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "median",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 11,
+      "question_number": "10(ii)(b)",
+      "parent_question_number": "10(ii)",
+      "subpart": "b",
+      "question_type": "other",
+      "marks": null,
+      "question_text": "upper Quartile",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 11,
+      "question_number": "10(c)",
+      "parent_question_number": "10",
+      "subpart": "c",
+      "question_type": "other",
+      "marks": 6,
+      "question_text": "number of students whose weight is above 37 kg",
+      "options": [],
+      "review_status": "needs_review"
+    }
+  ]
+}

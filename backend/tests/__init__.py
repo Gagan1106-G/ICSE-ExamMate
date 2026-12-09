@@ -1,0 +1,1 @@
+"""ICSE ExamMate backend tests."""

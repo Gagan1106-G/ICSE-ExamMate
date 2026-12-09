@@ -1,0 +1,118 @@
+{
+  "document_id": 5,
+  "parser_version": "v2.1-preview",
+  "total_questions": 10,
+  "note": "Preview only. Database records were not modified.",
+  "questions": [
+    {
+      "page_number": 1,
+      "question_number": "1",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "geometry",
+      "marks": 15,
+      "question_text": "Choose the correct answers to the questions from the given options. (Do not copy the questions, write the correct answers only.) (i) If ቂ2 4ቃቂ𝑥𝑥 𝑦𝑦ቃ= ቂ2 −8ቃ, the value of x and y respectively are: (a) 1, –2 (b) –2, 1 (c) 1, 2 (d) –2, –1 (ii) If x – 2 is a factor of x3 – kx – 12, then the value of k is: (a) (b) (c) –2 (d) – 3 (iii) In the given diagram RT is a tangent touching the circle at S. If ∠PST = 30o and ∠SPQ = 60o then ∠PSQ is equal to: (a) 40o (b) 30o (c) 60o (d) 90o (iv) A letter is chosen at random from all the letters of the English alphabets. The probability that the letter chosen is a vowel, is: (a)     4 (b)     5 (c)     21 (d)     5 (v) If 3 is a root of the quadratic equation x2 – px + 3 = 0 then p is equal to: (a) (b) (c) (d) (vi) In the given figure ∠BAP = ∠DCP = 70o, PC = 6 cm and CA = 4 cm, then PD : DB is: (a) 5 : 3 (b) 3 : 5 (c) 3 : 2 (d) 2 : 3 (vii) The printed price of an article is ` 3080. If the rate of GST is 10% then the GST charged is: (a) ` 154 (b) ` 308 (c) ` 30.80 (d) ` 15.40 (viii) (1 + sinA) (1 – sinA) is equal to: (a) cosec2A (b) sin2A (c) sec2A (d) cos2A (ix) The coordinates of the vertices of ∆ABC are respectively (–4, –2), (6, 2) and (4, 6). The centroid G of ∆ABC is: (a) (2, 2) (b) (2, 3) (c) (3, 3) (d) (0, –1) (x) The nth term of an Arithmetic Progression (A.P.) is 2n + 5. The 10th term is: (a) (b) (c) (d) (xi) The mean proportional between 4 and 9 is: (a) (b) (c) (d) (xii) Which of the following cannot be determined graphically for a grouped frequency distribution? (a) Median (b) Mode (c) Quartiles (d) Mean (xiii) Volume of a cylinder of height 3 cm is 48π. Radius of the cylinder is: (a) 48 cm (b) 16 cm (c) 4 cm (d) 24 cm (xiv) Naveen deposits ` 800 every month in a recurring deposit account for 6 months. If he receives ` 4884 at the time of maturity, then the interest he earns is: (a) ` 84 (b) ` 42 (c) ` 24 (d) ` 284 (xv) The solution set for the inequation 2x + 4 ≤ 14, x ε W is: (a) {1, 2, 3, 4, 5} (b) {0, 1, 2, 3, 4, 5} (c) {1, 2, 3, 4} (d) {0, 1, 2, 3, 4}",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "2",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "geometry",
+      "marks": 4,
+      "question_text": "(i) Find the value of ‘a’ if x – a is a factor of the polynomial 3x3 + x2 – ax – 81. (ii) Salman deposits ` 1000 every month in a recurring deposit account for 2 years.      If he receives ` 26000 on maturity, find: (a) the total interest Salman earns. (b) the rate of interest. (iii) In the given figure O, is the centre of the circle. CE is a tangent to the circle at A. If ∠ABD = 26o, then find: (a) ∠BDA (b) ∠BAD (c) ∠CAD (d) ∠ODB",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 5,
+      "question_number": "3",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "proof",
+      "marks": 5,
+      "question_text": "(i) Solve the following quadratic equation: x2 + 4x – 8 = 0 Give your answer correct to one decimal place. (Use mathematical tables if necessary.) (ii) Prove the following identity: (sin2θ – 1)(tan2 θ + 1) + 1 = 0 (iii) Use graph sheet to answer this question. Take 2 cm = 1 unit along both the axes. (a) Plot A, B, C where A(0, 4), B(1, 1)  and C(4, 0) (b) Reflect A and B on the x-axis and name them as E and D respectively. (c) Reflect B through the origin and name it F. Write down the coordinates of F. (d) Reflect B and C on the y-axis and name them as H and G respectively. (e) Join points A, B, C, D, E, F, G, H and A in order and name the closed figure formed.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 6,
+      "question_number": "4",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "geometry",
+      "marks": 4,
+      "question_text": "(i) 𝐼𝐼𝐼𝐼 𝐴𝐴= ቂ1 4ቃ, 𝐵𝐵= ቂ1 4ቃ, 𝐶𝐶= ቂ4 5ቃ𝑎𝑎𝑎𝑎𝑎𝑎 𝐼𝐼= ቂ1 1ቃ. 𝐹𝐹𝐹𝐹𝐹𝐹𝐹𝐹 𝐴𝐴(𝐵𝐵+ 𝐶𝐶) −14𝐼𝐼 (ii) ABC is a triangle whose vertices are A(1, –1), B(0, 4) and C(–6, 4). D is the midpoint of BC. Find the: (a) coordinates of D. (b) equation of the median AD. (iii) In the given figure, O is the centre of the circle. PQ is a tangent to the circle at T. Chord AB produced meets the tangent at P. AB = 9 cm, BP = 16 cm, ∠PTB = 50° ∠OBA = 45° Find: (a) length of PT (b) ∠BAT (c) ∠BOT (d) ∠ABT",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 7,
+      "question_number": "5",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "proof",
+      "marks": 4,
+      "question_text": "(i) Mrs. Arora bought the following articles from a departmental store: S. No. Item Price Rate of GST Discount 1. Hair oil ₹ 1200 18% ₹ 100 2. Cashew nuts ₹ 600 12% – Find the: (a) Total GST paid. (b) Total bill amount including GST. (ii) Solve the following inequation. Write down the solution set and represent it on the real number line. −5(𝑥𝑥−9) ≥17 −9𝑥𝑥> 𝑥𝑥+ 2, 𝑥𝑥𝑥𝑥𝑥𝑥 (iii) In the given figure, AC // DE // BF. If AC = 24 cm, EG=8 cm, GB=16 cm, BF=30 cm. (a) Prove ∆GED ~ ∆GBF (b) Find DE (c) DB : AB",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 8,
+      "question_number": "6",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "graph",
+      "marks": 4,
+      "question_text": "(i) The following distribution gives the daily wages of 60 workers of a factory. Daily income in ` Number of workers (f) 200 – 300 300 – 400 400 – 500 500 – 600 600 – 700 700 – 800 Use graph paper to answer this question. Take 2 cm = ` 100 along one axis and 2 cm = 2 workers along the other axis. Draw a histogram and hence find the mode of the given distribution. (ii) The 5th term and the 9th term of an Arithmetic Progression are 4 and –12 respectively. Find: (a) the first term (b) common difference (c) sum of 16 terms of the AP. (iii) A and B are two points on the x-axis and y-axis respectively. (a) Write down the coordinates of A and B. (b) P is a point on AB such that AP : PB = 3 : 1. Using section formula find the coordinates of point P. (c) Find the equation of a line passing through P and perpendicular to AB.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 9,
+      "question_number": "7",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "calculation",
+      "marks": 4,
+      "question_text": "(i) A bag contains 25 cards, numbered through 1 to 25. A card is drawn at random. What is the probability that the number on the card drawn is: (a) multiple of 5 (b) a perfect square (c) a prime number? (ii) A man covers a distance of 100 km, travelling with a uniform speed of x km/hr. Had the speed been 5 km/hr more it would have taken 1 hour less. Find x the original speed. (iii) A solid is in the shape of a hemisphere of radius 7 cm, surmounted by a cone of height 4 cm. The solid is immersed completely in a cylindrical container filled with water to a certain height. If the radius of the cylinder is 14 cm, find the rise in the water level.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 10,
+      "question_number": "8",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "construction",
+      "marks": 4,
+      "question_text": "(i) The following table gives the marks scored by a set of students in an examination. Calculate the mean of the distribution by using the short cut method. Marks Number of Students (f) 0 – 10 10 – 20 20 – 30 30 – 40 40 – 50 50 – 60 (ii) What number must be added to each of the numbers 4, 6, 8, 11 in order to get the four numbers in proportion? (iii) Using ruler and compass construct a triangle ABC in which AB = 6 cm, ∠BAC =120o and AC = 5 cm. Construct a circle passing through A, B and C. Measure and write down the radius of the circle.",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 10,
+      "question_number": "9",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "calculation",
+      "marks": 4,
+      "question_text": "(i) Using Componendo and Dividendo solve for x: √2𝑥𝑥+ 2 + √2𝑥𝑥−1 √2𝑥𝑥+ 2 −√2𝑥𝑥−1 = 3 (ii) Which term of the Arithmetic Progression (A.P.) 15, 30, 45, 60… is 300? Hence find the sum of all the terms of the Arithmetic Progression (A.P.) (iii) From the top of a tower 100 m high a man observes the angles of depression of two ships A and B, on opposite sides of the tower as 45o and 38o respectively. If the foot of the tower and the ships are in the same horizontal line find the distance between the two ships A and B to the nearest metre. (Use Mathematical Tables for this question.)",
+      "options": [],
+      "review_status": "needs_review"
+    },
+    {
+      "page_number": 11,
+      "question_number": "10",
+      "parent_question_number": null,
+      "subpart": null,
+      "question_type": "graph",
+      "marks": 6,
+      "question_text": "(i) Factorize completely using factor theorem: 2x3 – x2 – 13x – 6 (ii) Use graph paper to answer this question. During a medical checkup of 60 students in a school, weights were recorded as follows: Weight (in kg) Number of Students 28 – 30 30 – 32 32 – 34 34 – 36 36 – 38 38 – 40 40 – 42 42 – 44 Taking 2 cm = 2 kg along one axis and 2 cm = 10 students along the other axis draw an ogive. Use your graph to find the: (a) median (b) upper Quartile (c) number of students whose weight is above 37 kg",
+      "options": [],
+      "review_status": "needs_review"
+    }
+  ]
+}

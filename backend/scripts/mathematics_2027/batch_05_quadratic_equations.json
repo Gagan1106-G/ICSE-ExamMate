@@ -1,0 +1,300 @@
+{
+  "examples": [
+    {
+      "topic_id": 5,
+      "subtopic_id": 14,
+      "title": "Solving a quadratic equation by factorisation",
+      "question": "Solve x² − 5x + 6 = 0 by factorisation.",
+      "solution": "Factorise: x² − 5x + 6 = (x − 2)(x − 3) = 0. Therefore x = 2 or x = 3.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 14,
+      "title": "Solving a quadratic equation with a common factor",
+      "question": "Solve 2x² − 8x = 0.",
+      "solution": "Take 2x common: 2x(x − 4) = 0. Therefore x = 0 or x = 4.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 15,
+      "title": "Using the quadratic formula",
+      "question": "Solve x² − 4x + 1 = 0 using the quadratic formula.",
+      "solution": "Here a = 1, b = −4, c = 1. x = [−b ± √(b² − 4ac)]/(2a) = [4 ± √(16 − 4)]/2 = [4 ± √12]/2 = 2 ± √3.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 15,
+      "title": "Solving an equation with the quadratic formula",
+      "question": "Solve 2x² + 3x − 2 = 0 using the quadratic formula.",
+      "solution": "Here a = 2, b = 3, c = −2. Discriminant = 9 + 16 = 25. x = [−3 ± 5]/4. Therefore x = 1/2 or x = −2.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 16,
+      "title": "Finding the nature of roots using the discriminant",
+      "question": "Determine the nature of the roots of x² − 6x + 9 = 0.",
+      "solution": "Here a = 1, b = −6, c = 9. Discriminant D = b² − 4ac = 36 − 36 = 0. Since D = 0, the equation has two equal real roots.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 16,
+      "title": "Identifying distinct real roots",
+      "question": "Determine the nature of the roots of 2x² − 5x + 2 = 0.",
+      "solution": "Here a = 2, b = −5, c = 2. D = b² − 4ac = 25 − 16 = 9. Since D > 0, the equation has two distinct real roots.",
+      "difficulty": "medium",
+      "display_order": 2
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 5,
+      "subtopic_id": 14,
+      "question": "Which are the roots of x² − 7x + 12 = 0?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2 and 6",
+        "B": "3 and 4",
+        "C": "−3 and −4",
+        "D": "1 and 12"
+      },
+      "correct_answer": "B",
+      "explanation": "Factorise: (x − 3)(x − 4) = 0. Hence x = 3 or x = 4.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 14,
+      "question": "Solve x² − 9 = 0.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x = 3 only",
+        "B": "x = −3 only",
+        "C": "x = ±3",
+        "D": "x = ±9"
+      },
+      "correct_answer": "C",
+      "explanation": "x² − 9 = (x − 3)(x + 3) = 0. Thus x = 3 or x = −3.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 14,
+      "question": "Solve x² + 5x + 6 = 0.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x = 2 or 3",
+        "B": "x = −2 or −3",
+        "C": "x = 2 or −3",
+        "D": "x = −2 or 3"
+      },
+      "correct_answer": "B",
+      "explanation": "Factorise: (x + 2)(x + 3) = 0. Hence x = −2 or x = −3.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 14,
+      "question": "What are the roots of 2x² − 10x = 0?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "0 and 5",
+        "B": "2 and 5",
+        "C": "0 and −5",
+        "D": "1 and 5"
+      },
+      "correct_answer": "A",
+      "explanation": "2x² − 10x = 2x(x − 5) = 0. Hence x = 0 or x = 5.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 14,
+      "question": "Which equation has roots 2 and −5?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x² + 3x − 10 = 0",
+        "B": "x² − 3x − 10 = 0",
+        "C": "x² + 7x + 10 = 0",
+        "D": "x² − 7x + 10 = 0"
+      },
+      "correct_answer": "A",
+      "explanation": "An equation with roots 2 and −5 is (x − 2)(x + 5) = 0, which expands to x² + 3x − 10 = 0.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 15,
+      "question": "What is the quadratic formula for ax² + bx + c = 0?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "x = [b ± √(b² − 4ac)]/(2a)",
+        "B": "x = [−b ± √(b² − 4ac)]/(2a)",
+        "C": "x = [−b ± √(b² + 4ac)]/a",
+        "D": "x = [−b ± √(b² − 4ac)]/a"
+      },
+      "correct_answer": "B",
+      "explanation": "The quadratic formula is x = [−b ± √(b² − 4ac)]/(2a).",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 15,
+      "question": "For x² − 5x + 6 = 0, what are the values of a, b and c?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1, 5, 6",
+        "B": "1, −5, 6",
+        "C": "−1, 5, −6",
+        "D": "1, −6, 5"
+      },
+      "correct_answer": "B",
+      "explanation": "Compare with ax² + bx + c = 0. Therefore a = 1, b = −5 and c = 6.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 15,
+      "question": "Find the discriminant of 2x² + 3x − 2 = 0.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "9",
+        "B": "16",
+        "C": "25",
+        "D": "1"
+      },
+      "correct_answer": "C",
+      "explanation": "D = b² − 4ac = 3² − 4(2)(−2) = 9 + 16 = 25.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 15,
+      "question": "Solve x² − 3x + 2 = 0 using the quadratic formula or factorisation.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1 and 2",
+        "B": "−1 and −2",
+        "C": "1 and −2",
+        "D": "−1 and 2"
+      },
+      "correct_answer": "A",
+      "explanation": "x² − 3x + 2 = (x − 1)(x − 2) = 0. Thus the roots are 1 and 2.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 15,
+      "question": "Solve 2x² + x − 3 = 0.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1 and −3/2",
+        "B": "−1 and 3/2",
+        "C": "1 and 3/2",
+        "D": "−1 and −3/2"
+      },
+      "correct_answer": "A",
+      "explanation": "2x² + x − 3 = (2x + 3)(x − 1) = 0. Hence x = 1 or x = −3/2.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 16,
+      "question": "What is the discriminant of a quadratic equation ax² + bx + c = 0?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "b² + 4ac",
+        "B": "b² − 4ac",
+        "C": "a² − 4bc",
+        "D": "c² − 4ab"
+      },
+      "correct_answer": "B",
+      "explanation": "The discriminant is D = b² − 4ac.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 16,
+      "question": "If the discriminant of a quadratic equation is zero, what is the nature of its roots?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Two distinct real roots",
+        "B": "Two equal real roots",
+        "C": "No real roots",
+        "D": "One positive and one negative root"
+      },
+      "correct_answer": "B",
+      "explanation": "When D = 0, the square-root term in the quadratic formula is zero, giving two equal real roots.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 16,
+      "question": "What is the nature of the roots when the discriminant is negative?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Two equal real roots",
+        "B": "Two distinct real roots",
+        "C": "No real roots",
+        "D": "Both roots are zero"
+      },
+      "correct_answer": "C",
+      "explanation": "A negative discriminant gives a negative number under the square root, so the equation has no real roots.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 16,
+      "question": "Find the nature of the roots of x² − 4x + 4 = 0.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Two distinct real roots",
+        "B": "Two equal real roots",
+        "C": "No real roots",
+        "D": "One real root and one non-real root"
+      },
+      "correct_answer": "B",
+      "explanation": "D = (−4)² − 4(1)(4) = 16 − 16 = 0. The roots are equal and real.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 5,
+      "subtopic_id": 16,
+      "question": "For which value of k does x² + 6x + k = 0 have equal roots?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "6",
+        "B": "9",
+        "C": "12",
+        "D": "18"
+      },
+      "correct_answer": "B",
+      "explanation": "For equal roots, D = 0. Thus 36 − 4k = 0, so 4k = 36 and k = 9.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

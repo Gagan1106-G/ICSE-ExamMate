@@ -1,0 +1,74 @@
+ICSE EXAMMATE - SUBJECT-WIDE WORKFLOW PATCH
+Prepared: 2026-12-08
+
+WHAT THIS PATCH CHANGES
+
+1) Explicit subject assignment at upload
+- Upload Documents now offers all active subjects plus Auto-detect.
+- Backend persists the selected subject_id and classification source.
+- Subject-specific question-bank, paper analytics and uploaded topic-material retrieval now honour the explicit assignment, unless conflicting active topic mappings exist. Conflicts are deliberately not silently overridden.
+
+2) Subject upload indicators
+- Adds /api/documents/subject-summary.
+- Subject cards show upload count, question-analysis availability, processing or failure status.
+- Summary includes explicit assignments and high-confidence auto-detected uploads.
+
+3) Search questions across all subjects
+- Adds /api/documents/search-questions.
+- Papers & Materials can search active extracted questions globally or narrow by subject.
+- Each result shows the subject label where an explicit assignment or syllabus mapping is available.
+
+4) Route registration correction
+- Registers question-analysis routes before the documents router's dynamic /{document_id} route.
+- This prevents static endpoints such as /api/documents/question-bank and /api/documents/search-questions from being captured by the generic document detail route.
+
+5) Document deletion
+- Adds a visible Delete action in Papers & Materials with confirmation.
+- The existing authenticated delete endpoint is retained and now removes document-derived LearningExample and PracticeQuestion rows tied to that source document. Shared syllabus topics and lessons are not deleted.
+
+6) Learning actions and readability
+- Makes the existing AI-generated worked-explanation action clearer as an AI Tutor action for uploaded examples/practice material.
+- Improves document-card typography, subject selection control, status indicators and delete styling.
+
+FILES IN THIS PATCH
+- backend/app/api/documents.py
+- backend/app/api/question_analysis.py
+- backend/app/api/learning.py
+- backend/app/main.py
+- backend/app/models/document.py
+- backend/app/schemas/document.py
+- backend/app/schemas/tutor.py
+- backend/app/services/cross_paper_analytics.py
+- backend/app/services/subject_question_bank.py
+- backend/migrations/versions/c81f2e7a91d4_add_document_subject_assignment.py
+- frontend/src/Dashboard.tsx
+- frontend/src/components/WorkspacePages.tsx
+- frontend/src/pages/TopicLearning.tsx
+- frontend/src/services/learningService.ts
+- frontend/src/index.css
+
+APPLY
+1. Make a backup or commit your current project first.
+2. Extract this ZIP into the root of your existing ICSE-ExamMate project, preserving the backend/ and frontend/ folder paths and allowing these listed files to be replaced.
+3. Activate your existing backend virtual environment.
+4. From the backend folder, run:
+   alembic heads
+   alembic upgrade head
+5. Start/restart the backend using your existing command.
+6. From the frontend folder, run:
+   npm ci
+   npm run build
+   npm run dev
+
+IMPORTANT SAFETY NOTES
+- Do not delete old migrations, question-extractor versions, review scripts or source PDFs as part of applying this patch.
+- The migration is additive: documents.subject_id is nullable so existing uploads remain valid. Existing documents continue to use syllabus mapping / filename / content inference until explicitly reassigned.
+- A user-selected subject is not a substitute for approving topic mappings. Existing conflicting mappings remain authoritative and are surfaced for review rather than silently overwritten.
+- Deleting a document deletes its source-linked examples and practice questions. It does not delete shared syllabus chapters, topics, subtopics or lessons.
+
+VALIDATION PERFORMED
+- Python compileall passed for backend application and the new migration.
+- Alembic reports c81f2e7a91d4 as the single migration head.
+- A full backend import/route smoke test could not complete in this packaging environment because python-jose is not installed here. It is listed in the project's backend requirements and should be present in the project's virtual environment.
+- Frontend production build could not be run here because npm dependency installation timed out. Run npm ci and npm run build in your development environment before merging.
+- No live database was attached to the ZIP, so the 10-subject end-to-end content audit still needs to be run against your actual database and representative PDFs for each subject.

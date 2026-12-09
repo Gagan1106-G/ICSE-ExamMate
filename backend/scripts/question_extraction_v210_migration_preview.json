@@ -1,0 +1,15 @@
+{
+  "version": "V2.10",
+  "document_id": 5,
+  "operation": "preview_only",
+  "database_modified": false,
+  "original_records_preserved": 119,
+  "proposed_question_count": 75,
+  "table_count": 4,
+  "matched_visual_count": 7,
+  "unmatched_visual_count": 1,
+  "database_region_count": 317,
+  "database_visual_asset_count": 11,
+  "validation_errors": [],
+  "migration_allowed": true
+}

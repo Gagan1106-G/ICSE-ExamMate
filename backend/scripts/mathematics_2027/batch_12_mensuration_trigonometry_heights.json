@@ -1,0 +1,888 @@
+{
+  "examples": [
+    {
+      "topic_id": 13,
+      "subtopic_id": 39,
+      "title": "Cylinder curved surface area",
+      "question": "Find the curved surface area of a cylinder with radius 7 cm and height 10 cm. Use pi = 22/7.",
+      "solution": "CSA = 2*pi*r*h = 2*(22/7)*7*10 = 440 cm2.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 39,
+      "title": "Cone curved surface area",
+      "question": "A cone has radius 3 cm and slant height 5 cm. Find its curved surface area.",
+      "solution": "CSA = pi*r*l = pi*3*5 = 15*pi cm2.",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 40,
+      "title": "Cylinder total surface area",
+      "question": "Find the total surface area of a cylinder with radius 3 cm and height 4 cm.",
+      "solution": "TSA = 2*pi*r*(r+h) = 2*pi*3*7 = 42*pi cm2.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 40,
+      "title": "Sphere surface area",
+      "question": "Find the surface area of a sphere of radius 7 cm. Use pi = 22/7.",
+      "solution": "Surface area = 4*pi*r2 = 4*(22/7)*49 = 616 cm2.",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 41,
+      "title": "Cylinder volume",
+      "question": "Find the volume of a cylinder with radius 3 cm and height 7 cm.",
+      "solution": "Volume = pi*r2*h = pi*9*7 = 63*pi cm3.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 41,
+      "title": "Cone volume",
+      "question": "A cone has radius 3 cm and height 4 cm. Find its volume.",
+      "solution": "Volume = (1/3)*pi*r2*h = (1/3)*pi*9*4 = 12*pi cm3.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 42,
+      "title": "Combined cylinder and hemisphere",
+      "question": "A solid consists of a cylinder of radius 3 cm and height 5 cm with a hemisphere of the same radius on top. Find its volume.",
+      "solution": "Volume = pi*r2*h + (2/3)*pi*r3 = 45*pi + 18*pi = 63*pi cm3.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 42,
+      "title": "Melting and recasting",
+      "question": "A metal sphere is melted and recast into smaller spheres. What remains unchanged if no metal is lost?",
+      "solution": "The total volume of the metal remains unchanged. Equate the original volume to the sum of the volumes of the smaller spheres.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 43,
+      "title": "Basic trigonometric identity",
+      "question": "If sin theta = 3/5 and theta is acute, find cos theta.",
+      "solution": "Using sin2 theta + cos2 theta = 1, cos2 theta = 1 - 9/25 = 16/25. Since theta is acute, cos theta = 4/5.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 43,
+      "title": "Secant and tangent identity",
+      "question": "If tan theta = 3/4, find sec2 theta.",
+      "solution": "Using 1 + tan2 theta = sec2 theta, sec2 theta = 1 + 9/16 = 25/16.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 44,
+      "title": "Simplifying an identity",
+      "question": "Simplify (1 - cos2 theta)/sin2 theta, where the denominator is non-zero.",
+      "solution": "Since 1 - cos2 theta = sin2 theta, the expression equals 1.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 44,
+      "title": "Verifying an identity",
+      "question": "Show that (sec2 theta - 1) equals tan2 theta.",
+      "solution": "The identity sec2 theta = 1 + tan2 theta gives sec2 theta - 1 = tan2 theta.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 45,
+      "title": "Angle of elevation",
+      "question": "A tower is 20 m high. From a point on level ground, its angle of elevation is 45 degrees. Find the horizontal distance from the point to the tower.",
+      "solution": "tan 45 = 20/d. Since tan 45 = 1, d = 20 m.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 45,
+      "title": "Finding a height",
+      "question": "A tree casts a 10 m shadow when the angle of elevation of the sun is 30 degrees. Find the tree's height in exact form.",
+      "solution": "tan 30 = h/10. Therefore h = 10/sqrt(3) m.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 46,
+      "title": "Angle of depression",
+      "question": "An observer on a 30 m building looks at a car on level ground. The angle of depression is 45 degrees. Find the horizontal distance to the car.",
+      "solution": "The angle of elevation from the car is also 45 degrees. tan 45 = 30/d, so d = 30 m.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 46,
+      "title": "Using angle of depression",
+      "question": "A lighthouse is 40 m high. A boat is observed at an angle of depression of 30 degrees. Find the horizontal distance of the boat from the lighthouse base.",
+      "solution": "tan 30 = 40/d. Hence d = 40*sqrt(3) m.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 47,
+      "title": "Height and distance application",
+      "question": "From a point 20 m from a building, the angle of elevation of its top is 60 degrees. Find the building height above the observer's level.",
+      "solution": "tan 60 = h/20. Hence h = 20*sqrt(3) m.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 47,
+      "title": "Two-dimensional trigonometry",
+      "question": "A person observes the top of a tower at an angle of elevation of 30 degrees from a point 30 m away. Find the tower height above the observer's level.",
+      "solution": "tan 30 = h/30. Therefore h = 30/sqrt(3) = 10*sqrt(3) m.",
+      "difficulty": "medium",
+      "display_order": 2
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 13,
+      "subtopic_id": 39,
+      "question": "The curved surface area of a cylinder is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "pi*r*h",
+        "B": "2*pi*r*h",
+        "C": "2*pi*r*(r+h)",
+        "D": "4*pi*r2"
+      },
+      "correct_answer": "B",
+      "explanation": "The curved surface area of a cylinder is 2*pi*r*h.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 39,
+      "question": "A cylinder has radius 7 cm and height 5 cm. Its curved surface area is (pi = 22/7):",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "110 cm2",
+        "B": "220 cm2",
+        "C": "330 cm2",
+        "D": "440 cm2"
+      },
+      "correct_answer": "B",
+      "explanation": "2*(22/7)*7*5 = 220 cm2.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 39,
+      "question": "The curved surface area of a cone is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "pi*r2",
+        "B": "2*pi*r*h",
+        "C": "pi*r*l",
+        "D": "4*pi*r2"
+      },
+      "correct_answer": "C",
+      "explanation": "The cone's curved surface area is pi*r*l, where l is slant height.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 39,
+      "question": "A cone has radius 7 cm and slant height 10 cm. Its curved surface area is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "110 cm2",
+        "B": "154 cm2",
+        "C": "220 cm2",
+        "D": "440 cm2"
+      },
+      "correct_answer": "C",
+      "explanation": "pi*r*l = (22/7)*7*10 = 220 cm2.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 39,
+      "question": "The curved surface area of a sphere is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2*pi*r2",
+        "B": "3*pi*r2",
+        "C": "4*pi*r2",
+        "D": "pi*r2"
+      },
+      "correct_answer": "C",
+      "explanation": "A sphere has surface area 4*pi*r2.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 40,
+      "question": "The total surface area of a closed cylinder is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2*pi*r*h",
+        "B": "2*pi*r*(r+h)",
+        "C": "pi*r*l",
+        "D": "4*pi*r2"
+      },
+      "correct_answer": "B",
+      "explanation": "TSA includes the curved surface and both circular ends.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 40,
+      "question": "The total surface area of a sphere of radius r is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "pi*r2",
+        "B": "2*pi*r2",
+        "C": "3*pi*r2",
+        "D": "4*pi*r2"
+      },
+      "correct_answer": "D",
+      "explanation": "The surface area of a sphere is 4*pi*r2.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 40,
+      "question": "A cylinder has radius 7 cm and height 3 cm. Its total surface area is (pi = 22/7):",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "220 cm2",
+        "B": "308 cm2",
+        "C": "440 cm2",
+        "D": "616 cm2"
+      },
+      "correct_answer": "C",
+      "explanation": "2*pi*7*(7+3) = 440 cm2.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 40,
+      "question": "A sphere has radius 3 cm. Its surface area is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "9*pi cm2",
+        "B": "18*pi cm2",
+        "C": "27*pi cm2",
+        "D": "36*pi cm2"
+      },
+      "correct_answer": "D",
+      "explanation": "4*pi*3^2 = 36*pi cm2.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 40,
+      "question": "The total surface area of a cone includes:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Only its curved surface",
+        "B": "Its curved surface and circular base",
+        "C": "Only its base",
+        "D": "Two circular bases"
+      },
+      "correct_answer": "B",
+      "explanation": "A cone has one circular base and one curved surface.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 41,
+      "question": "The volume of a cylinder is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "pi*r*h",
+        "B": "pi*r2*h",
+        "C": "2*pi*r*h",
+        "D": "(1/3)*pi*r2*h"
+      },
+      "correct_answer": "B",
+      "explanation": "Cylinder volume = base area times height = pi*r2*h.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 41,
+      "question": "The volume of a cone is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "pi*r2*h",
+        "B": "2*pi*r2*h",
+        "C": "(1/3)*pi*r2*h",
+        "D": "4*pi*r2"
+      },
+      "correct_answer": "C",
+      "explanation": "A cone has one-third the volume of a cylinder with the same base and height.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 41,
+      "question": "A cylinder has radius 2 cm and height 5 cm. Its volume is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10*pi cm3",
+        "B": "15*pi cm3",
+        "C": "20*pi cm3",
+        "D": "25*pi cm3"
+      },
+      "correct_answer": "C",
+      "explanation": "pi*2^2*5 = 20*pi cm3.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 41,
+      "question": "A sphere has radius 3 cm. Its volume is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "9*pi cm3",
+        "B": "18*pi cm3",
+        "C": "27*pi cm3",
+        "D": "36*pi cm3"
+      },
+      "correct_answer": "D",
+      "explanation": "Volume = (4/3)*pi*3^3 = 36*pi cm3.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 41,
+      "question": "A cone and a cylinder have equal base radius and height. The cone's volume is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Equal to the cylinder",
+        "B": "Twice the cylinder",
+        "C": "Half the cylinder",
+        "D": "One-third the cylinder"
+      },
+      "correct_answer": "D",
+      "explanation": "Cone volume is one-third of the corresponding cylinder volume.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 42,
+      "question": "A solid is made by joining a hemisphere to a cylinder of equal radius. Its volume is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "pi*r2*h + (2/3)*pi*r3",
+        "B": "pi*r2*h + 4*pi*r2",
+        "C": "2*pi*r*h",
+        "D": "(1/3)*pi*r2*h"
+      },
+      "correct_answer": "A",
+      "explanation": "Add the cylinder volume and hemisphere volume.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 42,
+      "question": "When a solid is melted and recast without loss of material, which quantity is conserved?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Surface area",
+        "B": "Volume",
+        "C": "Height",
+        "D": "Radius"
+      },
+      "correct_answer": "B",
+      "explanation": "The amount of material is unchanged, so volume is conserved.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 42,
+      "question": "A sphere is recast into 8 identical smaller spheres. If the original radius is R and each smaller radius is r, then:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "R = 2r",
+        "B": "R = 4r",
+        "C": "R = 8r",
+        "D": "R = r/2"
+      },
+      "correct_answer": "A",
+      "explanation": "(4/3)*pi*R3 = 8*(4/3)*pi*r3, so R3 = 8r3 and R = 2r.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 42,
+      "question": "The volume of a solid made from two non-overlapping solids is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "The difference of their volumes always",
+        "B": "The sum of their volumes",
+        "C": "Their average volume",
+        "D": "The product of their volumes"
+      },
+      "correct_answer": "B",
+      "explanation": "For joined non-overlapping parts, add the individual volumes.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 13,
+      "subtopic_id": 42,
+      "question": "A cylinder and a cone have the same base radius and height. Their combined volume is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "(4/3)*pi*r2*h",
+        "B": "(2/3)*pi*r2*h",
+        "C": "(1/3)*pi*r2*h",
+        "D": "2*pi*r2*h"
+      },
+      "correct_answer": "A",
+      "explanation": "Cylinder volume pi*r2*h plus cone volume (1/3)*pi*r2*h gives (4/3)*pi*r2*h.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 43,
+      "question": "Which is a standard trigonometric identity?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "sin theta + cos theta = 1",
+        "B": "sin2 theta + cos2 theta = 1",
+        "C": "tan theta = sin theta + cos theta",
+        "D": "sec theta + cosec theta = 1"
+      },
+      "correct_answer": "B",
+      "explanation": "The fundamental identity is sin2 theta + cos2 theta = 1.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 43,
+      "question": "If sin theta = 3/5 and theta is acute, cos theta equals:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "3/5",
+        "B": "4/5",
+        "C": "5/4",
+        "D": "5/3"
+      },
+      "correct_answer": "B",
+      "explanation": "cos2 theta = 1 - 9/25 = 16/25; the positive root is 4/5.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 43,
+      "question": "The identity connecting tan theta and sec theta is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1 + tan2 theta = sec2 theta",
+        "B": "1 + sec2 theta = tan2 theta",
+        "C": "tan2 theta - sec2 theta = 1",
+        "D": "tan theta = sec theta"
+      },
+      "correct_answer": "A",
+      "explanation": "This is one of the standard trigonometric identities.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 43,
+      "question": "If tan theta = 3/4, then sec2 theta equals:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "7/16",
+        "B": "9/16",
+        "C": "16/25",
+        "D": "25/16"
+      },
+      "correct_answer": "D",
+      "explanation": "sec2 theta = 1 + tan2 theta = 1 + 9/16 = 25/16.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 43,
+      "question": "The identity connecting cot theta and cosec theta is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1 + cot2 theta = cosec2 theta",
+        "B": "1 + cosec2 theta = cot2 theta",
+        "C": "cot2 theta + cosec2 theta = 1",
+        "D": "cot theta = cosec theta"
+      },
+      "correct_answer": "A",
+      "explanation": "The standard identity is 1 + cot2 theta = cosec2 theta.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 44,
+      "question": "Simplify (1 - cos2 theta)/sin2 theta, where defined:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "sin theta",
+        "D": "cos theta"
+      },
+      "correct_answer": "B",
+      "explanation": "Using 1 - cos2 theta = sin2 theta, the ratio is 1.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 44,
+      "question": "Simplify (sec2 theta - 1)/tan2 theta, where defined:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "tan theta"
+      },
+      "correct_answer": "B",
+      "explanation": "Since sec2 theta - 1 = tan2 theta, the ratio is 1.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 44,
+      "question": "Which expression is equal to 1 - sin2 theta?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "tan2 theta",
+        "B": "cos2 theta",
+        "C": "sec2 theta",
+        "D": "cosec2 theta"
+      },
+      "correct_answer": "B",
+      "explanation": "From sin2 theta + cos2 theta = 1, the expression equals cos2 theta.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 44,
+      "question": "Simplify (cosec2 theta - 1)/cot2 theta, where defined:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "cosec theta"
+      },
+      "correct_answer": "B",
+      "explanation": "cosec2 theta - 1 = cot2 theta, so the ratio is 1.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 14,
+      "subtopic_id": 44,
+      "question": "Which identity can be used to replace sec2 theta - tan2 theta?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "sin2 theta",
+        "D": "cos2 theta"
+      },
+      "correct_answer": "B",
+      "explanation": "Since sec2 theta = 1 + tan2 theta, their difference is 1.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 45,
+      "question": "The angle of elevation is measured:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Downward from the horizontal",
+        "B": "Upward from the horizontal",
+        "C": "From the vertical only",
+        "D": "Between two vertical lines"
+      },
+      "correct_answer": "B",
+      "explanation": "It is the angle between the horizontal and the line of sight to an object above the observer.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 45,
+      "question": "A tower is 10 m high. The horizontal distance is 10 m. The angle of elevation is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "30 degrees",
+        "B": "45 degrees",
+        "C": "60 degrees",
+        "D": "90 degrees"
+      },
+      "correct_answer": "B",
+      "explanation": "tan theta = 10/10 = 1, so theta = 45 degrees.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 45,
+      "question": "If the angle of elevation is 30 degrees and the horizontal distance is 12 m, the height is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4*sqrt(3) m",
+        "B": "6*sqrt(3) m",
+        "C": "12*sqrt(3) m",
+        "D": "24 m"
+      },
+      "correct_answer": "A",
+      "explanation": "h = 12*tan 30 = 12/sqrt(3) = 4*sqrt(3) m.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 45,
+      "question": "Which ratio relates the opposite side and adjacent side of a right triangle?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Sine",
+        "B": "Cosine",
+        "C": "Tangent",
+        "D": "Secant"
+      },
+      "correct_answer": "C",
+      "explanation": "tan theta = opposite/adjacent.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 45,
+      "question": "A 15 m pole casts a 15 m shadow. The sun's angle of elevation is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "30 degrees",
+        "B": "45 degrees",
+        "C": "60 degrees",
+        "D": "75 degrees"
+      },
+      "correct_answer": "B",
+      "explanation": "tan theta = 15/15 = 1, so theta = 45 degrees.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 46,
+      "question": "The angle of depression is measured:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Upward from the horizontal",
+        "B": "Downward from the horizontal",
+        "C": "From the vertical",
+        "D": "Between two vertical lines"
+      },
+      "correct_answer": "B",
+      "explanation": "It is the angle between the horizontal and the downward line of sight.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 46,
+      "question": "The angle of depression from a building to a car is 35 degrees. The angle of elevation from the car to the building top is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "35 degrees",
+        "B": "55 degrees",
+        "C": "70 degrees",
+        "D": "145 degrees"
+      },
+      "correct_answer": "A",
+      "explanation": "The horizontal lines are parallel, so alternate interior angles are equal.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 46,
+      "question": "A lighthouse is 20 m high. The angle of depression to a boat is 45 degrees. Its horizontal distance from the base is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10 m",
+        "B": "20 m",
+        "C": "20*sqrt(2) m",
+        "D": "40 m"
+      },
+      "correct_answer": "B",
+      "explanation": "tan 45 = 20/d, so d = 20 m.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 46,
+      "question": "An observer looks down at an object. The line of sight is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Above the horizontal",
+        "B": "Below the horizontal",
+        "C": "Vertical upward",
+        "D": "Parallel to the ground"
+      },
+      "correct_answer": "B",
+      "explanation": "A downward line of sight forms an angle of depression below the horizontal.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 46,
+      "question": "A building is 30 m high and the angle of depression to a point on level ground is 30 degrees. The horizontal distance is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10*sqrt(3) m",
+        "B": "30 m",
+        "C": "30*sqrt(3) m",
+        "D": "60 m"
+      },
+      "correct_answer": "C",
+      "explanation": "tan 30 = 30/d, hence d = 30*sqrt(3) m.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 47,
+      "question": "From a point 10 m away, the angle of elevation of a tower is 60 degrees. Its height above the point is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10/sqrt(3) m",
+        "B": "10 m",
+        "C": "10*sqrt(3) m",
+        "D": "20 m"
+      },
+      "correct_answer": "C",
+      "explanation": "h = 10*tan 60 = 10*sqrt(3) m.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 47,
+      "question": "A ladder 10 m long makes an angle of 30 degrees with the ground. The vertical height reached is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5 m",
+        "B": "5*sqrt(3) m",
+        "C": "10*sqrt(3) m",
+        "D": "20 m"
+      },
+      "correct_answer": "A",
+      "explanation": "Height = 10*sin 30 = 5 m.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 47,
+      "question": "A tree is 12 m high and the angle of elevation from a point is 30 degrees. The horizontal distance is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4*sqrt(3) m",
+        "B": "6*sqrt(3) m",
+        "C": "12*sqrt(3) m",
+        "D": "24 m"
+      },
+      "correct_answer": "C",
+      "explanation": "tan 30 = 12/d, so d = 12*sqrt(3) m.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 47,
+      "question": "A ramp rises 3 m over a horizontal distance of 4 m. If theta is its angle with the horizontal, tan theta is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "3/4",
+        "B": "4/3",
+        "C": "3/5",
+        "D": "4/5"
+      },
+      "correct_answer": "A",
+      "explanation": "tan theta = vertical rise/horizontal distance = 3/4.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 15,
+      "subtopic_id": 47,
+      "question": "A person stands 20 m from a tower. The angle of elevation is 45 degrees. The tower is how much higher than the person's eye level?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10 m",
+        "B": "20 m",
+        "C": "20*sqrt(2) m",
+        "D": "40 m"
+      },
+      "correct_answer": "B",
+      "explanation": "Height difference = 20*tan 45 = 20 m.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

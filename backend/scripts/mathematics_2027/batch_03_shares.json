@@ -1,0 +1,398 @@
+{
+  "examples": [
+    {
+      "topic_id": 3,
+      "subtopic_id": 8,
+      "title": "Finding the total face value of shares",
+      "question": "A person owns 40 shares of face value ₹10 each. Find the total face value of the shares.",
+      "solution": "Total face value = Number of shares × Face value per share = 40 × 10 = ₹400.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 8,
+      "title": "Finding the number of shares owned",
+      "question": "The total face value of a shareholding is ₹1,000. Each share has a face value of ₹20. Find the number of shares.",
+      "solution": "Number of shares = Total face value ÷ Face value per share = 1000 ÷ 20 = 50 shares.",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 9,
+      "title": "Calculating the cost of shares at market value",
+      "question": "A person purchases 25 shares at a market value of ₹120 each. Find the total purchase cost, excluding brokerage.",
+      "solution": "Total cost = Number of shares × Market value = 25 × 120 = ₹3,000.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 9,
+      "title": "Calculating premium over face value",
+      "question": "A share has a face value of ₹50 and a market value of ₹65. Find the premium per share and the total premium on 40 shares.",
+      "solution": "Premium per share = Market value − Face value = 65 − 50 = ₹15. Total premium = 40 × 15 = ₹600.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 10,
+      "title": "Calculating annual dividend",
+      "question": "A person owns 100 shares of face value ₹10 each. The company declares a dividend of 8%. Calculate the annual dividend.",
+      "solution": "Dividend per share = 8% of ₹10 = ₹0.80. Total dividend = 100 × 0.80 = ₹80.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 10,
+      "title": "Finding dividend from the number of shares",
+      "question": "A person owns 75 shares of face value ₹20 each. If the dividend rate is 12%, calculate the total dividend.",
+      "solution": "Dividend per share = 12% of 20 = ₹2.40. Total dividend = 75 × 2.40 = ₹180.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 11,
+      "title": "Calculating percentage rate of return",
+      "question": "A person invests ₹2,000 in shares and receives an annual dividend of ₹160. Find the rate of return.",
+      "solution": "Rate of return = (Annual dividend ÷ Investment) × 100 = (160 ÷ 2000) × 100 = 8%.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 11,
+      "title": "Finding annual return on a market investment",
+      "question": "A person buys 50 shares at ₹80 each. Each share has a face value of ₹50 and the declared dividend is 10%. Calculate the annual rate of return on the investment.",
+      "solution": "Investment = 50 × 80 = ₹4,000. Dividend per share = 10% of face value ₹50 = ₹5. Total annual dividend = 50 × 5 = ₹250. Rate of return = (250 ÷ 4000) × 100 = 6.25%.",
+      "difficulty": "hard",
+      "display_order": 2
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 3,
+      "subtopic_id": 8,
+      "question": "What is the total face value of 30 shares of ₹10 each?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹100",
+        "B": "₹300",
+        "C": "₹30",
+        "D": "₹400"
+      },
+      "correct_answer": "B",
+      "explanation": "Total face value = 30 × 10 = ₹300.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 8,
+      "question": "A person owns 60 shares of face value ₹5 each. Find the total face value.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹65",
+        "B": "₹250",
+        "C": "₹300",
+        "D": "₹600"
+      },
+      "correct_answer": "C",
+      "explanation": "Total face value = 60 × 5 = ₹300.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 8,
+      "question": "How many shares of face value ₹20 make a total face value of ₹1,000?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "20",
+        "B": "40",
+        "C": "50",
+        "D": "100"
+      },
+      "correct_answer": "C",
+      "explanation": "Number of shares = 1000 ÷ 20 = 50.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 8,
+      "question": "Which value is printed as the nominal value of a share?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Face value",
+        "B": "Market value",
+        "C": "Dividend",
+        "D": "Rate of return"
+      },
+      "correct_answer": "A",
+      "explanation": "The face value is the nominal value assigned to a share.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 8,
+      "question": "A person holds 125 shares of face value ₹8 each. What is the total face value?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹800",
+        "B": "₹1,000",
+        "C": "₹1,250",
+        "D": "₹1,500"
+      },
+      "correct_answer": "B",
+      "explanation": "Total face value = 125 × 8 = ₹1,000.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 9,
+      "question": "A share with a market value of ₹75 is purchased. What is the cost of 20 such shares, excluding charges?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹750",
+        "B": "₹1,250",
+        "C": "₹1,500",
+        "D": "₹2,000"
+      },
+      "correct_answer": "C",
+      "explanation": "Total cost = 20 × 75 = ₹1,500.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 9,
+      "question": "A share has face value ₹40 and market value ₹55. What is the premium per share?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹10",
+        "B": "₹15",
+        "C": "₹40",
+        "D": "₹95"
+      },
+      "correct_answer": "B",
+      "explanation": "Premium = Market value − Face value = 55 − 40 = ₹15.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 9,
+      "question": "A share of face value ₹100 is quoted at ₹90. What is the market value below face value called?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Premium",
+        "B": "Dividend",
+        "C": "Discount",
+        "D": "Return"
+      },
+      "correct_answer": "C",
+      "explanation": "When market value is less than face value, the share is said to be at a discount.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 9,
+      "question": "A person purchases 40 shares at ₹125 each. Find the total cost excluding brokerage.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹4,000",
+        "B": "₹4,500",
+        "C": "₹5,000",
+        "D": "₹5,500"
+      },
+      "correct_answer": "C",
+      "explanation": "Total cost = 40 × 125 = ₹5,000.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 9,
+      "question": "A share has face value ₹80 and market value ₹72. Find the discount per share.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹8",
+        "B": "₹10",
+        "C": "₹72",
+        "D": "₹152"
+      },
+      "correct_answer": "A",
+      "explanation": "Discount = Face value − Market value = 80 − 72 = ₹8.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 10,
+      "question": "A company declares 10% dividend on shares of face value ₹10. What is the dividend per share?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹1",
+        "B": "₹10",
+        "C": "₹0.10",
+        "D": "₹2"
+      },
+      "correct_answer": "A",
+      "explanation": "Dividend per share = 10% of 10 = ₹1.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 10,
+      "question": "A person owns 100 shares of face value ₹20 each. The dividend rate is 5%. Find the total dividend.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹50",
+        "B": "₹100",
+        "C": "₹200",
+        "D": "₹500"
+      },
+      "correct_answer": "B",
+      "explanation": "Dividend per share = 5% of 20 = ₹1. Total dividend = 100 × 1 = ₹100.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 10,
+      "question": "The face value of a share is ₹50 and the declared dividend is 8%. Find the dividend per share.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹2",
+        "B": "₹4",
+        "C": "₹5",
+        "D": "₹8"
+      },
+      "correct_answer": "B",
+      "explanation": "Dividend per share = 8% of 50 = ₹4.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 10,
+      "question": "A person owns 80 shares of face value ₹25 each. The dividend rate is 12%. Calculate the total dividend.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹200",
+        "B": "₹240",
+        "C": "₹250",
+        "D": "₹300"
+      },
+      "correct_answer": "B",
+      "explanation": "Dividend per share = 12% of 25 = ₹3. Total dividend = 80 × 3 = ₹240.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 10,
+      "question": "Dividend declared on shares is normally calculated as a percentage of which value?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Market value",
+        "B": "Purchase cost",
+        "C": "Face value",
+        "D": "Total investment"
+      },
+      "correct_answer": "C",
+      "explanation": "In the standard ICSE share and dividend calculations, the dividend percentage is applied to the face value of a share.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 11,
+      "question": "An investment of ₹2,000 gives an annual dividend of ₹160. Find the rate of return.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "6%",
+        "B": "8%",
+        "C": "10%",
+        "D": "12%"
+      },
+      "correct_answer": "B",
+      "explanation": "Rate of return = (160 ÷ 2000) × 100 = 8%.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 11,
+      "question": "A person invests ₹5,000 and receives an annual dividend of ₹250. Calculate the rate of return.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4%",
+        "B": "5%",
+        "C": "6%",
+        "D": "8%"
+      },
+      "correct_answer": "B",
+      "explanation": "Rate of return = (250 ÷ 5000) × 100 = 5%.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 11,
+      "question": "A person buys 20 shares at ₹50 each and receives a total annual dividend of ₹100. Find the rate of return.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5%",
+        "B": "8%",
+        "C": "10%",
+        "D": "12%"
+      },
+      "correct_answer": "C",
+      "explanation": "Investment = 20 × 50 = ₹1,000. Rate of return = (100 ÷ 1000) × 100 = 10%.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 11,
+      "question": "A person buys 40 shares at ₹75 each. The total annual dividend is ₹180. Find the rate of return.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4%",
+        "B": "5%",
+        "C": "6%",
+        "D": "8%"
+      },
+      "correct_answer": "C",
+      "explanation": "Investment = 40 × 75 = ₹3,000. Rate of return = (180 ÷ 3000) × 100 = 6%. The correct option is C.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 3,
+      "subtopic_id": 11,
+      "question": "A person buys 100 shares at ₹80 each. The face value is ₹50 and dividend is 8%. Find the rate of return on the investment.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4%",
+        "B": "5%",
+        "C": "6%",
+        "D": "8%"
+      },
+      "correct_answer": "B",
+      "explanation": "Dividend per share = 8% of 50 = ₹4. Total dividend = 100 × 4 = ₹400. Investment = 100 × 80 = ₹8,000. Return = (400 ÷ 8000) × 100 = 5%.",
+      "difficulty": "hard",
+      "marks": 1
+    }
+  ]
+}

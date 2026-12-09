@@ -1,0 +1,46 @@
+ICSE EXAMMATE ZIP REVIEW NOTES
+Reviewed archive: ICSE-ExamMate(2).zip
+Review date: 2026-12-08
+
+PROJECT STRUCTURE FOUND
+- FastAPI + SQLAlchemy + Alembic backend.
+- React + TypeScript + Vite frontend.
+- Existing 10 subject UI codes: MAT, PHY, CHE, BIO, ENG-L, ENG-LIT, HIS, GEO, COMP, KAN.
+- Existing document processing runs, page extraction, visual assets/regions, question extractor versions, topic-mapping review, paper-learning selection registry and tutor retrieval are present.
+
+IMPORTANT WORKFLOW FINDINGS
+1. The upload form did not send a subject_id. The documents table had no explicit subject assignment. Subject recognition depended on filename/content inference or question-topic mappings.
+2. The question-bank API routes use static paths under /api/documents, but the generic documents detail route /{document_id} was registered first in app/main.py. Static routes need to be registered before that generic route. The patch fixes the order.
+3. The existing delete API was present, but the Papers & Materials UI did not show a Delete action.
+4. Document deletion previously relied on document-level foreign-key behavior; source-derived LearningExample and PracticeQuestion rows use SET NULL for source_document_id. The patch explicitly removes only those source-linked learning rows when their source document is deleted.
+5. Papers & Materials already had a subject-specific question bank, but no global all-subject extracted-question search endpoint. The patch adds one.
+6. TopicLearning already had calls to generate worked explanations from uploaded questions. The patch makes the AI Tutor action more obvious instead of creating a second explanation pipeline.
+
+CLEANUP GUIDANCE
+Safe generated/runtime artifacts to exclude from source control or recreate when needed:
+- frontend/node_modules/
+- frontend/dist/ (if present)
+- backend/**/__pycache__/
+- backend/**/*.pyc and *.pyo
+- local virtual environments (.venv/, venv/)
+
+Keep these until the project is fully verified:
+- Alembic migration files and migration history.
+- Current question extractor versions and the active parser.
+- Current document-review, topic-mapping and paper-learning-selection code.
+- Syllabus JSON and seed/import scripts.
+- Existing scripts used to reproduce the Mathematics document/question audit.
+
+Archive outside the runtime source tree rather than deleting immediately:
+- *.bak, *.backup*, *.pre_review.bak files.
+- Old question extraction preview JSON files and generated contact-sheet PNGs.
+- One-off inspection scripts after their findings have been recorded.
+
+Do not delete uploaded source PDFs, database rows, migration revisions or question extraction versions based only on filename. Confirm references and active use first.
+
+VALIDATION LIMITS
+- Python compileall passed.
+- Alembic reports a single head after adding c81f2e7a91d4.
+- Full app import/route smoke test was blocked in this environment by missing python-jose (python-jose is listed in the backend requirements; use the project's virtual environment).
+- Frontend npm ci timed out in this environment, so a Vite/TypeScript production build remains to be run locally.
+- The ZIP does not contain a usable live database. The actual all-10-subject test must be performed against the user's local PostgreSQL database and one representative PDF per subject.

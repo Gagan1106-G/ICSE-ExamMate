@@ -1,0 +1,666 @@
+{
+  "document_id": 7,
+  "source_processing_run_id": 7,
+  "question_extraction_run_id": 10,
+  "proposal_version": "visual-table-association-v2",
+  "associations": [
+    {
+      "region_id": 1048,
+      "page_number": 4,
+      "question_id": 552,
+      "question_number": "1(vii)",
+      "role": "diagram",
+      "description": "Sphere and hemisphere illustration",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 47,
+      "source_bbox": [
+        217.5,
+        155.69650268554688,
+        385.4389953613281,
+        232.14599609375
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_04_region_1048.png",
+      "crop_width": 283,
+      "crop_height": 146,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1047,
+      "page_number": 4,
+      "question_id": 553,
+      "question_number": "1(viii)",
+      "role": "diagram",
+      "description": "Cyclic quadrilateral illustration",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 47,
+      "source_bbox": [
+        214.4250030517578,
+        414.9670104980469,
+        391.85198974609375,
+        547.1167602539062
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_04_region_1047.png",
+      "crop_width": 297,
+      "crop_height": 229,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1087,
+      "page_number": 6,
+      "question_id": 558,
+      "question_number": "1(xiii)",
+      "role": "diagram",
+      "description": "Right-angled triangle AOB",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 49,
+      "source_bbox": [
+        178.64999389648438,
+        331.2179870605469,
+        427.5998840332031,
+        531.7351684570312
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_06_region_1087.png",
+      "crop_width": 405,
+      "crop_height": 332,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1133,
+      "page_number": 8,
+      "question_id": 565,
+      "question_number": "2(iii)",
+      "role": "diagram",
+      "description": "Circle and tangent illustration",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 51,
+      "source_bbox": [
+        214.64999389648438,
+        149.801025390625,
+        391.1417236328125,
+        265.80078125
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_08_region_1133.png",
+      "crop_width": 296,
+      "crop_height": 205,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1134,
+      "page_number": 8,
+      "question_id": 569,
+      "question_number": "3(ii)",
+      "role": "diagram",
+      "description": "Eye-drop bottle illustration",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 51,
+      "source_bbox": [
+        385.3000793457031,
+        496.84600830078125,
+        483.79998779296875,
+        665.8458862304688
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_08_region_1134.png",
+      "crop_width": 179,
+      "crop_height": 284,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1162,
+      "page_number": 9,
+      "question_id": 581,
+      "question_number": "4(iii)",
+      "role": "diagram",
+      "description": "Similar triangles illustration",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 52,
+      "source_bbox": [
+        324.0500183105469,
+        550.5250244140625,
+        484.29998779296875,
+        665.5243530273438
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_09_region_1162.png",
+      "crop_width": 271,
+      "crop_height": 204,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1172,
+      "page_number": 10,
+      "question_id": 585,
+      "question_number": "5(i)",
+      "role": "graph",
+      "description": "Histogram image",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 53,
+      "source_bbox": [
+        123.19999694824219,
+        180.648193359375,
+        487.2230224609375,
+        568.447998046875
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_10_region_1172.png",
+      "crop_width": 577,
+      "crop_height": 613,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1174,
+      "page_number": 10,
+      "question_id": 585,
+      "question_number": "5(i)",
+      "role": "graph_vector_component",
+      "description": "Vector component of histogram",
+      "source_type": "pdf_vector_drawing",
+      "visual_asset_id": 53,
+      "source_bbox": [
+        261.8999938964844,
+        191.64501953125,
+        453.45001220703125,
+        229.89501953125
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_10_region_1174.png",
+      "crop_width": 319,
+      "crop_height": 88,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1206,
+      "page_number": 11,
+      "question_id": 597,
+      "question_number": "6(ii)",
+      "role": "table_grid_component",
+      "description": "Frequency-table grid",
+      "source_type": "pdf_vector_drawing",
+      "visual_asset_id": 54,
+      "source_bbox": [
+        119.69999694824219,
+        553.43896484375,
+        488.0409851074219,
+        625.3800048828125
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_11_region_1206.png",
+      "crop_width": 584,
+      "crop_height": 139,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1231,
+      "page_number": 12,
+      "question_id": 599,
+      "question_number": "7(i)",
+      "role": "diagram",
+      "description": "Flagpole illustration",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 55,
+      "source_bbox": [
+        283.1499938964844,
+        199.39898681640625,
+        444.0989990234375,
+        352.5469970703125
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_12_region_1231.png",
+      "crop_width": 273,
+      "crop_height": 260,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1232,
+      "page_number": 12,
+      "question_id": 600,
+      "question_number": "7(ii)",
+      "role": "table_grid_component",
+      "description": "Weight-distribution table grid",
+      "source_type": "pdf_vector_drawing",
+      "visual_asset_id": 55,
+      "source_bbox": [
+        183.77999877929688,
+        401.0999755859375,
+        423.96099853515625,
+        579.9000244140625
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_12_region_1232.png",
+      "crop_width": 391,
+      "crop_height": 299,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1267,
+      "page_number": 14,
+      "question_id": 615,
+      "question_number": "9(ii)",
+      "role": "graph",
+      "description": "Coordinate graph",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 57,
+      "source_bbox": [
+        125.0999984741211,
+        145.94827270507812,
+        481.8498229980469,
+        546.18798828125
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_14_region_1267.png",
+      "crop_width": 566,
+      "crop_height": 632,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1286,
+      "page_number": 15,
+      "question_id": 618,
+      "question_number": "9(iii)",
+      "role": "diagram",
+      "description": "Composite solid illustration",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 58,
+      "source_bbox": [
+        246.72509765625,
+        251.093994140625,
+        361.0178527832031,
+        497.4437561035156
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_15_region_1286.png",
+      "crop_width": 202,
+      "crop_height": 401,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1301,
+      "page_number": 16,
+      "question_id": 624,
+      "question_number": "10(ii)",
+      "role": "table_grid_component",
+      "description": "Probability-table grid",
+      "source_type": "pdf_vector_drawing",
+      "visual_asset_id": 59,
+      "source_bbox": [
+        114.5999984741211,
+        149.4000244140625,
+        489.5400085449219,
+        195.5999755859375
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_16_region_1301.png",
+      "crop_width": 594,
+      "crop_height": 100,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "region_id": 1300,
+      "page_number": 16,
+      "question_id": 628,
+      "question_number": "10(iii)",
+      "role": "diagram",
+      "description": "Circle geometry illustration",
+      "source_type": "pdf_image_object",
+      "visual_asset_id": 59,
+      "source_bbox": [
+        205.72500610351562,
+        340.19036865234375,
+        398.42486572265625,
+        553.135009765625
+      ],
+      "page_size": [
+        612.0,
+        792.0
+      ],
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_16_region_1300.png",
+      "crop_width": 320,
+      "crop_height": 350,
+      "review_status": "proposed_not_yet_approved"
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "doc7_q6ii_frequency",
+      "page_number": 11,
+      "question_number": "6(ii)",
+      "method": "step_deviation",
+      "context": "Assumed mean = 28",
+      "source_region_ids": [
+        1193,
+        1194,
+        1195,
+        1196,
+        1197,
+        1198,
+        1199,
+        1206
+      ],
+      "columns": [
+        "Class interval",
+        "Frequency"
+      ],
+      "rows": [
+        [
+          "0–8",
+          "10"
+        ],
+        [
+          "8–16",
+          "20"
+        ],
+        [
+          "16–24",
+          "14"
+        ],
+        [
+          "24–32",
+          "16"
+        ],
+        [
+          "32–40",
+          "18"
+        ],
+        [
+          "40–48",
+          "22"
+        ]
+      ],
+      "validation": {
+        "frequency_total": 100
+      },
+      "question_id": 597,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "table_id": "doc7_q7ii_weight_distribution",
+      "page_number": 12,
+      "question_number": "7(ii)",
+      "source_region_ids": [
+        1217,
+        1218,
+        1219,
+        1220,
+        1221,
+        1222,
+        1223,
+        1224,
+        1225,
+        1232
+      ],
+      "columns": [
+        "Weight (kg)",
+        "Number of students"
+      ],
+      "rows": [
+        [
+          "35–40",
+          "4"
+        ],
+        [
+          "40–45",
+          "6"
+        ],
+        [
+          "45–50",
+          "10"
+        ],
+        [
+          "50–55",
+          "24"
+        ],
+        [
+          "55–60",
+          "26"
+        ],
+        [
+          "60–65",
+          "17"
+        ],
+        [
+          "65–70",
+          "8"
+        ],
+        [
+          "70–75",
+          "5"
+        ]
+      ],
+      "validation": {
+        "student_total": 100
+      },
+      "question_id": 600,
+      "review_status": "proposed_not_yet_approved"
+    },
+    {
+      "table_id": "doc7_q10ii_family_probability",
+      "page_number": 16,
+      "question_number": "10(ii)",
+      "source_region_ids": [
+        1290,
+        1291,
+        1301
+      ],
+      "columns": [
+        "Number of girl children",
+        "2",
+        "1",
+        "0",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Number of families",
+          "95",
+          "165",
+          "40",
+          "300"
+        ]
+      ],
+      "validation": {
+        "family_total": 300,
+        "sum_of_category_counts": 300
+      },
+      "question_id": 624,
+      "review_status": "proposed_not_yet_approved"
+    }
+  ],
+  "excluded_regions": [
+    {
+      "region_id": 987,
+      "page_number": 1,
+      "reason": "Whole-page layout decoration, not a question illustration."
+    }
+  ],
+  "errors": [],
+  "database_modified": false,
+  "crop_audit": [
+    {
+      "region_id": 1048,
+      "question_number": "1(vii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_04_region_1048.png",
+      "width": 283,
+      "height": 146,
+      "file_size_bytes": 12533,
+      "exists": true
+    },
+    {
+      "region_id": 1047,
+      "question_number": "1(viii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_04_region_1047.png",
+      "width": 297,
+      "height": 229,
+      "file_size_bytes": 21400,
+      "exists": true
+    },
+    {
+      "region_id": 1087,
+      "question_number": "1(xiii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_06_region_1087.png",
+      "width": 405,
+      "height": 332,
+      "file_size_bytes": 13668,
+      "exists": true
+    },
+    {
+      "region_id": 1133,
+      "question_number": "2(iii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_08_region_1133.png",
+      "width": 296,
+      "height": 205,
+      "file_size_bytes": 15660,
+      "exists": true
+    },
+    {
+      "region_id": 1134,
+      "question_number": "3(ii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_08_region_1134.png",
+      "width": 179,
+      "height": 284,
+      "file_size_bytes": 15882,
+      "exists": true
+    },
+    {
+      "region_id": 1162,
+      "question_number": "4(iii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_09_region_1162.png",
+      "width": 271,
+      "height": 204,
+      "file_size_bytes": 13203,
+      "exists": true
+    },
+    {
+      "region_id": 1172,
+      "question_number": "5(i)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_10_region_1172.png",
+      "width": 577,
+      "height": 613,
+      "file_size_bytes": 581489,
+      "exists": true
+    },
+    {
+      "region_id": 1174,
+      "question_number": "5(i)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_10_region_1174.png",
+      "width": 319,
+      "height": 88,
+      "file_size_bytes": 29178,
+      "exists": true
+    },
+    {
+      "region_id": 1206,
+      "question_number": "6(ii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_11_region_1206.png",
+      "width": 584,
+      "height": 139,
+      "file_size_bytes": 10412,
+      "exists": true
+    },
+    {
+      "region_id": 1231,
+      "question_number": "7(i)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_12_region_1231.png",
+      "width": 273,
+      "height": 260,
+      "file_size_bytes": 17792,
+      "exists": true
+    },
+    {
+      "region_id": 1232,
+      "question_number": "7(ii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_12_region_1232.png",
+      "width": 391,
+      "height": 299,
+      "file_size_bytes": 16017,
+      "exists": true
+    },
+    {
+      "region_id": 1267,
+      "question_number": "9(ii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_14_region_1267.png",
+      "width": 566,
+      "height": 632,
+      "file_size_bytes": 599202,
+      "exists": true
+    },
+    {
+      "region_id": 1286,
+      "question_number": "9(iii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_15_region_1286.png",
+      "width": 202,
+      "height": 401,
+      "file_size_bytes": 24404,
+      "exists": true
+    },
+    {
+      "region_id": 1301,
+      "question_number": "10(ii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_16_region_1301.png",
+      "width": 594,
+      "height": 100,
+      "file_size_bytes": 10195,
+      "exists": true
+    },
+    {
+      "region_id": 1300,
+      "question_number": "10(iii)",
+      "path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_16_region_1300.png",
+      "width": 320,
+      "height": 350,
+      "file_size_bytes": 40165,
+      "exists": true
+    }
+  ],
+  "table_validation": {
+    "6(ii)_frequency_total": 100,
+    "7(ii)_student_total": 100,
+    "10(ii)_family_total": 300,
+    "all_checks_passed": true
+  }
+}

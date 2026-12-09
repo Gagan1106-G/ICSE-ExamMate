@@ -1,0 +1,300 @@
+{
+  "examples": [
+    {
+      "topic_id": 6,
+      "subtopic_id": 17,
+      "title": "Finding the fourth proportional",
+      "question": "Find the fourth proportional to 4, 6 and 8.",
+      "solution": "Let the fourth proportional be x. Then 4:6 = 8:x. By cross multiplication, 4x = 48. Therefore x = 12.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 17,
+      "title": "Using the product property of proportion",
+      "question": "If 3:5 = 9:x, find x.",
+      "solution": "Using the property of proportion, 3/5 = 9/x. Cross multiplication gives 3x = 45. Therefore x = 15.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 18,
+      "title": "Finding the mean proportional",
+      "question": "Find the mean proportional between 4 and 16.",
+      "solution": "Let the mean proportional be x. Then 4:x = x:16. Hence x² = 4 × 16 = 64. Taking the positive mean proportional, x = 8.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 18,
+      "title": "Finding the third term in continued proportion",
+      "question": "Find the third term if 6, 9 and x are in continued proportion.",
+      "solution": "For three terms in continued proportion, 6:9 = 9:x. Cross multiplication gives 6x = 81. Therefore x = 13.5.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 19,
+      "title": "Applying direct proportion",
+      "question": "If 5 notebooks cost ₹150, find the cost of 8 notebooks at the same rate.",
+      "solution": "Cost of one notebook = 150 ÷ 5 = ₹30. Cost of 8 notebooks = 8 × 30 = ₹240.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 19,
+      "title": "Applying inverse proportion",
+      "question": "Six workers can complete a task in 12 days. How many days will 8 workers take if all workers work at the same rate?",
+      "solution": "For a fixed amount of work, workers and days are inversely proportional. Let the required time be x days. 6 × 12 = 8 × x. Therefore x = 72 ÷ 8 = 9 days.",
+      "difficulty": "medium",
+      "display_order": 2
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 6,
+      "subtopic_id": 17,
+      "question": "If 2:3 = 8:x, find x.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10",
+        "B": "12",
+        "C": "14",
+        "D": "16"
+      },
+      "correct_answer": "B",
+      "explanation": "2/3 = 8/x. Cross multiplication gives 2x = 24, so x = 12.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 17,
+      "question": "If a:b = c:d, which equation is obtained by cross multiplication?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "ab = cd",
+        "B": "ac = bd",
+        "C": "ad = bc",
+        "D": "a + d = b + c"
+      },
+      "correct_answer": "C",
+      "explanation": "From a/b = c/d, cross multiplication gives ad = bc.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 17,
+      "question": "Find the fourth proportional to 5, 10 and 15.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "20",
+        "B": "25",
+        "C": "30",
+        "D": "35"
+      },
+      "correct_answer": "C",
+      "explanation": "5:10 = 15:x. Thus 5x = 150, giving x = 30.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 17,
+      "question": "If 7:14 = x:20, find x.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "10",
+        "D": "14"
+      },
+      "correct_answer": "C",
+      "explanation": "7/14 = x/20. Therefore 14x = 140 and x = 10. The correct option is C.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 17,
+      "question": "If a:b = 3:4 and b = 20, find a.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "12",
+        "B": "15",
+        "C": "16",
+        "D": "18"
+      },
+      "correct_answer": "B",
+      "explanation": "a/20 = 3/4. Therefore a = 20 × 3/4 = 15.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 18,
+      "question": "What is the mean proportional between 9 and 25?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "12",
+        "B": "15",
+        "C": "17",
+        "D": "20"
+      },
+      "correct_answer": "B",
+      "explanation": "Mean proportional = √(9 × 25) = √225 = 15.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 18,
+      "question": "If 4, 8 and x are in continued proportion, find x.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "12",
+        "B": "14",
+        "C": "16",
+        "D": "18"
+      },
+      "correct_answer": "C",
+      "explanation": "4:8 = 8:x. Thus 4x = 64, so x = 16.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 18,
+      "question": "If a, b and c are in continued proportion, which relation is correct?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "a + c = 2b",
+        "B": "b² = ac",
+        "C": "a² = bc",
+        "D": "c² = ab"
+      },
+      "correct_answer": "B",
+      "explanation": "From a:b = b:c, cross multiplication gives b² = ac.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 18,
+      "question": "Find the mean proportional between 16 and 36.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "20",
+        "B": "22",
+        "C": "24",
+        "D": "26"
+      },
+      "correct_answer": "C",
+      "explanation": "Mean proportional = √(16 × 36) = √576 = 24.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 18,
+      "question": "If 5, x and 20 are in continued proportion, find the positive value of x.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "25"
+      },
+      "correct_answer": "B",
+      "explanation": "x² = 5 × 20 = 100. The positive value is x = 10.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 19,
+      "question": "If 4 pens cost ₹60, what is the cost of 10 pens at the same rate?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹120",
+        "B": "₹140",
+        "C": "₹150",
+        "D": "₹160"
+      },
+      "correct_answer": "C",
+      "explanation": "One pen costs 60 ÷ 4 = ₹15. Ten pens cost 10 × 15 = ₹150.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 19,
+      "question": "If 3 metres of cloth cost ₹240, find the cost of 7 metres.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹480",
+        "B": "₹520",
+        "C": "₹560",
+        "D": "₹600"
+      },
+      "correct_answer": "C",
+      "explanation": "Cost per metre = 240 ÷ 3 = ₹80. Cost of 7 metres = 7 × 80 = ₹560.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 19,
+      "question": "Eight workers complete a job in 15 days. How many days will 12 workers take at the same rate?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "18"
+      },
+      "correct_answer": "B",
+      "explanation": "Workers × days is constant. 8 × 15 = 12 × x, so x = 120 ÷ 12 = 10 days.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 19,
+      "question": "Twelve taps of equal capacity fill a tank in 5 hours. How long will 10 such taps take?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4 hours",
+        "B": "5 hours",
+        "C": "6 hours",
+        "D": "8 hours"
+      },
+      "correct_answer": "C",
+      "explanation": "Taps and time are inversely proportional. 12 × 5 = 10 × x, so x = 60 ÷ 10 = 6 hours.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 6,
+      "subtopic_id": 19,
+      "question": "A car travels 180 km using 12 litres of fuel. At the same fuel efficiency, how far can it travel using 20 litres?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "240 km",
+        "B": "280 km",
+        "C": "300 km",
+        "D": "320 km"
+      },
+      "correct_answer": "C",
+      "explanation": "Distance per litre = 180 ÷ 12 = 15 km. Distance using 20 litres = 20 × 15 = 300 km.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

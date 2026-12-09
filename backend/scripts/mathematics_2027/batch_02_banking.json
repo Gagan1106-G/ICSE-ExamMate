@@ -1,0 +1,300 @@
+{
+  "examples": [
+    {
+      "topic_id": 2,
+      "subtopic_id": 5,
+      "title": "Calculating recurring deposit interest",
+      "question": "A person deposits ₹500 every month for 12 months in a recurring deposit account at 8% per annum. Calculate the interest.",
+      "solution": "P = 500, n = 12, r = 8. Interest = P × n(n+1) × r / 2400 = 500 × 12 × 13 × 8 / 2400 = ₹260.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 5,
+      "title": "Finding the total deposit in a recurring deposit",
+      "question": "A student deposits ₹800 every month for 15 months. Find the total amount deposited before interest.",
+      "solution": "Total deposit = Monthly instalment × Number of months = 800 × 15 = ₹12,000.",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 6,
+      "title": "Finding interest for a recurring deposit",
+      "question": "Calculate the interest on a recurring deposit of ₹1,000 per month for 10 months at 6% per annum.",
+      "solution": "P = 1000, n = 10, r = 6. Interest = 1000 × 10 × 11 × 6 / 2400 = ₹275.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 6,
+      "title": "Finding the annual rate from the interest",
+      "question": "A recurring deposit of ₹500 per month for 12 months earns ₹195 as interest. Find the annual rate of interest.",
+      "solution": "I = P × n(n+1) × r / 2400. Substituting: 195 = 500 × 12 × 13 × r / 2400. Therefore, 195 = 32.5r, so r = 6% per annum.",
+      "difficulty": "hard",
+      "display_order": 2
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 7,
+      "title": "Calculating recurring deposit maturity value",
+      "question": "A person deposits ₹600 every month for 12 months and earns ₹234 interest. Find the maturity value.",
+      "solution": "Total deposit = 600 × 12 = ₹7,200. Maturity value = Total deposit + Interest = 7200 + 234 = ₹7,434.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 7,
+      "title": "Finding maturity value using the RD formula",
+      "question": "A monthly deposit of ₹1,200 is made for 10 months at 8% per annum. Calculate the maturity value.",
+      "solution": "Interest = 1200 × 10 × 11 × 8 / 2400 = ₹440. Total deposit = 1200 × 10 = ₹12,000. Maturity value = 12000 + 440 = ₹12,440.",
+      "difficulty": "medium",
+      "display_order": 2
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 2,
+      "subtopic_id": 5,
+      "question": "A person deposits ₹400 every month for 10 months. What is the total amount deposited?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹4,000",
+        "B": "₹400",
+        "C": "₹4,400",
+        "D": "₹3,600"
+      },
+      "correct_answer": "A",
+      "explanation": "Total deposit = 400 × 10 = ₹4,000.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 5,
+      "question": "In a recurring deposit account, how many instalments are made in one year?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "12",
+        "D": "13"
+      },
+      "correct_answer": "C",
+      "explanation": "A year contains 12 months, so 12 monthly instalments are made.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 5,
+      "question": "A monthly instalment is ₹750 for 8 months. Find the total deposit.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹5,250",
+        "B": "₹6,000",
+        "C": "₹6,750",
+        "D": "₹7,500"
+      },
+      "correct_answer": "B",
+      "explanation": "Total deposit = 750 × 8 = ₹6,000.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 5,
+      "question": "Which amount is deposited regularly in a recurring deposit account?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "A fixed monthly instalment",
+        "B": "A different amount every day",
+        "C": "Only one initial deposit",
+        "D": "Only the interest amount"
+      },
+      "correct_answer": "A",
+      "explanation": "A recurring deposit involves depositing a fixed amount at regular monthly intervals.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 5,
+      "question": "A monthly deposit of ₹900 is made for 20 months. What is the total principal deposited?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹9,000",
+        "B": "₹18,000",
+        "C": "₹19,000",
+        "D": "₹20,000"
+      },
+      "correct_answer": "B",
+      "explanation": "Total principal = 900 × 20 = ₹18,000.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 6,
+      "question": "Which formula is used to calculate interest on a recurring deposit?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "P × n × r / 100",
+        "B": "P × n(n+1) × r / 2400",
+        "C": "P × r / 2400",
+        "D": "P × n × r / 2400"
+      },
+      "correct_answer": "B",
+      "explanation": "The recurring deposit interest formula is I = P × n(n+1) × r / 2400.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 6,
+      "question": "Find the interest on ₹500 monthly for 12 months at 8% per annum.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹240",
+        "B": "₹250",
+        "C": "₹260",
+        "D": "₹280"
+      },
+      "correct_answer": "C",
+      "explanation": "I = 500 × 12 × 13 × 8 / 2400 = ₹260.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 6,
+      "question": "Calculate the interest on a monthly deposit of ₹1,000 for 6 months at 10% per annum.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹125",
+        "B": "₹150",
+        "C": "₹175",
+        "D": "₹200"
+      },
+      "correct_answer": "C",
+      "explanation": "I = 1000 × 6 × 7 × 10 / 2400 = ₹175. The correct option is C.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 6,
+      "question": "A monthly deposit of ₹400 is made for 12 months at 5% per annum. Find the interest.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹120",
+        "B": "₹130",
+        "C": "₹140",
+        "D": "₹150"
+      },
+      "correct_answer": "B",
+      "explanation": "I = 400 × 12 × 13 × 5 / 2400 = ₹130.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 6,
+      "question": "If the monthly instalment and duration remain fixed, what happens to recurring deposit interest when the annual rate increases?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Interest decreases",
+        "B": "Interest remains zero",
+        "C": "Interest increases",
+        "D": "Interest is unchanged"
+      },
+      "correct_answer": "C",
+      "explanation": "The interest formula is directly proportional to the annual rate r. Therefore, a higher rate gives higher interest when other values are fixed.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 7,
+      "question": "A person deposits ₹500 per month for 12 months and earns ₹260 interest. Find the maturity value.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹6,000",
+        "B": "₹6,200",
+        "C": "₹6,260",
+        "D": "₹6,500"
+      },
+      "correct_answer": "C",
+      "explanation": "Total deposit = 500 × 12 = ₹6,000. Maturity value = 6000 + 260 = ₹6,260.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 7,
+      "question": "The total deposit in an RD account is ₹8,000 and interest earned is ₹400. Find the maturity value.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹7,600",
+        "B": "₹8,000",
+        "C": "₹8,200",
+        "D": "₹8,400"
+      },
+      "correct_answer": "D",
+      "explanation": "Maturity value = Total deposit + Interest = 8000 + 400 = ₹8,400.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 7,
+      "question": "A person deposits ₹750 per month for 12 months. The interest is ₹390. Find the maturity value.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹9,000",
+        "B": "₹9,390",
+        "C": "₹9,750",
+        "D": "₹10,000"
+      },
+      "correct_answer": "B",
+      "explanation": "Total deposit = 750 × 12 = ₹9,000. Maturity value = 9000 + 390 = ₹9,390.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 7,
+      "question": "An RD account has a monthly instalment of ₹1,000 for 10 months and earns ₹275 interest. Find the maturity value.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹10,000",
+        "B": "₹10,175",
+        "C": "₹10,275",
+        "D": "₹11,000"
+      },
+      "correct_answer": "C",
+      "explanation": "Total deposit = 1000 × 10 = ₹10,000. Maturity value = 10000 + 275 = ₹10,275.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 2,
+      "subtopic_id": 7,
+      "question": "The maturity value of an RD account is ₹12,440 and the total amount deposited is ₹12,000. Find the interest earned.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "₹400",
+        "B": "₹440",
+        "C": "₹480",
+        "D": "₹500"
+      },
+      "correct_answer": "B",
+      "explanation": "Interest = Maturity value − Total deposit = 12440 − 12000 = ₹440.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

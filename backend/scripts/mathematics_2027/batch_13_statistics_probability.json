@@ -1,0 +1,1084 @@
+{
+  "examples": [
+    {
+      "topic_id": 16,
+      "subtopic_id": 48,
+      "title": "Mean of raw data",
+      "question": "Find the mean of 4, 6, 8, 10 and 12.",
+      "solution": "Mean = (4+6+8+10+12)/5 = 8.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 48,
+      "title": "Mean using frequencies",
+      "question": "Find the mean when values 2, 4, 6 have frequencies 1, 2, 3.",
+      "solution": "Mean = (2*1+4*2+6*3)/(1+2+3) = 30/6 = 5.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 49,
+      "title": "Median of an odd number of observations",
+      "question": "Find the median of 3, 7, 2, 9, 5.",
+      "solution": "Arranged data: 2, 3, 5, 7, 9. The middle value is 5.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 49,
+      "title": "Median of an even number of observations",
+      "question": "Find the median of 4, 8, 2, 6.",
+      "solution": "Arranged data: 2, 4, 6, 8. Median = (4+6)/2 = 5.",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 50,
+      "title": "Mode of raw data",
+      "question": "Find the mode of 2, 3, 4, 3, 5, 3, 6.",
+      "solution": "The value 3 occurs most often. Mode = 3.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 50,
+      "title": "Identifying multiple modes",
+      "question": "Find the mode or modes of 1, 2, 2, 3, 4, 4, 5.",
+      "solution": "Both 2 and 4 occur twice, more than the other values. The data is bimodal.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 51,
+      "title": "Grouped mean using class marks",
+      "question": "Classes 0-10, 10-20, 20-30 have frequencies 2, 3, 5. Find the mean.",
+      "solution": "Class marks are 5, 15, 25. Mean = (2*5+3*15+5*25)/10 = 180/10 = 18.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 51,
+      "title": "Step-deviation method",
+      "question": "For grouped data, class marks are 10, 20, 30 with frequencies 2, 3, 5. Take assumed mean 20 and class width 10. Find the mean.",
+      "solution": "u values are -1, 0, 1. Sum fu = -2+0+5 = 3; N = 10. Mean = 20 + 10*(3/10) = 23.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 52,
+      "title": "Histogram class width",
+      "question": "A histogram represents the class interval 10-20. Find its class width.",
+      "solution": "Class width = 20-10 = 10.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 52,
+      "title": "Reading a histogram",
+      "question": "In a histogram with equal class widths, the tallest rectangle represents which class?",
+      "solution": "It represents the class with the greatest frequency.",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 53,
+      "title": "Median from cumulative frequency",
+      "question": "A less-than cumulative frequency curve shows total frequency 40. Which cumulative frequency corresponds to the median?",
+      "solution": "The median is read at N/2 = 40/2 = 20 on the cumulative-frequency axis.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 53,
+      "title": "Quartiles from an ogive",
+      "question": "A distribution has 80 observations. At what cumulative frequencies are Q1 and Q3 read?",
+      "solution": "Q1 is read at N/4 = 20 and Q3 at 3N/4 = 60.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 54,
+      "title": "Cumulative frequency",
+      "question": "Frequencies are 3, 5, 4, 8. Find the cumulative frequencies.",
+      "solution": "Successive totals are 3, 8, 12, 20.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 54,
+      "title": "Interquartile range",
+      "question": "If Q1 = 12 and Q3 = 28, find the interquartile range.",
+      "solution": "IQR = Q3-Q1 = 28-12 = 16.",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 55,
+      "title": "Random experiment",
+      "question": "Give the possible outcomes when a fair coin is tossed once.",
+      "solution": "The sample outcomes are Head and Tail.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 55,
+      "title": "Repeated random experiment",
+      "question": "A fair die is rolled once. How many possible outcomes are there?",
+      "solution": "The outcomes are 1, 2, 3, 4, 5 and 6. There are 6 outcomes.",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 56,
+      "title": "Sample space of a coin",
+      "question": "Write the sample space when two coins are tossed together.",
+      "solution": "S = {HH, HT, TH, TT}.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 56,
+      "title": "Sample space of a die",
+      "question": "Write the sample space when one fair die is rolled.",
+      "solution": "S = {1, 2, 3, 4, 5, 6}.",
+      "difficulty": "easy",
+      "display_order": 2
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 57,
+      "title": "Identifying an event",
+      "question": "A die is rolled. Write the event of getting an even number.",
+      "solution": "The event is {2, 4, 6}.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 57,
+      "title": "Complementary event",
+      "question": "A die is rolled. If A is the event of getting a number greater than 4, write its complement.",
+      "solution": "A = {5, 6}. Its complement is {1, 2, 3, 4}.",
+      "difficulty": "medium",
+      "display_order": 2
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 58,
+      "title": "Simple probability",
+      "question": "A fair die is rolled. Find the probability of getting a 4.",
+      "solution": "P(4) = 1/6.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 58,
+      "title": "Probability of an even number",
+      "question": "A fair die is rolled. Find the probability of getting an even number.",
+      "solution": "Favourable outcomes are 2, 4, 6. Probability = 3/6 = 1/2.",
+      "difficulty": "easy",
+      "display_order": 2
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 16,
+      "subtopic_id": 48,
+      "question": "Find the mean of 2, 4, 6, 8.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "correct_answer": "B",
+      "explanation": "Mean = (2+4+6+8)/4 = 5.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 48,
+      "question": "The mean of 5 observations is 12. Their total is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "17",
+        "B": "50",
+        "C": "60",
+        "D": "72"
+      },
+      "correct_answer": "C",
+      "explanation": "Total = mean * number of observations = 12*5 = 60.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 48,
+      "question": "Find the mean of 3, 3, 6, 8, 10.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "correct_answer": "B",
+      "explanation": "Sum = 30 and there are 5 values. Mean = 30/5 = 6.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 48,
+      "question": "The mean of 4 numbers is 9. If three numbers total 24, the fourth number is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "12",
+        "D": "15"
+      },
+      "correct_answer": "C",
+      "explanation": "Total = 4*9 = 36. Fourth number = 36-24 = 12.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 48,
+      "question": "For values x with frequencies f, the arithmetic mean is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Sum f / Sum x",
+        "B": "Sum fx / Sum f",
+        "C": "Sum x / Sum f",
+        "D": "Sum f / Sum fx"
+      },
+      "correct_answer": "B",
+      "explanation": "The frequency mean is the sum of fx divided by the sum of frequencies.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 49,
+      "question": "Find the median of 1, 5, 3, 7, 9.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "9"
+      },
+      "correct_answer": "B",
+      "explanation": "Arranged data: 1, 3, 5, 7, 9. Middle value = 5.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 49,
+      "question": "Find the median of 2, 4, 6, 8.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_answer": "C",
+      "explanation": "Median = (4+6)/2 = 5.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 49,
+      "question": "The median is the:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Most frequent value",
+        "B": "Middle value of arranged data",
+        "C": "Difference of largest and smallest values",
+        "D": "Arithmetic mean"
+      },
+      "correct_answer": "B",
+      "explanation": "The median divides arranged data into two equal halves.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 49,
+      "question": "For 11 observations arranged in ascending order, the median is the:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5th observation",
+        "B": "6th observation",
+        "C": "7th observation",
+        "D": "11th observation"
+      },
+      "correct_answer": "B",
+      "explanation": "Median position = (n+1)/2 = 6th observation.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 49,
+      "question": "For 20 observations arranged in ascending order, the median is the average of the:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "9th and 10th",
+        "B": "10th and 11th",
+        "C": "11th and 12th",
+        "D": "19th and 20th"
+      },
+      "correct_answer": "B",
+      "explanation": "For even n, median is the average of the n/2 and (n/2+1) observations.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 50,
+      "question": "Find the mode of 2, 4, 4, 5, 6.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_answer": "B",
+      "explanation": "4 occurs more often than any other value.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 50,
+      "question": "The mode is the value that:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Is in the middle",
+        "B": "Occurs most frequently",
+        "C": "Is always the largest",
+        "D": "Is the sum of values"
+      },
+      "correct_answer": "B",
+      "explanation": "Mode is the observation with the highest frequency.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 50,
+      "question": "Find the mode of 1, 2, 2, 3, 3, 3, 4.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_answer": "C",
+      "explanation": "3 occurs three times, the greatest frequency.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 50,
+      "question": "A data set has two values with the same highest frequency. It is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Always without a mode",
+        "B": "Bimodal",
+        "C": "Always uniform",
+        "D": "A single-mode set"
+      },
+      "correct_answer": "B",
+      "explanation": "Two values sharing the highest frequency make the data bimodal.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 50,
+      "question": "In a histogram, the mode of grouped data is estimated using the:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Shortest rectangle",
+        "B": "Modal class rectangle",
+        "C": "First class only",
+        "D": "Last class only"
+      },
+      "correct_answer": "B",
+      "explanation": "The modal class is the class with the greatest frequency, identified by the tallest histogram rectangle for equal class widths.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 51,
+      "question": "Class intervals are 0-10, 10-20, 20-30. Their class marks are:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5, 15, 25",
+        "B": "0, 10, 20",
+        "C": "10, 20, 30",
+        "D": "5, 10, 15"
+      },
+      "correct_answer": "A",
+      "explanation": "Class mark is the midpoint of each interval.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 51,
+      "question": "For frequencies 2, 3, 5 and class marks 5, 15, 25, the total frequency is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "10",
+        "D": "15"
+      },
+      "correct_answer": "C",
+      "explanation": "Total frequency = 2+3+5 = 10.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 51,
+      "question": "For frequencies 2, 3, 5 and class marks 5, 15, 25, the grouped mean is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "15",
+        "B": "18",
+        "C": "20",
+        "D": "23"
+      },
+      "correct_answer": "B",
+      "explanation": "Sum fx = 10+45+125 = 180. Mean = 180/10 = 18.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 51,
+      "question": "In the step-deviation method, u is commonly calculated as:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "(x-a)/h",
+        "B": "x+a",
+        "C": "x*h",
+        "D": "a-x*h"
+      },
+      "correct_answer": "A",
+      "explanation": "u = (x-a)/h, where a is the assumed mean and h is the class width.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 16,
+      "subtopic_id": 51,
+      "question": "The direct method for grouped mean uses:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Sum f / Sum fx",
+        "B": "Sum fx / Sum f",
+        "C": "Sum x / Sum f",
+        "D": "Sum f / number of classes"
+      },
+      "correct_answer": "B",
+      "explanation": "Grouped mean = sum of frequency times class mark divided by total frequency.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 52,
+      "question": "A histogram is generally used for:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Continuous grouped frequency distributions",
+        "B": "Only individual names",
+        "C": "Unordered text",
+        "D": "Geometrical angles"
+      },
+      "correct_answer": "A",
+      "explanation": "Histograms display grouped continuous numerical data.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 52,
+      "question": "The width of class interval 20-35 is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10",
+        "B": "15",
+        "C": "20",
+        "D": "35"
+      },
+      "correct_answer": "B",
+      "explanation": "Class width = 35-20 = 15.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 52,
+      "question": "For equal class widths, the tallest histogram rectangle represents:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "The lowest frequency",
+        "B": "The highest frequency",
+        "C": "The median always",
+        "D": "The smallest class mark"
+      },
+      "correct_answer": "B",
+      "explanation": "With equal widths, rectangle height is proportional to frequency.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 52,
+      "question": "In a histogram, adjacent rectangles normally:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Have gaps",
+        "B": "Touch each other",
+        "C": "Are circles",
+        "D": "Must have equal heights"
+      },
+      "correct_answer": "B",
+      "explanation": "Continuous class intervals are represented by adjoining rectangles.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 52,
+      "question": "If class widths are unequal, histogram frequency is represented by:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Rectangle area",
+        "B": "Rectangle colour",
+        "C": "Class mark alone",
+        "D": "Only rectangle width"
+      },
+      "correct_answer": "A",
+      "explanation": "For unequal widths, frequency is represented by area, using frequency density for height.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 53,
+      "question": "An ogive is a graph of:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Cumulative frequency",
+        "B": "Class marks only",
+        "C": "Individual observations in random order",
+        "D": "Simple interest"
+      },
+      "correct_answer": "A",
+      "explanation": "An ogive represents cumulative frequencies.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 53,
+      "question": "For 60 observations, the median is read from an ogive at cumulative frequency:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "15",
+        "B": "20",
+        "C": "30",
+        "D": "60"
+      },
+      "correct_answer": "C",
+      "explanation": "Median position is N/2 = 60/2 = 30.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 53,
+      "question": "For 100 observations, the lower quartile is read at cumulative frequency:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10",
+        "B": "25",
+        "C": "50",
+        "D": "75"
+      },
+      "correct_answer": "B",
+      "explanation": "Q1 corresponds to N/4 = 100/4 = 25.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 53,
+      "question": "For 80 observations, the upper quartile is read at cumulative frequency:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "20",
+        "B": "40",
+        "C": "60",
+        "D": "80"
+      },
+      "correct_answer": "C",
+      "explanation": "Q3 corresponds to 3N/4 = 60.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 53,
+      "question": "The intersection of less-than and more-than ogives can be used to estimate the:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Mean",
+        "B": "Median",
+        "C": "Range",
+        "D": "Mode only"
+      },
+      "correct_answer": "B",
+      "explanation": "Their intersection gives the median graphically.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 54,
+      "question": "Frequencies are 2, 3, 4. Their cumulative frequencies are:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2, 3, 4",
+        "B": "2, 5, 9",
+        "C": "2, 6, 9",
+        "D": "3, 7, 9"
+      },
+      "correct_answer": "B",
+      "explanation": "Running totals are 2, 2+3=5, 5+4=9.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 54,
+      "question": "Frequencies are 5, 7, 3. The final cumulative frequency is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "10",
+        "B": "12",
+        "C": "15",
+        "D": "17"
+      },
+      "correct_answer": "C",
+      "explanation": "Final cumulative frequency equals total frequency: 5+7+3 = 15.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 54,
+      "question": "The first cumulative frequency is normally:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "The first class frequency",
+        "B": "The last class frequency",
+        "C": "Zero for every table",
+        "D": "The total frequency"
+      },
+      "correct_answer": "A",
+      "explanation": "The first cumulative total equals the first class frequency.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 54,
+      "question": "If cumulative frequencies are 4, 9, 15, 20, the class frequencies are:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4, 9, 15, 20",
+        "B": "4, 5, 6, 5",
+        "C": "4, 5, 15, 20",
+        "D": "4, 13, 24, 39"
+      },
+      "correct_answer": "B",
+      "explanation": "Class frequencies are successive differences: 4, 9-4=5, 15-9=6, 20-15=5.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 17,
+      "subtopic_id": 54,
+      "question": "The interquartile range is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Q1 + Q3",
+        "B": "Q3 - Q1",
+        "C": "Q3 / Q1",
+        "D": "Q1 - Q3"
+      },
+      "correct_answer": "B",
+      "explanation": "IQR measures the spread of the middle half of the data.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 55,
+      "question": "A single toss of a fair coin has how many possible outcomes?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_answer": "B",
+      "explanation": "The outcomes are Head and Tail.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 55,
+      "question": "Rolling a fair die is an example of a:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Random experiment",
+        "B": "Certain event",
+        "C": "Impossible event",
+        "D": "Fixed measurement"
+      },
+      "correct_answer": "A",
+      "explanation": "The outcome is uncertain before the die is rolled.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 55,
+      "question": "Which is a possible outcome when a standard die is rolled?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "0",
+        "B": "3",
+        "C": "7",
+        "D": "8"
+      },
+      "correct_answer": "B",
+      "explanation": "A standard die has outcomes 1 through 6.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 55,
+      "question": "A fair coin is tossed twice. How many outcomes are possible?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "6"
+      },
+      "correct_answer": "C",
+      "explanation": "The outcomes are HH, HT, TH and TT.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 55,
+      "question": "An experiment whose outcome cannot be predicted with certainty in advance is called:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "A random experiment",
+        "B": "A fixed result",
+        "C": "A theorem",
+        "D": "A frequency table"
+      },
+      "correct_answer": "A",
+      "explanation": "A random experiment has uncertain individual outcomes.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 56,
+      "question": "The sample space for one coin toss is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "{H}",
+        "B": "{T}",
+        "C": "{H,T}",
+        "D": "{HH,TT}"
+      },
+      "correct_answer": "C",
+      "explanation": "A single toss can result in Head or Tail.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 56,
+      "question": "The sample space for one standard die roll contains:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4 outcomes",
+        "B": "5 outcomes",
+        "C": "6 outcomes",
+        "D": "8 outcomes"
+      },
+      "correct_answer": "C",
+      "explanation": "S = {1,2,3,4,5,6}.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 56,
+      "question": "The sample space for two coin tosses is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "{HH,HT,TH,TT}",
+        "B": "{H,T}",
+        "C": "{HH,TT}",
+        "D": "{HT,TH}"
+      },
+      "correct_answer": "A",
+      "explanation": "Each toss can be H or T, giving four ordered outcomes.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 56,
+      "question": "Which number is not in the sample space of a standard die?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "6",
+        "D": "8"
+      },
+      "correct_answer": "D",
+      "explanation": "The sample space contains only 1, 2, 3, 4, 5 and 6.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 56,
+      "question": "The total number of equally likely outcomes when two standard dice are rolled is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "6",
+        "B": "12",
+        "C": "24",
+        "D": "36"
+      },
+      "correct_answer": "D",
+      "explanation": "There are 6 possibilities for each die, so 6*6 = 36 ordered outcomes.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 57,
+      "question": "When a die is rolled, the event of getting an odd number is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "{2,4,6}",
+        "B": "{1,3,5}",
+        "C": "{1,2,3}",
+        "D": "{4,5,6}"
+      },
+      "correct_answer": "B",
+      "explanation": "The odd outcomes are 1, 3 and 5.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 57,
+      "question": "The event of getting a number greater than 4 on a die is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "{1,2,3,4}",
+        "B": "{4,5,6}",
+        "C": "{5,6}",
+        "D": "{1,6}"
+      },
+      "correct_answer": "C",
+      "explanation": "Only 5 and 6 are greater than 4.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 57,
+      "question": "An event containing no possible outcomes is called:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Certain event",
+        "B": "Impossible event",
+        "C": "Sample space",
+        "D": "Equally likely event"
+      },
+      "correct_answer": "B",
+      "explanation": "An impossible event has no outcomes in the sample space.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 57,
+      "question": "The complement of event A consists of:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Outcomes in A only",
+        "B": "All outcomes not in A",
+        "C": "Only one outcome",
+        "D": "No outcomes"
+      },
+      "correct_answer": "B",
+      "explanation": "The complement contains every sample-space outcome not belonging to A.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 57,
+      "question": "When a die is rolled, the event of getting a prime number is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "{1,2,3}",
+        "B": "{2,3,5}",
+        "C": "{1,3,5}",
+        "D": "{2,4,6}"
+      },
+      "correct_answer": "B",
+      "explanation": "The prime numbers among 1 to 6 are 2, 3 and 5.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 58,
+      "question": "The probability of getting a head in one fair coin toss is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "0",
+        "B": "1/4",
+        "C": "1/2",
+        "D": "1"
+      },
+      "correct_answer": "C",
+      "explanation": "One favourable outcome out of two equally likely outcomes gives 1/2.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 58,
+      "question": "The probability of rolling a 6 on a fair die is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1/2",
+        "B": "1/3",
+        "C": "1/6",
+        "D": "5/6"
+      },
+      "correct_answer": "C",
+      "explanation": "There is one favourable outcome among six equally likely outcomes.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 58,
+      "question": "The probability of getting an even number on a fair die is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "1/6",
+        "B": "1/3",
+        "C": "1/2",
+        "D": "2/3"
+      },
+      "correct_answer": "C",
+      "explanation": "Three even outcomes out of six give 3/6 = 1/2.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 58,
+      "question": "The probability of an impossible event is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "0",
+        "B": "1/4",
+        "C": "1/2",
+        "D": "1"
+      },
+      "correct_answer": "A",
+      "explanation": "An impossible event has probability zero.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 18,
+      "subtopic_id": 58,
+      "question": "If P(A) = 0.35, then P(not A) is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "0.35",
+        "B": "0.50",
+        "C": "0.65",
+        "D": "1.35"
+      },
+      "correct_answer": "C",
+      "explanation": "Complementary probability = 1 - 0.35 = 0.65.",
+      "difficulty": "medium",
+      "marks": 1
+    }
+  ]
+}

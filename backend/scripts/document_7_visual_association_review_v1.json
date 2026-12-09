@@ -1,0 +1,4399 @@
+{
+  "document_id": 7,
+  "source_processing_run_id": 7,
+  "question_extraction_run_id": 10,
+  "report_version": "visual-association-review-v1",
+  "visual_region_count": 16,
+  "table_candidate_pages": [
+    11,
+    12,
+    16
+  ],
+  "visual_candidates": [
+    {
+      "visual_region": {
+        "region_id": 987,
+        "page_number": 1,
+        "region_type": "vector_drawing_region",
+        "source_type": "pdf_vector_drawing",
+        "visual_asset_id": 44,
+        "bbox": [
+          70.5,
+          108.0,
+          541.5009765625,
+          681.1199951171875
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 44,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0001.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 970,
+          "page_number": 1,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 44,
+          "bbox": [
+            71.989013671875,
+            680.6851806640625,
+            545.556396484375,
+            721.16845703125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "This paper consists of 16 printed pages. T26 511 Turn Over © Copyright reserved."
+        },
+        {
+          "distance": 0.0,
+          "region_id": 971,
+          "page_number": 1,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 44,
+          "bbox": [
+            235.97999572753906,
+            130.27203369140625,
+            379.9649963378906,
+            155.1840362548828
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "MATHEMATICS"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 972,
+          "page_number": 1,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 44,
+          "bbox": [
+            253.32000732421875,
+            192.87600708007812,
+            361.67999267578125,
+            208.9440155029297
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Maximum Marks: 80"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 973,
+          "page_number": 1,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 44,
+          "bbox": [
+            238.79998779296875,
+            225.57601928710938,
+            376.1399841308594,
+            241.64402770996094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Time allowed: Three hours"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 974,
+          "page_number": 1,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 44,
+          "bbox": [
+            77.39999389648438,
+            258.384033203125,
+            455.3999938964844,
+            274.3440246582031
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "1. Answers to this Paper must be written on the paper provided separately."
+        },
+        {
+          "distance": 0.0,
+          "region_id": 975,
+          "page_number": 1,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 44,
+          "bbox": [
+            77.39999389648438,
+            290.9760437011719,
+            377.0999755859375,
+            307.0440368652344
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "2. You will not be allowed to write during first 15 minutes."
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1047,
+        "page_number": 4,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 47,
+        "bbox": [
+          214.4250030517578,
+          414.9670104980469,
+          391.85198974609375,
+          547.1167602539062
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 47,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0004.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 552,
+          "question_number": "1(vii)",
+          "parent_question_number": "1",
+          "question_type": "mcq",
+          "marks": null,
+          "text": "The total surface area of a solid sphere (S1) and a solid hemisphere (S2), as shown in the diagram, are equal. The ratio of radii R and r is: S1 S2 Options: (a) 1 : 1 | (b) 2 : 1 | (c) √3 ∶2 | (d) 2 ∶ √3"
+        },
+        {
+          "question_id": 553,
+          "question_number": "1(viii)",
+          "parent_question_number": "1",
+          "question_type": "mcq",
+          "marks": null,
+          "text": "In the given diagram, O is the centre of the circle and ABCD is a cyclic quadrilateral. If ∠CDE = 65o, then the value of x is: Options: (a) 32.5o | (b) 65o | (c) 115o | (d) 130o"
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1042,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            121.19999694824219,
+            361.89599609375,
+            373.55999755859375,
+            428.86798095703125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "quadrilateral. If ∠CDE = 65o, then the value of x is:"
+        },
+        {
+          "distance": 32.92,
+          "region_id": 1041,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            77.4000015258789,
+            365.8799743652344,
+            488.09869384765625,
+            382.0439758300781
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(viii) In the given diagram, O is the centre of the circle and ABCD is a cyclic"
+        },
+        {
+          "distance": 41.96,
+          "region_id": 1043,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            121.19998168945312,
+            564.4608154296875,
+            176.22000122070312,
+            580.9440307617188
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) 32.5o"
+        },
+        {
+          "distance": 44.23,
+          "region_id": 1040,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            121.19999694824219,
+            314.1360168457031,
+            185.33999633789062,
+            381.6479797363281
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(d) 2 ∶ √3"
+        },
+        {
+          "distance": 64.56,
+          "region_id": 1044,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            121.19999694824219,
+            591.1608276367188,
+            167.22000122070312,
+            607.64404296875
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) 65o"
+        },
+        {
+          "distance": 69.75,
+          "region_id": 1039,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            121.19999694824219,
+            285.33599853515625,
+            182.70001220703125,
+            352.8479919433594
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(c) √3 ∶2"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1048,
+        "page_number": 4,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 47,
+        "bbox": [
+          217.5,
+          155.69650268554688,
+          385.4389953613281,
+          232.14599609375
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 47,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0004.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 552,
+          "question_number": "1(vii)",
+          "parent_question_number": "1",
+          "question_type": "mcq",
+          "marks": null,
+          "text": "The total surface area of a solid sphere (S1) and a solid hemisphere (S2), as shown in the diagram, are equal. The ratio of radii R and r is: S1 S2 Options: (a) 1 : 1 | (b) 2 : 1 | (c) √3 ∶2 | (d) 2 ∶ √3"
+        },
+        {
+          "question_id": 553,
+          "question_number": "1(viii)",
+          "parent_question_number": "1",
+          "question_type": "mcq",
+          "marks": null,
+          "text": "In the given diagram, O is the centre of the circle and ABCD is a cyclic quadrilateral. If ∠CDE = 65o, then the value of x is: Options: (a) 32.5o | (b) 65o | (c) 115o | (d) 130o"
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 1.9,
+          "region_id": 1036,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            244.97999572753906,
+            234.0479736328125,
+            364.32000732421875,
+            250.65603637695312
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "S1 S2"
+        },
+        {
+          "distance": 11.84,
+          "region_id": 1035,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            121.19999694824219,
+            127.24798583984375,
+            423.7200012207031,
+            143.85598754882812
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "shown in the diagram, are equal. The ratio of radii R and r is:"
+        },
+        {
+          "distance": 32.54,
+          "region_id": 1034,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            77.4000015258789,
+            106.5479736328125,
+            488.0999755859375,
+            123.15596771240234
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(vii) The total surface area of a solid sphere (S1) and a solid hemisphere (S2), as"
+        },
+        {
+          "distance": 50.39,
+          "region_id": 1037,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            121.20001220703125,
+            254.9399871826172,
+            172.5600128173828,
+            271.1039733886719
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) 1 : 1"
+        },
+        {
+          "distance": 63.56,
+          "region_id": 1039,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            121.19999694824219,
+            285.33599853515625,
+            182.70001220703125,
+            352.8479919433594
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(c) √3 ∶2"
+        },
+        {
+          "distance": 66.85,
+          "region_id": 1038,
+          "page_number": 4,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 47,
+          "bbox": [
+            121.20001220703125,
+            281.6399841308594,
+            172.5600128173828,
+            297.8039855957031
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) 2 : 1"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1087,
+        "page_number": 6,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 49,
+        "bbox": [
+          178.64999389648438,
+          331.2179870605469,
+          427.5998840332031,
+          531.7351684570312
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 49,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0006.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 557,
+          "question_number": "1(xii)",
+          "parent_question_number": "1",
+          "question_type": "mcq",
+          "marks": null,
+          "text": "What must be added to 𝑥𝑥3 + 7𝑥𝑥2 + 3𝑥𝑥+ 2 so that the result is completely divisible by (𝑥𝑥+ 2)? Options: (a) – 40 | (b) –16 | (c) 16 | (d) 40"
+        },
+        {
+          "question_id": 558,
+          "question_number": "1(xiii)",
+          "parent_question_number": "1",
+          "question_type": "mcq",
+          "marks": null,
+          "text": "In the given diagram, ΔAOB is a right-angled triangle and C is the mid-point of AB. The coordinates of the point which is equidistant from the three vertices of ΔAOB is: Options: (a) (𝑥𝑥, 𝑦𝑦) | (b) (𝑦𝑦, 𝑥𝑥) | (c) ቀ𝑥𝑥 2 , 𝑦𝑦 2ቁ | (d) ൬2𝑥𝑥 3 , 2𝑦𝑦 3 ൰"
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1081,
+          "page_number": 6,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 49,
+          "bbox": [
+            121.20001220703125,
+            518.676025390625,
+            179.5800018310547,
+            586.1279907226562
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) (𝑥𝑥, 𝑦𝑦)"
+        },
+        {
+          "distance": 11.81,
+          "region_id": 1080,
+          "page_number": 6,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 49,
+          "bbox": [
+            121.20001220703125,
+            303.239990234375,
+            268.20001220703125,
+            319.40399169921875
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "vertices of ΔAOB is:"
+        },
+        {
+          "distance": 14.06,
+          "region_id": 1082,
+          "page_number": 6,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 49,
+          "bbox": [
+            121.20001220703125,
+            545.7960205078125,
+            179.16001892089844,
+            613.2479858398438
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) (𝑦𝑦, 𝑥𝑥)"
+        },
+        {
+          "distance": 32.26,
+          "region_id": 1079,
+          "page_number": 6,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 49,
+          "bbox": [
+            121.19999694824219,
+            282.3479919433594,
+            488.099853515625,
+            298.95599365234375
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "of AB. The coordinates of the point which is equidistant from the three"
+        },
+        {
+          "distance": 37.7,
+          "region_id": 1084,
+          "page_number": 6,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 49,
+          "bbox": [
+            153.06002807617188,
+            569.4359741210938,
+            181.98001098632812,
+            653.5079956054688
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "2 , 𝑦𝑦 2ቁ"
+        },
+        {
+          "distance": 42.34,
+          "region_id": 1083,
+          "page_number": 6,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 49,
+          "bbox": [
+            121.20002746582031,
+            569.43603515625,
+            159.384033203125,
+            645.468017578125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(c) ቀ𝑥𝑥"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1133,
+        "page_number": 8,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 51,
+        "bbox": [
+          214.64999389648438,
+          149.801025390625,
+          391.1417236328125,
+          265.80078125
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 51,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0008.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 565,
+          "question_number": "2(iii)",
+          "parent_question_number": "2",
+          "question_type": "geometry",
+          "marks": 4,
+          "text": "In the given diagram, O is the centre of the circle and the tangent DE touches the circle at B. If, ∠ADB = 32o. Find the values of x and y."
+        },
+        {
+          "question_id": 566,
+          "question_number": "3(i)",
+          "parent_question_number": "3",
+          "question_type": "algebra",
+          "marks": 4,
+          "text": "The polynomial 𝑘𝑘𝑥𝑥3 + 3𝑥𝑥2 −11𝑥𝑥−6 when divided by (𝑥𝑥+ 1), leaves a remainder of 6."
+        },
+        {
+          "question_id": 567,
+          "question_number": "3(i)(a)",
+          "parent_question_number": "3(i)",
+          "question_type": "algebra",
+          "marks": null,
+          "text": "Find the value of k."
+        },
+        {
+          "question_id": 568,
+          "question_number": "3(i)(b)",
+          "parent_question_number": "3(i)",
+          "question_type": "algebra",
+          "marks": null,
+          "text": "Using the value of k factorise completely the polynomial 𝑘𝑘𝑥𝑥3 + 3𝑥𝑥2 −11𝑥𝑥−6"
+        },
+        {
+          "question_id": 569,
+          "question_number": "3(ii)",
+          "parent_question_number": "3",
+          "question_type": "geometry",
+          "marks": 4,
+          "text": "An eye drop bottle is prepared consisting of a hemisphere, a cylinder and a conical cap, as shown in the given diagram. Height of the cylindrical and conical parts are each, equal to the diameter (7 cm). Find the:"
+        },
+        {
+          "question_id": 570,
+          "question_number": "3(ii)(a)",
+          "parent_question_number": "3(ii)",
+          "question_type": "geometry",
+          "marks": null,
+          "text": "minimum height of the cylindrical box required to pack this bottle."
+        },
+        {
+          "question_id": 571,
+          "question_number": "3(ii)(b)",
+          "parent_question_number": "3(ii)",
+          "question_type": "geometry",
+          "marks": null,
+          "text": "volume of the liquid medicine (shaded part) in the bottle. Give your answer to the nearest whole number. (Use 𝝅𝝅= 𝟐𝟐𝟐𝟐 𝟕𝟕)"
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1113,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            121.19999694824219,
+            102.75597381591797,
+            406.2599792480469,
+            169.72796630859375
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "the circle at B. If, ∠ADB = 32o. Find the values of x and y."
+        },
+        {
+          "distance": 23.08,
+          "region_id": 1116,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            77.4000015258789,
+            288.8760070800781,
+            488.0999450683594,
+            360.2279968261719
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(i) The polynomial 𝑘𝑘𝑥𝑥3 + 3𝑥𝑥2 −11𝑥𝑥−6 when divided by (𝑥𝑥+ 1), leaves a"
+        },
+        {
+          "distance": 26.9,
+          "region_id": 1112,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            77.4000015258789,
+            106.73997497558594,
+            488.1021728515625,
+            122.90396881103516
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(iii) In the given diagram, O is the centre of the circle and the tangent DE touches"
+        },
+        {
+          "distance": 31.13,
+          "region_id": 1115,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            77.4000015258789,
+            296.9280090332031,
+            537.5999755859375,
+            313.5360107421875
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Question 3"
+        },
+        {
+          "distance": 74.97,
+          "region_id": 1117,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            121.19999694824219,
+            338.8680114746094,
+            197.88002014160156,
+            355.47601318359375
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "remainder of 6."
+        },
+        {
+          "distance": 98.94,
+          "region_id": 1118,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            121.19999694824219,
+            364.739990234375,
+            244.79998779296875,
+            380.90399169921875
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) Find the value of k."
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1134,
+        "page_number": 8,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 51,
+        "bbox": [
+          385.3000793457031,
+          496.84600830078125,
+          483.79998779296875,
+          665.8458862304688
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 51,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0008.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 565,
+          "question_number": "2(iii)",
+          "parent_question_number": "2",
+          "question_type": "geometry",
+          "marks": 4,
+          "text": "In the given diagram, O is the centre of the circle and the tangent DE touches the circle at B. If, ∠ADB = 32o. Find the values of x and y."
+        },
+        {
+          "question_id": 566,
+          "question_number": "3(i)",
+          "parent_question_number": "3",
+          "question_type": "algebra",
+          "marks": 4,
+          "text": "The polynomial 𝑘𝑘𝑥𝑥3 + 3𝑥𝑥2 −11𝑥𝑥−6 when divided by (𝑥𝑥+ 1), leaves a remainder of 6."
+        },
+        {
+          "question_id": 567,
+          "question_number": "3(i)(a)",
+          "parent_question_number": "3(i)",
+          "question_type": "algebra",
+          "marks": null,
+          "text": "Find the value of k."
+        },
+        {
+          "question_id": 568,
+          "question_number": "3(i)(b)",
+          "parent_question_number": "3(i)",
+          "question_type": "algebra",
+          "marks": null,
+          "text": "Using the value of k factorise completely the polynomial 𝑘𝑘𝑥𝑥3 + 3𝑥𝑥2 −11𝑥𝑥−6"
+        },
+        {
+          "question_id": 569,
+          "question_number": "3(ii)",
+          "parent_question_number": "3",
+          "question_type": "geometry",
+          "marks": 4,
+          "text": "An eye drop bottle is prepared consisting of a hemisphere, a cylinder and a conical cap, as shown in the given diagram. Height of the cylindrical and conical parts are each, equal to the diameter (7 cm). Find the:"
+        },
+        {
+          "question_id": 570,
+          "question_number": "3(ii)(a)",
+          "parent_question_number": "3(ii)",
+          "question_type": "geometry",
+          "marks": null,
+          "text": "minimum height of the cylindrical box required to pack this bottle."
+        },
+        {
+          "question_id": 571,
+          "question_number": "3(ii)(b)",
+          "parent_question_number": "3(ii)",
+          "question_type": "geometry",
+          "marks": null,
+          "text": "volume of the liquid medicine (shaded part) in the bottle. Give your answer to the nearest whole number. (Use 𝝅𝝅= 𝟐𝟐𝟐𝟐 𝟕𝟕)"
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 1.63,
+          "region_id": 1124,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            121.19998168945312,
+            478.6080017089844,
+            427.0799560546875,
+            495.21600341796875
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "conical parts are each, equal to the diameter (7 cm). Find the:"
+        },
+        {
+          "distance": 5.98,
+          "region_id": 1125,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            121.19999694824219,
+            504.4799499511719,
+            379.3197021484375,
+            520.6439819335938
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) minimum height of the cylindrical box required"
+        },
+        {
+          "distance": 5.98,
+          "region_id": 1127,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            121.19999694824219,
+            550.8599853515625,
+            379.3200378417969,
+            567.0239868164062
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) volume of the liquid medicine (shaded part) in"
+        },
+        {
+          "distance": 5.98,
+          "region_id": 1128,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            148.32000732421875,
+            571.5599975585938,
+            379.3199462890625,
+            587.7239990234375
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "the bottle. Give your answer to the nearest"
+        },
+        {
+          "distance": 22.33,
+          "region_id": 1123,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            121.19999694824219,
+            457.9079895019531,
+            488.0998840332031,
+            474.5159912109375
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "conical cap, as shown in the given diagram. Height of the cylindrical and"
+        },
+        {
+          "distance": 43.28,
+          "region_id": 1122,
+          "page_number": 8,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 51,
+          "bbox": [
+            77.4000015258789,
+            437.3999938964844,
+            488.09967041015625,
+            453.5639953613281
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(ii) An eye drop bottle is prepared consisting of a hemisphere, a cylinder and a"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1162,
+        "page_number": 9,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 52,
+        "bbox": [
+          324.0500183105469,
+          550.5250244140625,
+          484.29998779296875,
+          665.5243530273438
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 52,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0009.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 572,
+          "question_number": "3(iii)",
+          "parent_question_number": "3",
+          "question_type": "construction",
+          "marks": 5,
+          "text": "Use ruler and compass for the following construction:"
+        },
+        {
+          "question_id": 573,
+          "question_number": "3(iii)(a)",
+          "parent_question_number": "3(iii)",
+          "question_type": "construction",
+          "marks": null,
+          "text": "construct an equilateral triangle ABC of side 5 cm."
+        },
+        {
+          "question_id": 574,
+          "question_number": "3(iii)(b)",
+          "parent_question_number": "3(iii)",
+          "question_type": "construction",
+          "marks": null,
+          "text": "construct the circumcircle of ΔABC."
+        },
+        {
+          "question_id": 575,
+          "question_number": "3(iii)(c)",
+          "parent_question_number": "3(iii)",
+          "question_type": "construction",
+          "marks": null,
+          "text": "construct the locus of points which are equidistant from AB and BC. Mark the point where the circumcircle and locus meet, as D."
+        },
+        {
+          "question_id": 576,
+          "question_number": "3(iii)(d)",
+          "parent_question_number": "3(iii)",
+          "question_type": "construction",
+          "marks": null,
+          "text": "give the geometrical name of quadrilateral ABCD."
+        },
+        {
+          "question_id": 577,
+          "question_number": "4(i)",
+          "parent_question_number": "4",
+          "question_type": "proof",
+          "marks": 3,
+          "text": "Prove that: (𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔−𝒄𝒄𝒄𝒄𝒄𝒄𝒄𝒄)(𝒄𝒄𝒄𝒄𝒄𝒄𝒄𝒄𝒄𝒄𝒄𝒄−𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔) = 𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔𝒔"
+        },
+        {
+          "question_id": 578,
+          "question_number": "4(ii)",
+          "parent_question_number": "4",
+          "question_type": "calculation",
+          "marks": 3,
+          "text": "The cost price of a TV set is ₹ 20,000. The shopkeeper marked it for ₹ 24,000. He sells it to a customer at a discount of 10% on the marked price. If the sale is intra-state and the rate of GST is 12%, find the:"
+        },
+        {
+          "question_id": 579,
+          "question_number": "4(ii)(a)",
+          "parent_question_number": "4(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "discounted price of the TV set."
+        },
+        {
+          "question_id": 580,
+          "question_number": "4(ii)(b)",
+          "parent_question_number": "4(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "amount paid by the customer to clear the bill."
+        },
+        {
+          "question_id": 581,
+          "question_number": "4(iii)",
+          "parent_question_number": "4",
+          "question_type": "geometry",
+          "marks": 4,
+          "text": "In the given diagram, DE ∥ BC and AD : DB = 2 : 3."
+        },
+        {
+          "question_id": 582,
+          "question_number": "4(iii)(a)",
+          "parent_question_number": "4(iii)",
+          "question_type": "proof",
+          "marks": null,
+          "text": "Prove that: ΔADE ~ ΔABC and hence find DE : BC"
+        },
+        {
+          "question_id": 583,
+          "question_number": "4(iii)(b)",
+          "parent_question_number": "4(iii)",
+          "question_type": "proof",
+          "marks": null,
+          "text": "Prove: ΔDFE ~ ΔCFB"
+        },
+        {
+          "question_id": 584,
+          "question_number": "4(iii)(c)",
+          "parent_question_number": "4(iii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "Given, area of ΔDFE = 16 square units, find the area of ΔCFB."
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1155,
+          "page_number": 9,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 52,
+          "bbox": [
+            75.12000274658203,
+            500.31597900390625,
+            375.6600036621094,
+            567.2879638671875
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(iii) In the given diagram, DE ∥ BC and AD : DB = 2 : 3."
+        },
+        {
+          "distance": 5.99,
+          "region_id": 1156,
+          "page_number": 9,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 52,
+          "bbox": [
+            119.69999694824219,
+            552.1199951171875,
+            318.0600891113281,
+            568.2839965820312
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) Prove that: ΔADE ~ ΔABC and"
+        },
+        {
+          "distance": 5.99,
+          "region_id": 1159,
+          "page_number": 9,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 52,
+          "bbox": [
+            119.69999694824219,
+            626.2200317382812,
+            318.0599670410156,
+            642.384033203125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(c) Given, area of ΔDFE = 16 square"
+        },
+        {
+          "distance": 27.82,
+          "region_id": 1135,
+          "page_number": 9,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 52,
+          "bbox": [
+            72.0,
+            693.3450927734375,
+            542.7455444335938,
+            721.201416015625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "T26 511 9 Turn Over"
+        },
+        {
+          "distance": 33.05,
+          "region_id": 1160,
+          "page_number": 9,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 52,
+          "bbox": [
+            145.49998474121094,
+            646.72802734375,
+            291.0,
+            663.3359985351562
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "units, find the area of ΔCFB."
+        },
+        {
+          "distance": 36.06,
+          "region_id": 1153,
+          "page_number": 9,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 52,
+          "bbox": [
+            119.69998168945312,
+            498.29998779296875,
+            367.2599792480469,
+            514.4639892578125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) amount paid by the customer to clear the bill."
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1172,
+        "page_number": 10,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 53,
+        "bbox": [
+          123.19999694824219,
+          180.648193359375,
+          487.2230224609375,
+          568.447998046875
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 53,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0010.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 585,
+          "question_number": "5(i)",
+          "parent_question_number": "5",
+          "question_type": "graph",
+          "marks": 3,
+          "text": "The histogram drawn on the graph represents the number of students of different heights (in cm). Using the graph, answer the following:"
+        },
+        {
+          "question_id": 586,
+          "question_number": "5(i)(a)",
+          "parent_question_number": "5(i)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the number of students whose height is 150 cm and above."
+        },
+        {
+          "question_id": 587,
+          "question_number": "5(i)(b)",
+          "parent_question_number": "5(i)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the modal height."
+        },
+        {
+          "question_id": 588,
+          "question_number": "5(i)(c)",
+          "parent_question_number": "5(i)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the total number of students. Scale: x-axis, 2 cm = 10 cm of height y-axis, 2 cm = 2 students"
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1173,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            269.4599914550781,
+            194.44078063964844,
+            442.7250061035156,
+            222.2040252685547
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Scale: x-axis, 2 cm = 10 cm of height y-axis, 2 cm = 2 students"
+        },
+        {
+          "distance": 6.83,
+          "region_id": 1167,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            119.69999694824219,
+            575.2801513671875,
+            310.0199890136719,
+            591.4441528320312
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Using the graph, answer the following:"
+        },
+        {
+          "distance": 10.34,
+          "region_id": 1166,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            119.69999694824219,
+            154.13999938964844,
+            248.64007568359375,
+            170.3040008544922
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "different heights (in cm)."
+        },
+        {
+          "distance": 31.04,
+          "region_id": 1165,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            75.12000274658203,
+            133.4399871826172,
+            491.0386047363281,
+            149.60398864746094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(i) The histogram drawn on the graph represents the number of students of"
+        },
+        {
+          "distance": 33.34,
+          "region_id": 1168,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            119.69999694824219,
+            601.7881469726562,
+            431.219970703125,
+            618.3961181640625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) the number of students whose height is 150 cm and above."
+        },
+        {
+          "distance": 47.25,
+          "region_id": 1171,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            522.8400268554688,
+            133.4399871826172,
+            539.8200073242188,
+            149.60398864746094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[3]"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1174,
+        "page_number": 10,
+        "region_type": "vector_drawing_region",
+        "source_type": "pdf_vector_drawing",
+        "visual_asset_id": 53,
+        "bbox": [
+          261.8999938964844,
+          191.64501953125,
+          453.45001220703125,
+          229.89501953125
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 53,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0010.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 585,
+          "question_number": "5(i)",
+          "parent_question_number": "5",
+          "question_type": "graph",
+          "marks": 3,
+          "text": "The histogram drawn on the graph represents the number of students of different heights (in cm). Using the graph, answer the following:"
+        },
+        {
+          "question_id": 586,
+          "question_number": "5(i)(a)",
+          "parent_question_number": "5(i)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the number of students whose height is 150 cm and above."
+        },
+        {
+          "question_id": 587,
+          "question_number": "5(i)(b)",
+          "parent_question_number": "5(i)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the modal height."
+        },
+        {
+          "question_id": 588,
+          "question_number": "5(i)(c)",
+          "parent_question_number": "5(i)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the total number of students. Scale: x-axis, 2 cm = 10 cm of height y-axis, 2 cm = 2 students"
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1173,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            269.4599914550781,
+            194.44078063964844,
+            442.7250061035156,
+            222.2040252685547
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Scale: x-axis, 2 cm = 10 cm of height y-axis, 2 cm = 2 students"
+        },
+        {
+          "distance": 25.12,
+          "region_id": 1166,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            119.69999694824219,
+            154.13999938964844,
+            248.64007568359375,
+            170.3040008544922
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "different heights (in cm)."
+        },
+        {
+          "distance": 42.04,
+          "region_id": 1165,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            75.12000274658203,
+            133.4399871826172,
+            491.0386047363281,
+            149.60398864746094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(i) The histogram drawn on the graph represents the number of students of"
+        },
+        {
+          "distance": 68.49,
+          "region_id": 1164,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            75.12000274658203,
+            106.5479736328125,
+            539.8200073242188,
+            123.15596771240234
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Question 5"
+        },
+        {
+          "distance": 81.13,
+          "region_id": 1171,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            522.8400268554688,
+            133.4399871826172,
+            539.8200073242188,
+            149.60398864746094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[3]"
+        },
+        {
+          "distance": 345.39,
+          "region_id": 1167,
+          "page_number": 10,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 53,
+          "bbox": [
+            119.69999694824219,
+            575.2801513671875,
+            310.0199890136719,
+            591.4441528320312
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Using the graph, answer the following:"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1206,
+        "page_number": 11,
+        "region_type": "vector_drawing_region",
+        "source_type": "pdf_vector_drawing",
+        "visual_asset_id": 54,
+        "bbox": [
+          119.69999694824219,
+          553.43896484375,
+          488.0409851074219,
+          625.3800048828125
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 54,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0011.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 589,
+          "question_number": "5(ii)",
+          "parent_question_number": "5",
+          "question_type": "calculation",
+          "marks": 3,
+          "text": "A(–10, –2) and B(2, 10) are two end points of a line segment. If AB intersects the x-axis at P, find the:"
+        },
+        {
+          "question_id": 590,
+          "question_number": "5(ii)(a)",
+          "parent_question_number": "5(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "ratio in which ‘P’ divides AB."
+        },
+        {
+          "question_id": 591,
+          "question_number": "5(ii)(b)",
+          "parent_question_number": "5(ii)",
+          "question_type": "geometry",
+          "marks": null,
+          "text": "coordinates of point P."
+        },
+        {
+          "question_id": 592,
+          "question_number": "5(iii)",
+          "parent_question_number": "5",
+          "question_type": "algebra",
+          "marks": 4,
+          "text": "Solve the quadratic equation (𝒙𝒙−𝟐𝟐)𝟐𝟐−𝟓𝟓𝟓𝟓−𝟑𝟑= 𝟎𝟎 and give your answer correct to 3 significant figures. (Use Mathematical Tables for this question if necessary.)"
+        },
+        {
+          "question_id": 593,
+          "question_number": "6(i)",
+          "parent_question_number": "6",
+          "question_type": "calculation",
+          "marks": 3,
+          "text": "Kabir bought 120 shares of a company with nominal value ₹ 100, available at a premium of ₹ 25. Find:"
+        },
+        {
+          "question_id": 594,
+          "question_number": "6(i)(a)",
+          "parent_question_number": "6(i)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "the money invested by Kabir in buying these shares."
+        },
+        {
+          "question_id": 595,
+          "question_number": "6(i)(b)",
+          "parent_question_number": "6(i)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "the rate of dividend, if he received ₹ 1,080 as dividend from these shares after one year."
+        },
+        {
+          "question_id": 596,
+          "question_number": "6(i)(c)",
+          "parent_question_number": "6(i)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "his rate of return."
+        },
+        {
+          "question_id": 597,
+          "question_number": "6(ii)",
+          "parent_question_number": "6",
+          "question_type": "table_analysis",
+          "marks": 3,
+          "text": "Find the mean of the following frequency distribution using step-deviation method. Take assumed mean = 28 Class Interval 0 – 8 8 – 16 16 – 24 24 – 32 32 – 40 40 – 48 Frequency 10 20 14 16 18 22"
+        },
+        {
+          "question_id": 598,
+          "question_number": "6(iii)",
+          "parent_question_number": "6",
+          "question_type": "calculation",
+          "marks": 4,
+          "text": "The difference of two natural numbers is 5 and sum of their reciprocals is 𝟑𝟑 𝟏𝟏𝟏𝟏. Find the two numbers."
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1196,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            144.47999572753906,
+            552.7200317382812,
+            173.51998901367188,
+            568.884033203125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Class"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1197,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            138.83999633789062,
+            573.4200439453125,
+            179.16000366210938,
+            589.5840454101562
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Interval"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1198,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            207.4199981689453,
+            563.0400390625,
+            484.3800048828125,
+            579.2040405273438
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "0 – 8 8 – 16 16 – 24 24 – 32 32 – 40 40 – 48"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1199,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            132.3000030517578,
+            598.5479736328125,
+            472.55999755859375,
+            615.1559448242188
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Frequency 10 20 14 16 18 22"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1201,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            75.12000274658203,
+            624.1199951171875,
+            475.07965087890625,
+            649.8359985351562
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(iii) The difference of two natural numbers is 5 and sum of their reciprocals is"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1202,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            477.3599853515625,
+            612.3231811523438,
+            482.4549560546875,
+            659.873291015625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "𝟑𝟑"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1231,
+        "page_number": 12,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 55,
+        "bbox": [
+          283.1499938964844,
+          199.39898681640625,
+          444.0989990234375,
+          352.5469970703125
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 55,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0012.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 599,
+          "question_number": "7(i)",
+          "parent_question_number": "7",
+          "question_type": "trigonometry",
+          "marks": 5,
+          "text": "A flagpole is erected at the top of a building. The angle of elevation of the top and foot of the flagpole from a point 100 m away, on the same level as that of the foot of the building, are 33o and 31o respectively. Find the height of the flagpole. Give your answer correct to the nearest metre. (Use Mathematical Tables for this question.)"
+        },
+        {
+          "question_id": 600,
+          "question_number": "7(ii)",
+          "parent_question_number": "7",
+          "question_type": "graph",
+          "marks": 5,
+          "text": "Using a graph paper, draw an ogive for the following distribution which shows a record of weight in kilograms of 100 students. Weight (in kg) Number of students 35 – 40 4 40 – 45 6 45 – 50 10 50 – 55 24 55 – 60 26 60 – 65 17 65 – 70 8 70 – 75 5 Use your ogive to estimate the following:"
+        },
+        {
+          "question_id": 601,
+          "question_number": "7(ii)(a)",
+          "parent_question_number": "7(ii)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the median weight of the students."
+        },
+        {
+          "question_id": 602,
+          "question_number": "7(ii)(b)",
+          "parent_question_number": "7(ii)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "percentage of students whose weight is 60 kg or more."
+        },
+        {
+          "question_id": 603,
+          "question_number": "7(ii)(c)",
+          "parent_question_number": "7(ii)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the weight above which 20% of the students lie."
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1212,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.70001220703125,
+            189.54002380371094,
+            392.8800048828125,
+            205.7040252685547
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "flagpole. Give your answer correct to the nearest metre."
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1213,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.69999694824219,
+            210.23997497558594,
+            343.3800048828125,
+            226.4039764404297
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(Use Mathematical Tables for this question.)"
+        },
+        {
+          "distance": 5.89,
+          "region_id": 1215,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            75.12000274658203,
+            358.44000244140625,
+            491.0398254394531,
+            374.60400390625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(ii) Using a graph paper, draw an ogive for the following distribution which"
+        },
+        {
+          "distance": 14.14,
+          "region_id": 1211,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.70004272460938,
+            168.64801025390625,
+            491.0399169921875,
+            185.25601196289062
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "of the foot of the building, are 33o and 31o respectively. Find the height of the"
+        },
+        {
+          "distance": 26.4,
+          "region_id": 1216,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.69999694824219,
+            378.947998046875,
+            385.97998046875,
+            395.5559997558594
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "shows a record of weight in kilograms of 100 students."
+        },
+        {
+          "distance": 34.84,
+          "region_id": 1210,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.69999694824219,
+            147.947998046875,
+            491.0399169921875,
+            164.55599975585938
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "and foot of the flagpole from a point 100 m away, on the same level as that"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1232,
+        "page_number": 12,
+        "region_type": "vector_drawing_region",
+        "source_type": "pdf_vector_drawing",
+        "visual_asset_id": 55,
+        "bbox": [
+          183.77999877929688,
+          401.0999755859375,
+          423.96099853515625,
+          579.9000244140625
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 55,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0012.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 599,
+          "question_number": "7(i)",
+          "parent_question_number": "7",
+          "question_type": "trigonometry",
+          "marks": 5,
+          "text": "A flagpole is erected at the top of a building. The angle of elevation of the top and foot of the flagpole from a point 100 m away, on the same level as that of the foot of the building, are 33o and 31o respectively. Find the height of the flagpole. Give your answer correct to the nearest metre. (Use Mathematical Tables for this question.)"
+        },
+        {
+          "question_id": 600,
+          "question_number": "7(ii)",
+          "parent_question_number": "7",
+          "question_type": "graph",
+          "marks": 5,
+          "text": "Using a graph paper, draw an ogive for the following distribution which shows a record of weight in kilograms of 100 students. Weight (in kg) Number of students 35 – 40 4 40 – 45 6 45 – 50 10 50 – 55 24 55 – 60 26 60 – 65 17 65 – 70 8 70 – 75 5 Use your ogive to estimate the following:"
+        },
+        {
+          "question_id": 601,
+          "question_number": "7(ii)(a)",
+          "parent_question_number": "7(ii)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the median weight of the students."
+        },
+        {
+          "question_id": 602,
+          "question_number": "7(ii)(b)",
+          "parent_question_number": "7(ii)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "percentage of students whose weight is 60 kg or more."
+        },
+        {
+          "question_id": 603,
+          "question_number": "7(ii)(c)",
+          "parent_question_number": "7(ii)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the weight above which 20% of the students lie."
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1217,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            206.94000244140625,
+            402.947998046875,
+            417.47998046875,
+            419.5559997558594
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Weight (in kg) Number of students"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1218,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            422.8799743652344,
+            369.84002685546875,
+            439.0439758300781
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "35 – 40 4"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1219,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            442.67999267578125,
+            369.84002685546875,
+            458.843994140625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "40 – 45 6"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1220,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            462.41998291015625,
+            372.84002685546875,
+            478.583984375
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "45 – 50 10"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1221,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            482.2200012207031,
+            372.84002685546875,
+            498.3840026855469
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "50 – 55 24"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1222,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            502.1399841308594,
+            372.84002685546875,
+            518.3040161132812
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "55 – 60 26"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1267,
+        "page_number": 14,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 57,
+        "bbox": [
+          125.0999984741211,
+          145.94827270507812,
+          481.8498229980469,
+          546.18798828125
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 57,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0014.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 615,
+          "question_number": "9(ii)",
+          "parent_question_number": "9",
+          "question_type": "graph",
+          "marks": 3,
+          "text": "Use the following graph and answer the given questions:"
+        },
+        {
+          "question_id": 616,
+          "question_number": "9(ii)(a)",
+          "parent_question_number": "9(ii)",
+          "question_type": "geometry",
+          "marks": null,
+          "text": "Write the co-ordinates of points A, B and C."
+        },
+        {
+          "question_id": 617,
+          "question_number": "9(ii)(b)",
+          "parent_question_number": "9(ii)",
+          "question_type": "algebra",
+          "marks": null,
+          "text": "Find the equation of a line passing through the mid-point of AC and parallel to AB."
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 14.26,
+          "region_id": 1263,
+          "page_number": 14,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 57,
+          "bbox": [
+            119.69999694824219,
+            560.4481201171875,
+            362.22003173828125,
+            577.0560913085938
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) Write the co-ordinates of points A, B and C."
+        },
+        {
+          "distance": 23.04,
+          "region_id": 1262,
+          "page_number": 14,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 57,
+          "bbox": [
+            75.12000274658203,
+            106.73997497558594,
+            395.2799987792969,
+            122.90396881103516
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(ii) Use the following graph and answer the given questions:"
+        },
+        {
+          "distance": 40.9,
+          "region_id": 1264,
+          "page_number": 14,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 57,
+          "bbox": [
+            119.70004272460938,
+            587.088134765625,
+            491.0400085449219,
+            603.6961059570312
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) Find the equation of a line passing through the mid-point of AC and"
+        },
+        {
+          "distance": 47.02,
+          "region_id": 1266,
+          "page_number": 14,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 57,
+          "bbox": [
+            522.8400268554688,
+            106.73997497558594,
+            539.8200073242188,
+            122.90396881103516
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[3]"
+        },
+        {
+          "distance": 61.6,
+          "region_id": 1265,
+          "page_number": 14,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 57,
+          "bbox": [
+            146.34002685546875,
+            607.7881469726562,
+            220.3200225830078,
+            624.3961181640625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "parallel to AB."
+        },
+        {
+          "distance": 147.16,
+          "region_id": 1261,
+          "page_number": 14,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 57,
+          "bbox": [
+            72.0,
+            693.3450927734375,
+            305.9179382324219,
+            721.201416015625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "T26 511 14"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1286,
+        "page_number": 15,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 58,
+        "bbox": [
+          246.72509765625,
+          251.093994140625,
+          361.0178527832031,
+          497.4437561035156
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 58,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0015.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 618,
+          "question_number": "9(iii)",
+          "parent_question_number": "9",
+          "question_type": "geometry",
+          "marks": 4,
+          "text": "A solid wooden toy is prepared by joining a cone, a cylinder and a sphere, as shown in the given diagram. The radius of each of the three solids is 7 cm and heights of each of the cone and the cylinder is 24 cm. Find:"
+        },
+        {
+          "question_id": 619,
+          "question_number": "9(iii)(a)",
+          "parent_question_number": "9(iii)",
+          "question_type": "geometry",
+          "marks": null,
+          "text": "the total surface area of the given solid."
+        },
+        {
+          "question_id": 620,
+          "question_number": "9(iii)(b)",
+          "parent_question_number": "9(iii)",
+          "question_type": "geometry",
+          "marks": null,
+          "text": "the cost of painting the total surface at the rate of ₹ 0.50 per cm2. (Use 𝝅𝝅= 𝟐𝟐𝟐𝟐 𝟕𝟕)"
+        },
+        {
+          "question_id": 621,
+          "question_number": "10(i)",
+          "parent_question_number": "10",
+          "question_type": "algebra",
+          "marks": 3,
+          "text": "𝐼𝐼𝐼𝐼 𝑥𝑥= 5𝑎𝑎𝑎𝑎 𝑎𝑎−𝑏𝑏, 𝒂𝒂≠𝒃𝒃,"
+        },
+        {
+          "question_id": 622,
+          "question_number": "10(i)(a)",
+          "parent_question_number": "10(i)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "Find: 𝒙𝒙 𝒂𝒂"
+        },
+        {
+          "question_id": 623,
+          "question_number": "10(i)(b)",
+          "parent_question_number": "10(i)",
+          "question_type": "algebra",
+          "marks": null,
+          "text": "Using properties of proportion, find: 𝒙𝒙+ 𝒂𝒂 𝒙𝒙−𝒂𝒂"
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 33.14,
+          "region_id": 1273,
+          "page_number": 15,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 58,
+          "bbox": [
+            119.69998168945312,
+            201.2208251953125,
+            463.5,
+            217.95602416992188
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) the cost of painting the total surface at the rate of ₹ 0.50 per cm2."
+        },
+        {
+          "distance": 38.16,
+          "region_id": 1278,
+          "page_number": 15,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 58,
+          "bbox": [
+            75.12000274658203,
+            535.6080322265625,
+            539.8200073242188,
+            552.2160034179688
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Question 10"
+        },
+        {
+          "distance": 46.77,
+          "region_id": 1280,
+          "page_number": 15,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 58,
+          "bbox": [
+            156.24000549316406,
+            539.6160278320312,
+            226.5,
+            614.6279907226562
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "𝑎𝑎−𝑏𝑏, 𝒂𝒂≠𝒃𝒃,"
+        },
+        {
+          "distance": 57.37,
+          "region_id": 1276,
+          "page_number": 15,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 58,
+          "bbox": [
+            171.721923828125,
+            217.52134704589844,
+            189.36000061035156,
+            265.07147216796875
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "𝟕𝟕)"
+        },
+        {
+          "distance": 59.84,
+          "region_id": 1272,
+          "page_number": 15,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 58,
+          "bbox": [
+            119.69999694824219,
+            174.64801025390625,
+            346.2599792480469,
+            191.25601196289062
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) the total surface area of the given solid."
+        },
+        {
+          "distance": 67.33,
+          "region_id": 1275,
+          "page_number": 15,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 58,
+          "bbox": [
+            169.1999969482422,
+            204.4431610107422,
+            179.3984375,
+            251.9932861328125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "𝟐𝟐𝟐𝟐"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1300,
+        "page_number": 16,
+        "region_type": "embedded_image",
+        "source_type": "pdf_image_object",
+        "visual_asset_id": 59,
+        "bbox": [
+          205.72500610351562,
+          340.19036865234375,
+          398.42486572265625,
+          553.135009765625
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 59,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0016.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 624,
+          "question_number": "10(ii)",
+          "parent_question_number": "10",
+          "question_type": "calculation",
+          "marks": 3,
+          "text": "A survey was conducted on 300 families having 2 children each. The results obtained are given below. Number of girl child 2 1 0 Total Number of families 95 165 40 300 If one family is selected at random, find the probability that it will have:"
+        },
+        {
+          "question_id": 625,
+          "question_number": "10(ii)(a)",
+          "parent_question_number": "10(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "one girl child"
+        },
+        {
+          "question_id": 626,
+          "question_number": "10(ii)(b)",
+          "parent_question_number": "10(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "one or more girl child"
+        },
+        {
+          "question_id": 627,
+          "question_number": "10(ii)(c)",
+          "parent_question_number": "10(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "no boy child"
+        },
+        {
+          "question_id": 628,
+          "question_number": "10(iii)",
+          "parent_question_number": "10",
+          "question_type": "geometry",
+          "marks": 4,
+          "text": "In the given figure ‘O’ is the centre of the circle. PQ is a tangent to the circle at B and AB = AC. If ∠𝑪𝑪𝑪𝑪𝑪𝑪= 𝟒𝟒𝟒𝟒°, find the unknown angles 𝒙𝒙, 𝒚𝒚, 𝒛𝒛 𝑎𝑎𝑎𝑎𝑎𝑎 𝒘𝒘."
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1298,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.5999984741211,
+            293.1360168457031,
+            489.3599853515625,
+            360.1080017089844
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "at B and AB = AC. If ∠𝑪𝑪𝑪𝑪𝑪𝑪= 𝟒𝟒𝟒𝟒°, find the unknown angles 𝒙𝒙, 𝒚𝒚, 𝒛𝒛 𝑎𝑎𝑎𝑎𝑎𝑎 𝒘𝒘."
+        },
+        {
+          "distance": 26.91,
+          "region_id": 1297,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            75.12000274658203,
+            297.1199951171875,
+            492.5408020019531,
+            313.28399658203125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(iii) In the given figure ‘O’ is the centre of the circle. PQ is a tangent to the circle"
+        },
+        {
+          "distance": 51.58,
+          "region_id": 1295,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.60000610351562,
+            272.4599914550781,
+            204.60000610351562,
+            288.6239929199219
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(c) no boy child"
+        },
+        {
+          "distance": 75.27,
+          "region_id": 1294,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.60000610351562,
+            248.75999450683594,
+            249.24000549316406,
+            264.9239807128906
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) one or more girl child"
+        },
+        {
+          "distance": 98.97,
+          "region_id": 1293,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.60000610351562,
+            225.0599822998047,
+            208.5600128173828,
+            241.22398376464844
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) one girl child"
+        },
+        {
+          "distance": 123.69,
+          "region_id": 1292,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.5999984741211,
+            200.3400115966797,
+            470.1000061035156,
+            216.50401306152344
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "If one family is selected at random, find the probability that it will have:"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    },
+    {
+      "visual_region": {
+        "region_id": 1301,
+        "page_number": 16,
+        "region_type": "vector_drawing_region",
+        "source_type": "pdf_vector_drawing",
+        "visual_asset_id": 59,
+        "bbox": [
+          114.5999984741211,
+          149.4000244140625,
+          489.5400085449219,
+          195.5999755859375
+        ],
+        "page_size": [
+          612.0,
+          792.0
+        ],
+        "text": ""
+      },
+      "page_asset": {
+        "asset_id": 59,
+        "asset_type": "rendered_page",
+        "file_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0016.png",
+        "width": 918,
+        "height": 1188
+      },
+      "same_page_questions": [
+        {
+          "question_id": 624,
+          "question_number": "10(ii)",
+          "parent_question_number": "10",
+          "question_type": "calculation",
+          "marks": 3,
+          "text": "A survey was conducted on 300 families having 2 children each. The results obtained are given below. Number of girl child 2 1 0 Total Number of families 95 165 40 300 If one family is selected at random, find the probability that it will have:"
+        },
+        {
+          "question_id": 625,
+          "question_number": "10(ii)(a)",
+          "parent_question_number": "10(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "one girl child"
+        },
+        {
+          "question_id": 626,
+          "question_number": "10(ii)(b)",
+          "parent_question_number": "10(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "one or more girl child"
+        },
+        {
+          "question_id": 627,
+          "question_number": "10(ii)(c)",
+          "parent_question_number": "10(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "no boy child"
+        },
+        {
+          "question_id": 628,
+          "question_number": "10(iii)",
+          "parent_question_number": "10",
+          "question_type": "geometry",
+          "marks": 4,
+          "text": "In the given figure ‘O’ is the centre of the circle. PQ is a tangent to the circle at B and AB = AC. If ∠𝑪𝑪𝑪𝑪𝑪𝑪= 𝟒𝟒𝟒𝟒°, find the unknown angles 𝒙𝒙, 𝒚𝒚, 𝒛𝒛 𝑎𝑎𝑎𝑎𝑎𝑎 𝒘𝒘."
+        }
+      ],
+      "nearest_text_regions": [
+        {
+          "distance": 0.0,
+          "region_id": 1290,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            126.0,
+            152.9399871826172,
+            470.4000244140625,
+            169.10398864746094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Number of girl child 2 1 0 Total"
+        },
+        {
+          "distance": 0.0,
+          "region_id": 1291,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            128.4600067138672,
+            175.73997497558594,
+            466.7400207519531,
+            191.9039764404297
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Number of families 95 165 40 300"
+        },
+        {
+          "distance": 4.74,
+          "region_id": 1292,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.5999984741211,
+            200.3400115966797,
+            470.1000061035156,
+            216.50401306152344
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "If one family is selected at random, find the probability that it will have:"
+        },
+        {
+          "distance": 5.8,
+          "region_id": 1289,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.5999984741211,
+            127.43998718261719,
+            241.55999755859375,
+            143.60398864746094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "obtained are given below."
+        },
+        {
+          "distance": 26.24,
+          "region_id": 1288,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            75.12000274658203,
+            106.5479736328125,
+            492.5386962890625,
+            123.15596771240234
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(ii) A survey was conducted on 300 families having 2 children each. The results"
+        },
+        {
+          "distance": 29.46,
+          "region_id": 1293,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.60000610351562,
+            225.0599822998047,
+            208.5600128173828,
+            241.22398376464844
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) one girl child"
+        }
+      ],
+      "association_status": "pending_manual_review"
+    }
+  ],
+  "table_page_reviews": [
+    {
+      "page_number": 11,
+      "questions": [
+        {
+          "question_id": 589,
+          "question_number": "5(ii)",
+          "parent_question_number": "5",
+          "question_type": "calculation",
+          "marks": 3,
+          "text": "A(–10, –2) and B(2, 10) are two end points of a line segment. If AB intersects the x-axis at P, find the:"
+        },
+        {
+          "question_id": 590,
+          "question_number": "5(ii)(a)",
+          "parent_question_number": "5(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "ratio in which ‘P’ divides AB."
+        },
+        {
+          "question_id": 591,
+          "question_number": "5(ii)(b)",
+          "parent_question_number": "5(ii)",
+          "question_type": "geometry",
+          "marks": null,
+          "text": "coordinates of point P."
+        },
+        {
+          "question_id": 592,
+          "question_number": "5(iii)",
+          "parent_question_number": "5",
+          "question_type": "algebra",
+          "marks": 4,
+          "text": "Solve the quadratic equation (𝒙𝒙−𝟐𝟐)𝟐𝟐−𝟓𝟓𝟓𝟓−𝟑𝟑= 𝟎𝟎 and give your answer correct to 3 significant figures. (Use Mathematical Tables for this question if necessary.)"
+        },
+        {
+          "question_id": 593,
+          "question_number": "6(i)",
+          "parent_question_number": "6",
+          "question_type": "calculation",
+          "marks": 3,
+          "text": "Kabir bought 120 shares of a company with nominal value ₹ 100, available at a premium of ₹ 25. Find:"
+        },
+        {
+          "question_id": 594,
+          "question_number": "6(i)(a)",
+          "parent_question_number": "6(i)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "the money invested by Kabir in buying these shares."
+        },
+        {
+          "question_id": 595,
+          "question_number": "6(i)(b)",
+          "parent_question_number": "6(i)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "the rate of dividend, if he received ₹ 1,080 as dividend from these shares after one year."
+        },
+        {
+          "question_id": 596,
+          "question_number": "6(i)(c)",
+          "parent_question_number": "6(i)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "his rate of return."
+        },
+        {
+          "question_id": 597,
+          "question_number": "6(ii)",
+          "parent_question_number": "6",
+          "question_type": "table_analysis",
+          "marks": 3,
+          "text": "Find the mean of the following frequency distribution using step-deviation method. Take assumed mean = 28 Class Interval 0 – 8 8 – 16 16 – 24 24 – 32 32 – 40 40 – 48 Frequency 10 20 14 16 18 22"
+        },
+        {
+          "question_id": 598,
+          "question_number": "6(iii)",
+          "parent_question_number": "6",
+          "question_type": "calculation",
+          "marks": 4,
+          "text": "The difference of two natural numbers is 5 and sum of their reciprocals is 𝟑𝟑 𝟏𝟏𝟏𝟏. Find the two numbers."
+        }
+      ],
+      "text_regions": [
+        {
+          "region_id": 1175,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            72.0,
+            693.3450927734375,
+            542.7345581054688,
+            721.201416015625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "T26 511 11 Turn Over"
+        },
+        {
+          "region_id": 1176,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            75.12000274658203,
+            106.5479736328125,
+            491.04083251953125,
+            123.15596771240234
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(ii) A(–10, –2) and B(2, 10) are two end points of a line segment. If AB intersects"
+        },
+        {
+          "region_id": 1177,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.69999694824219,
+            127.24798583984375,
+            238.02000427246094,
+            143.85598754882812
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "the x-axis at P, find the:"
+        },
+        {
+          "region_id": 1178,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.69999694824219,
+            154.13999938964844,
+            294.3599853515625,
+            170.3040008544922
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) ratio in which ‘P’ divides AB."
+        },
+        {
+          "region_id": 1179,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.69998168945312,
+            180.8400115966797,
+            258.3599853515625,
+            197.00401306152344
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) coordinates of point P."
+        },
+        {
+          "region_id": 1180,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            522.8400268554688,
+            106.73997497558594,
+            539.8200073242188,
+            122.90396881103516
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[3]"
+        },
+        {
+          "region_id": 1181,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            75.12000274658203,
+            194.85601806640625,
+            491.03997802734375,
+            262.3079833984375
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(iii) Solve the quadratic equation (𝒙𝒙−𝟐𝟐)𝟐𝟐−𝟓𝟓𝟓𝟓−𝟑𝟑= 𝟎𝟎 and give your answer"
+        },
+        {
+          "region_id": 1182,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.69999694824219,
+            241.13999938964844,
+            273.29998779296875,
+            257.3039855957031
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "correct to 3 significant figures."
+        },
+        {
+          "region_id": 1183,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.69999694824219,
+            261.9360046386719,
+            404.6399841308594,
+            278.0039978027344
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(Use Mathematical Tables for this question if necessary.)"
+        },
+        {
+          "region_id": 1184,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            522.8400268554688,
+            219.54002380371094,
+            539.8200073242188,
+            235.7040252685547
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[4]"
+        },
+        {
+          "region_id": 1185,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            75.12000274658203,
+            315.0480041503906,
+            539.8200073242188,
+            331.656005859375
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Question 6"
+        },
+        {
+          "region_id": 1186,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            75.12000274658203,
+            335.94000244140625,
+            491.03875732421875,
+            352.10400390625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(i) Kabir bought 120 shares of a company with nominal value ₹ 100, available"
+        },
+        {
+          "region_id": 1187,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.69999694824219,
+            356.38800048828125,
+            258.29998779296875,
+            372.9960021972656
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "at a premium of ₹ 25. Find:"
+        },
+        {
+          "region_id": 1188,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.69999694824219,
+            383.2799987792969,
+            400.6199951171875,
+            399.4440002441406
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) the money invested by Kabir in buying these shares."
+        },
+        {
+          "region_id": 1189,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.70001220703125,
+            409.9800109863281,
+            491.0386962890625,
+            426.1440124511719
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) the rate of dividend, if he received ₹ 1,080 as dividend from these shares"
+        },
+        {
+          "region_id": 1190,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            145.8599853515625,
+            430.6800231933594,
+            217.79998779296875,
+            446.8440246582031
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "after one year."
+        },
+        {
+          "region_id": 1191,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.69998168945312,
+            457.3800354003906,
+            232.31997680664062,
+            473.5440368652344
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(c) his rate of return."
+        },
+        {
+          "region_id": 1192,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            522.8400268554688,
+            335.94000244140625,
+            539.8200073242188,
+            352.10400390625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[3]"
+        },
+        {
+          "region_id": 1193,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            75.12000274658203,
+            483.88800048828125,
+            491.0400085449219,
+            500.4960021972656
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(ii) Find the mean of the following frequency distribution using step-deviation"
+        },
+        {
+          "region_id": 1194,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.69999694824219,
+            504.7799987792969,
+            164.6999969482422,
+            520.9440307617188
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "method."
+        },
+        {
+          "region_id": 1195,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.69999694824219,
+            525.2880249023438,
+            251.57998657226562,
+            541.89599609375
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Take assumed mean = 28"
+        },
+        {
+          "region_id": 1196,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            144.47999572753906,
+            552.7200317382812,
+            173.51998901367188,
+            568.884033203125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Class"
+        },
+        {
+          "region_id": 1197,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            138.83999633789062,
+            573.4200439453125,
+            179.16000366210938,
+            589.5840454101562
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Interval"
+        },
+        {
+          "region_id": 1198,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            207.4199981689453,
+            563.0400390625,
+            484.3800048828125,
+            579.2040405273438
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "0 – 8 8 – 16 16 – 24 24 – 32 32 – 40 40 – 48"
+        },
+        {
+          "region_id": 1199,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            132.3000030517578,
+            598.5479736328125,
+            472.55999755859375,
+            615.1559448242188
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Frequency 10 20 14 16 18 22"
+        },
+        {
+          "region_id": 1200,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            522.8400268554688,
+            484.0799865722656,
+            539.8200073242188,
+            500.2439880371094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[3]"
+        },
+        {
+          "region_id": 1201,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            75.12000274658203,
+            624.1199951171875,
+            475.07965087890625,
+            649.8359985351562
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(iii) The difference of two natural numbers is 5 and sum of their reciprocals is"
+        },
+        {
+          "region_id": 1202,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            477.3599853515625,
+            612.3231811523438,
+            482.4549560546875,
+            659.873291015625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "𝟑𝟑"
+        },
+        {
+          "region_id": 1203,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            474.8399963378906,
+            625.4031982421875,
+            491.0400085449219,
+            672.9533081054688
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "𝟏𝟏𝟏𝟏."
+        },
+        {
+          "region_id": 1204,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            119.70001220703125,
+            657.7200317382812,
+            233.70001220703125,
+            673.884033203125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Find the two numbers."
+        },
+        {
+          "region_id": 1205,
+          "page_number": 11,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 54,
+          "bbox": [
+            522.8400268554688,
+            624.1199951171875,
+            539.8200073242188,
+            640.2839965820312
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[4]"
+        }
+      ],
+      "status": "table_reconstruction_pending"
+    },
+    {
+      "page_number": 12,
+      "questions": [
+        {
+          "question_id": 599,
+          "question_number": "7(i)",
+          "parent_question_number": "7",
+          "question_type": "trigonometry",
+          "marks": 5,
+          "text": "A flagpole is erected at the top of a building. The angle of elevation of the top and foot of the flagpole from a point 100 m away, on the same level as that of the foot of the building, are 33o and 31o respectively. Find the height of the flagpole. Give your answer correct to the nearest metre. (Use Mathematical Tables for this question.)"
+        },
+        {
+          "question_id": 600,
+          "question_number": "7(ii)",
+          "parent_question_number": "7",
+          "question_type": "graph",
+          "marks": 5,
+          "text": "Using a graph paper, draw an ogive for the following distribution which shows a record of weight in kilograms of 100 students. Weight (in kg) Number of students 35 – 40 4 40 – 45 6 45 – 50 10 50 – 55 24 55 – 60 26 60 – 65 17 65 – 70 8 70 – 75 5 Use your ogive to estimate the following:"
+        },
+        {
+          "question_id": 601,
+          "question_number": "7(ii)(a)",
+          "parent_question_number": "7(ii)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the median weight of the students."
+        },
+        {
+          "question_id": 602,
+          "question_number": "7(ii)(b)",
+          "parent_question_number": "7(ii)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "percentage of students whose weight is 60 kg or more."
+        },
+        {
+          "question_id": 603,
+          "question_number": "7(ii)(c)",
+          "parent_question_number": "7(ii)",
+          "question_type": "graph",
+          "marks": null,
+          "text": "the weight above which 20% of the students lie."
+        }
+      ],
+      "text_regions": [
+        {
+          "region_id": 1207,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            72.0,
+            693.3450927734375,
+            305.9179382324219,
+            721.201416015625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "T26 511 12"
+        },
+        {
+          "region_id": 1208,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            75.12000274658203,
+            106.5479736328125,
+            539.8200073242188,
+            123.15596771240234
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Question 7"
+        },
+        {
+          "region_id": 1209,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            75.12000274658203,
+            127.43998718261719,
+            491.0399475097656,
+            143.60398864746094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(i) A flagpole is erected at the top of a building. The angle of elevation of the top"
+        },
+        {
+          "region_id": 1210,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.69999694824219,
+            147.947998046875,
+            491.0399169921875,
+            164.55599975585938
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "and foot of the flagpole from a point 100 m away, on the same level as that"
+        },
+        {
+          "region_id": 1211,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.70004272460938,
+            168.64801025390625,
+            491.0399169921875,
+            185.25601196289062
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "of the foot of the building, are 33o and 31o respectively. Find the height of the"
+        },
+        {
+          "region_id": 1212,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.70001220703125,
+            189.54002380371094,
+            392.8800048828125,
+            205.7040252685547
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "flagpole. Give your answer correct to the nearest metre."
+        },
+        {
+          "region_id": 1213,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.69999694824219,
+            210.23997497558594,
+            343.3800048828125,
+            226.4039764404297
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(Use Mathematical Tables for this question.)"
+        },
+        {
+          "region_id": 1214,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            522.8400268554688,
+            127.43998718261719,
+            539.8200073242188,
+            143.60398864746094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[5]"
+        },
+        {
+          "region_id": 1215,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            75.12000274658203,
+            358.44000244140625,
+            491.0398254394531,
+            374.60400390625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(ii) Using a graph paper, draw an ogive for the following distribution which"
+        },
+        {
+          "region_id": 1216,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.69999694824219,
+            378.947998046875,
+            385.97998046875,
+            395.5559997558594
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "shows a record of weight in kilograms of 100 students."
+        },
+        {
+          "region_id": 1217,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            206.94000244140625,
+            402.947998046875,
+            417.47998046875,
+            419.5559997558594
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Weight (in kg) Number of students"
+        },
+        {
+          "region_id": 1218,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            422.8799743652344,
+            369.84002685546875,
+            439.0439758300781
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "35 – 40 4"
+        },
+        {
+          "region_id": 1219,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            442.67999267578125,
+            369.84002685546875,
+            458.843994140625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "40 – 45 6"
+        },
+        {
+          "region_id": 1220,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            462.41998291015625,
+            372.84002685546875,
+            478.583984375
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "45 – 50 10"
+        },
+        {
+          "region_id": 1221,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            482.2200012207031,
+            372.84002685546875,
+            498.3840026855469
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "50 – 55 24"
+        },
+        {
+          "region_id": 1222,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            502.1399841308594,
+            372.84002685546875,
+            518.3040161132812
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "55 – 60 26"
+        },
+        {
+          "region_id": 1223,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            521.8800048828125,
+            372.84002685546875,
+            538.0440063476562
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "60 – 65 17"
+        },
+        {
+          "region_id": 1224,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            541.6800537109375,
+            369.84002685546875,
+            557.8440551757812
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "65 – 70 8"
+        },
+        {
+          "region_id": 1225,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            225.9600067138672,
+            561.5400390625,
+            369.84002685546875,
+            577.7040405273438
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "70 – 75 5"
+        },
+        {
+          "region_id": 1226,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.69999694824219,
+            584.6400146484375,
+            322.02001953125,
+            600.8040161132812
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Use your ogive to estimate the following:"
+        },
+        {
+          "region_id": 1227,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.70001220703125,
+            609.3599853515625,
+            314.280029296875,
+            625.5239868164062
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) the median weight of the students."
+        },
+        {
+          "region_id": 1228,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.70002746582031,
+            634.0800170898438,
+            411.0000305175781,
+            650.2440185546875
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) percentage of students whose weight is 60 kg or more."
+        },
+        {
+          "region_id": 1229,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            119.70004272460938,
+            658.739990234375,
+            379.98004150390625,
+            674.9039916992188
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(c) the weight above which 20% of the students lie."
+        },
+        {
+          "region_id": 1230,
+          "page_number": 12,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 55,
+          "bbox": [
+            522.8400268554688,
+            358.44000244140625,
+            539.8200073242188,
+            374.60400390625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[5]"
+        }
+      ],
+      "status": "table_reconstruction_pending"
+    },
+    {
+      "page_number": 16,
+      "questions": [
+        {
+          "question_id": 624,
+          "question_number": "10(ii)",
+          "parent_question_number": "10",
+          "question_type": "calculation",
+          "marks": 3,
+          "text": "A survey was conducted on 300 families having 2 children each. The results obtained are given below. Number of girl child 2 1 0 Total Number of families 95 165 40 300 If one family is selected at random, find the probability that it will have:"
+        },
+        {
+          "question_id": 625,
+          "question_number": "10(ii)(a)",
+          "parent_question_number": "10(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "one girl child"
+        },
+        {
+          "question_id": 626,
+          "question_number": "10(ii)(b)",
+          "parent_question_number": "10(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "one or more girl child"
+        },
+        {
+          "question_id": 627,
+          "question_number": "10(ii)(c)",
+          "parent_question_number": "10(ii)",
+          "question_type": "calculation",
+          "marks": null,
+          "text": "no boy child"
+        },
+        {
+          "question_id": 628,
+          "question_number": "10(iii)",
+          "parent_question_number": "10",
+          "question_type": "geometry",
+          "marks": 4,
+          "text": "In the given figure ‘O’ is the centre of the circle. PQ is a tangent to the circle at B and AB = AC. If ∠𝑪𝑪𝑪𝑪𝑪𝑪= 𝟒𝟒𝟒𝟒°, find the unknown angles 𝒙𝒙, 𝒚𝒚, 𝒛𝒛 𝑎𝑎𝑎𝑎𝑎𝑎 𝒘𝒘."
+        }
+      ],
+      "text_regions": [
+        {
+          "region_id": 1287,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            72.0,
+            693.3450927734375,
+            542.7345581054688,
+            721.201416015625
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "T26 511 16"
+        },
+        {
+          "region_id": 1288,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            75.12000274658203,
+            106.5479736328125,
+            492.5386962890625,
+            123.15596771240234
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(ii) A survey was conducted on 300 families having 2 children each. The results"
+        },
+        {
+          "region_id": 1289,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.5999984741211,
+            127.43998718261719,
+            241.55999755859375,
+            143.60398864746094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "obtained are given below."
+        },
+        {
+          "region_id": 1290,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            126.0,
+            152.9399871826172,
+            470.4000244140625,
+            169.10398864746094
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Number of girl child 2 1 0 Total"
+        },
+        {
+          "region_id": 1291,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            128.4600067138672,
+            175.73997497558594,
+            466.7400207519531,
+            191.9039764404297
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "Number of families 95 165 40 300"
+        },
+        {
+          "region_id": 1292,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.5999984741211,
+            200.3400115966797,
+            470.1000061035156,
+            216.50401306152344
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "If one family is selected at random, find the probability that it will have:"
+        },
+        {
+          "region_id": 1293,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.60000610351562,
+            225.0599822998047,
+            208.5600128173828,
+            241.22398376464844
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(a) one girl child"
+        },
+        {
+          "region_id": 1294,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.60000610351562,
+            248.75999450683594,
+            249.24000549316406,
+            264.9239807128906
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(b) one or more girl child"
+        },
+        {
+          "region_id": 1295,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.60000610351562,
+            272.4599914550781,
+            204.60000610351562,
+            288.6239929199219
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(c) no boy child"
+        },
+        {
+          "region_id": 1296,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            522.8400268554688,
+            106.73997497558594,
+            539.8200073242188,
+            122.90396881103516
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[3]"
+        },
+        {
+          "region_id": 1297,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            75.12000274658203,
+            297.1199951171875,
+            492.5408020019531,
+            313.28399658203125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "(iii) In the given figure ‘O’ is the centre of the circle. PQ is a tangent to the circle"
+        },
+        {
+          "region_id": 1298,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            114.5999984741211,
+            293.1360168457031,
+            489.3599853515625,
+            360.1080017089844
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "at B and AB = AC. If ∠𝑪𝑪𝑪𝑪𝑪𝑪= 𝟒𝟒𝟒𝟒°, find the unknown angles 𝒙𝒙, 𝒚𝒚, 𝒛𝒛 𝑎𝑎𝑎𝑎𝑎𝑎 𝒘𝒘."
+        },
+        {
+          "region_id": 1299,
+          "page_number": 16,
+          "region_type": "text_block",
+          "source_type": "pdf_text_layer",
+          "visual_asset_id": 59,
+          "bbox": [
+            522.8400268554688,
+            297.1199951171875,
+            539.8200073242188,
+            313.28399658203125
+          ],
+          "page_size": [
+            612.0,
+            792.0
+          ],
+          "text": "[4]"
+        }
+      ],
+      "status": "table_reconstruction_pending"
+    }
+  ]
+}

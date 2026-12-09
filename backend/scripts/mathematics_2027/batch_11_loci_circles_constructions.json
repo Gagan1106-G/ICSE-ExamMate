@@ -1,0 +1,888 @@
+{
+  "examples": [
+    {
+      "topic_id": 11,
+      "subtopic_id": 33,
+      "title": "Locus at a fixed distance",
+      "question": "Describe the locus of points 4 cm from a fixed point O.",
+      "solution": "The locus is a circle with centre O and radius 4 cm.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 33,
+      "title": "Locus equidistant from two points",
+      "question": "Describe the locus of points equidistant from two fixed points A and B.",
+      "solution": "The locus is the perpendicular bisector of AB.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 34,
+      "title": "Locus equidistant from intersecting lines",
+      "question": "Describe the locus of points equidistant from two intersecting straight lines.",
+      "solution": "The locus consists of the two angle bisectors formed by the intersecting lines.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 34,
+      "title": "Combining two loci",
+      "question": "A point is 3 cm from O and equidistant from two intersecting lines. How can its possible positions be found?",
+      "solution": "Draw a circle with centre O and radius 3 cm, and draw the angle bisectors of the two lines. Their intersections give the possible positions.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 35,
+      "title": "Angles in the same segment",
+      "question": "A chord AB subtends an angle of 48 degrees at a point C on the circumference. Find the angle subtended by AB at another point D in the same segment.",
+      "solution": "Angles in the same segment are equal. Therefore angle ADB = 48 degrees.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 35,
+      "title": "Angle at the centre",
+      "question": "An angle subtended by a chord at the circumference is 35 degrees. Find the angle subtended by the same chord at the centre.",
+      "solution": "The angle at the centre is twice the angle at the circumference. Therefore it is 2 x 35 = 70 degrees.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 36,
+      "title": "Opposite angles of a cyclic quadrilateral",
+      "question": "One angle of a cyclic quadrilateral is 112 degrees. Find its opposite angle.",
+      "solution": "Opposite angles of a cyclic quadrilateral are supplementary. The opposite angle is 180 - 112 = 68 degrees.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 36,
+      "title": "Finding an unknown cyclic angle",
+      "question": "Opposite angles of a cyclic quadrilateral are (3x + 10) degrees and (2x + 20) degrees. Find x.",
+      "solution": "Their sum is 180 degrees. 3x + 10 + 2x + 20 = 180. Thus 5x = 150 and x = 30.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 37,
+      "title": "Radius and tangent",
+      "question": "A tangent touches a circle at P. What is the angle between the radius OP and the tangent at P?",
+      "solution": "The radius drawn to the point of contact is perpendicular to the tangent. The angle is 90 degrees.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 37,
+      "title": "Equal tangents",
+      "question": "Two tangents PA and PB are drawn from an external point P to a circle. If PA = 7 cm, find PB.",
+      "solution": "Tangents drawn from the same external point are equal. Therefore PB = 7 cm.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 38,
+      "title": "Intersecting chords",
+      "question": "Two chords AB and CD intersect at P inside a circle. If PA = 3 cm, PB = 4 cm and PC = 2 cm, find PD.",
+      "solution": "By the intersecting chords theorem, PA x PB = PC x PD. Thus 3 x 4 = 2 x PD, giving PD = 6 cm.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 38,
+      "title": "Finding a missing chord segment",
+      "question": "Two chords intersect inside a circle. Their segment lengths are 5 cm, 4 cm and 2 cm. Find the fourth segment.",
+      "solution": "The products of the segments are equal. 5 x 4 = 2 x x, so x = 10 cm.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 72,
+      "title": "Constructing tangents",
+      "question": "What is the key property used when constructing tangents from an external point P to a circle with centre O?",
+      "solution": "The angle between a radius and the tangent at the point of contact is 90 degrees. The construction uses this right angle.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 72,
+      "title": "Tangent construction points",
+      "question": "In constructing tangents from an external point P to a circle, what circle is drawn first using OP as diameter?",
+      "solution": "A circle with OP as diameter is drawn. Its intersections with the given circle give the points of contact because the angle in a semicircle is 90 degrees.",
+      "difficulty": "medium",
+      "display_order": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 73,
+      "title": "Circumcentre of a triangle",
+      "question": "Which construction lines are used to locate the circumcentre of a triangle?",
+      "solution": "The perpendicular bisectors of the sides are drawn. Their intersection is the circumcentre.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 73,
+      "title": "Circumscribed circle",
+      "question": "Where is the centre of a circle circumscribing a triangle located?",
+      "solution": "The centre is the circumcentre, found at the intersection of the perpendicular bisectors of the triangle's sides.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 74,
+      "title": "Incircle of a triangle",
+      "question": "Which lines are drawn to locate the incentre of a triangle?",
+      "solution": "The internal angle bisectors are drawn. Their intersection is the incentre, which is equidistant from all three sides.",
+      "difficulty": "easy",
+      "display_order": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 74,
+      "title": "Incircle of a regular hexagon",
+      "question": "What is the centre of the inscribed circle of a regular hexagon?",
+      "solution": "It is the centre of the regular hexagon. The radius is the perpendicular distance from the centre to any side.",
+      "difficulty": "medium",
+      "display_order": 1
+    }
+  ],
+  "questions": [
+    {
+      "topic_id": 11,
+      "subtopic_id": 33,
+      "question": "The locus of points at a fixed distance of 5 cm from O is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "A circle with centre O and radius 5 cm",
+        "B": "A straight line through O",
+        "C": "A square of side 5 cm",
+        "D": "Two parallel lines"
+      },
+      "correct_answer": "A",
+      "explanation": "All points at a fixed distance from O form a circle centred at O.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 33,
+      "question": "The locus of points equidistant from two fixed points A and B is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "A circle",
+        "B": "The perpendicular bisector of AB",
+        "C": "The line AB only",
+        "D": "An angle bisector"
+      },
+      "correct_answer": "B",
+      "explanation": "Every point on the perpendicular bisector is equidistant from A and B.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 33,
+      "question": "A point moves so that its distance from O is always 3 cm. Its path is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "A circle of radius 3 cm",
+        "B": "A circle of diameter 3 cm",
+        "C": "A tangent to the circle",
+        "D": "A perpendicular bisector"
+      },
+      "correct_answer": "A",
+      "explanation": "The fixed-distance locus is a circle with radius 3 cm.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 33,
+      "question": "Which locus represents points equidistant from two fixed points?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Angle bisector",
+        "B": "Perpendicular bisector",
+        "C": "Circle",
+        "D": "Parallel line"
+      },
+      "correct_answer": "B",
+      "explanation": "The perpendicular bisector of the segment joining the fixed points is the required locus.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 33,
+      "question": "A point is 4 cm from O and equidistant from A and B. Which construction gives its possible positions?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Intersection of a radius-4 circle and perpendicular bisector of AB",
+        "B": "Intersection of two parallel lines",
+        "C": "Only the line AB",
+        "D": "A circle centred at A only"
+      },
+      "correct_answer": "A",
+      "explanation": "Both conditions must hold, so intersect the circle centred at O with the perpendicular bisector of AB.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 34,
+      "question": "The locus of points equidistant from two intersecting lines consists of:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Two angle bisectors",
+        "B": "Two circles",
+        "C": "One perpendicular bisector",
+        "D": "Two parallel lines"
+      },
+      "correct_answer": "A",
+      "explanation": "Points equidistant from two intersecting lines lie on their angle bisectors.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 34,
+      "question": "The two angle bisectors of intersecting lines are:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Perpendicular to each other",
+        "B": "Parallel",
+        "C": "Coincident with the original lines",
+        "D": "Always horizontal"
+      },
+      "correct_answer": "A",
+      "explanation": "The internal and external angle bisectors of two intersecting lines are perpendicular to each other.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 34,
+      "question": "The angle bisectors of two intersecting lines meet at:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "The centre of a circle",
+        "B": "Their point of intersection",
+        "C": "The midpoint of one line",
+        "D": "No fixed point"
+      },
+      "correct_answer": "B",
+      "explanation": "Both angle bisectors pass through the intersection of the original lines.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 34,
+      "question": "Which locus is used to find points equidistant from the arms of an angle?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "The angle bisector",
+        "B": "The perpendicular bisector of a chord",
+        "C": "A circle",
+        "D": "A parallel line"
+      },
+      "correct_answer": "A",
+      "explanation": "The angle bisector contains points equidistant from the two arms of the angle.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 11,
+      "subtopic_id": 34,
+      "question": "A point must be equidistant from two intersecting lines and 2 cm from their intersection point. Which construction is suitable?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "A circle centred at the intersection and the angle bisectors",
+        "B": "A rectangle",
+        "C": "A single perpendicular bisector",
+        "D": "Two concentric circles"
+      },
+      "correct_answer": "A",
+      "explanation": "The required positions are intersections of the circle and the angle bisectors.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 35,
+      "question": "Angles in the same segment of a circle are:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Equal",
+        "B": "Supplementary",
+        "C": "Complementary",
+        "D": "Always right angles"
+      },
+      "correct_answer": "A",
+      "explanation": "Angles subtended by the same chord in the same segment are equal.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 35,
+      "question": "An angle at the circumference is 40 degrees. The angle at the centre subtended by the same arc is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "20 degrees",
+        "B": "40 degrees",
+        "C": "80 degrees",
+        "D": "100 degrees"
+      },
+      "correct_answer": "C",
+      "explanation": "The angle at the centre is twice the angle at the circumference: 2 x 40 = 80 degrees.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 35,
+      "question": "A chord subtends 52 degrees at one point on the circumference. At another point in the same segment it subtends:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "26 degrees",
+        "B": "52 degrees",
+        "C": "104 degrees",
+        "D": "128 degrees"
+      },
+      "correct_answer": "B",
+      "explanation": "Angles in the same segment are equal.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 35,
+      "question": "The angle at the centre is 126 degrees. The angle at the circumference standing on the same arc is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "42 degrees",
+        "B": "63 degrees",
+        "C": "126 degrees",
+        "D": "252 degrees"
+      },
+      "correct_answer": "B",
+      "explanation": "The angle at the circumference is half the angle at the centre: 126/2 = 63 degrees.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 35,
+      "question": "An angle subtended by a diameter at the circumference is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "45 degrees",
+        "B": "60 degrees",
+        "C": "90 degrees",
+        "D": "180 degrees"
+      },
+      "correct_answer": "C",
+      "explanation": "The angle in a semicircle is a right angle.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 36,
+      "question": "Opposite angles of a cyclic quadrilateral add up to:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "90 degrees",
+        "B": "120 degrees",
+        "C": "180 degrees",
+        "D": "360 degrees"
+      },
+      "correct_answer": "C",
+      "explanation": "Opposite angles in a cyclic quadrilateral are supplementary.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 36,
+      "question": "One angle of a cyclic quadrilateral is 105 degrees. Its opposite angle is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "65 degrees",
+        "B": "75 degrees",
+        "C": "85 degrees",
+        "D": "105 degrees"
+      },
+      "correct_answer": "B",
+      "explanation": "180 - 105 = 75 degrees.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 36,
+      "question": "One angle of a cyclic quadrilateral is 70 degrees. Find its opposite angle.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "70 degrees",
+        "B": "90 degrees",
+        "C": "110 degrees",
+        "D": "120 degrees"
+      },
+      "correct_answer": "C",
+      "explanation": "Opposite angles of a cyclic quadrilateral add up to 180 degrees. The opposite angle is 180 - 70 = 110 degrees.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 36,
+      "question": "An exterior angle of a cyclic quadrilateral is equal to:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "The adjacent interior angle",
+        "B": "The opposite interior angle",
+        "C": "Half the opposite angle",
+        "D": "360 degrees"
+      },
+      "correct_answer": "B",
+      "explanation": "The exterior angle of a cyclic quadrilateral equals the interior opposite angle.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 36,
+      "question": "Opposite angles of a cyclic quadrilateral are (x + 20) degrees and (2x + 10) degrees. Find x.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "40",
+        "B": "45",
+        "C": "50",
+        "D": "60"
+      },
+      "correct_answer": "C",
+      "explanation": "x + 20 + 2x + 10 = 180, so 3x = 150 and x = 50.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 37,
+      "question": "The radius drawn to the point of contact of a tangent is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Parallel to the tangent",
+        "B": "Perpendicular to the tangent",
+        "C": "Equal to the tangent",
+        "D": "At 45 degrees to the tangent"
+      },
+      "correct_answer": "B",
+      "explanation": "The radius and tangent are perpendicular at the point of contact.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 37,
+      "question": "Two tangents are drawn from an external point P. If one tangent is 9 cm, the other is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4.5 cm",
+        "B": "9 cm",
+        "C": "18 cm",
+        "D": "Cannot be determined"
+      },
+      "correct_answer": "B",
+      "explanation": "Tangents from the same external point are equal.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 37,
+      "question": "How many tangents can be drawn to a circle from a point outside it?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "One",
+        "B": "Two",
+        "C": "Three",
+        "D": "Infinite"
+      },
+      "correct_answer": "B",
+      "explanation": "Two tangents can be drawn from an external point to a circle.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 37,
+      "question": "A tangent touches a circle at T. If OT is the radius, angle between OT and tangent is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "30 degrees",
+        "B": "45 degrees",
+        "C": "60 degrees",
+        "D": "90 degrees"
+      },
+      "correct_answer": "D",
+      "explanation": "The radius to the point of contact is perpendicular to the tangent.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 37,
+      "question": "From external point P, PA and PB are tangents. If PA = 3x + 1 and PB = 10, find x.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_answer": "B",
+      "explanation": "Equal tangents give 3x + 1 = 10, so x = 3.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 38,
+      "question": "Two chords intersect inside a circle. The product of the segments of one chord equals:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "The sum of the other chord segments",
+        "B": "The product of the segments of the other chord",
+        "C": "The difference of the segments",
+        "D": "The square of the radius"
+      },
+      "correct_answer": "B",
+      "explanation": "By the intersecting chords theorem, PA x PB = PC x PD.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 38,
+      "question": "Two chords intersect at P. If PA = 2, PB = 6 and PC = 3, find PD.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "6"
+      },
+      "correct_answer": "C",
+      "explanation": "2 x 6 = 3 x PD, so PD = 4.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 38,
+      "question": "Two chords intersect at P. PA = 4, PB = 5 and PC = 2. Find PD.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "10",
+        "D": "12"
+      },
+      "correct_answer": "C",
+      "explanation": "4 x 5 = 2 x PD, so PD = 10.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 38,
+      "question": "If PA x PB = 24 and PC = 4, find PD.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "8"
+      },
+      "correct_answer": "C",
+      "explanation": "4 x PD = 24, so PD = 6.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 12,
+      "subtopic_id": 38,
+      "question": "Two chords intersect inside a circle. Their segment lengths are 3 cm and 8 cm on one chord, and 4 cm and x cm on the other. Find x.",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "4 cm",
+        "B": "5 cm",
+        "C": "6 cm",
+        "D": "8 cm"
+      },
+      "correct_answer": "C",
+      "explanation": "By the intersecting chords theorem, 3 x 8 = 4 x x. Therefore x = 6 cm.",
+      "difficulty": "hard",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 72,
+      "question": "A tangent at a point on a circle is perpendicular to:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "The diameter parallel to it",
+        "B": "The radius through the point of contact",
+        "C": "Any chord",
+        "D": "The circumference"
+      },
+      "correct_answer": "B",
+      "explanation": "The radius to the point of contact makes a right angle with the tangent.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 72,
+      "question": "In the standard construction of tangents from external point P, the circle drawn on OP as diameter helps locate:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "The centre of the given circle",
+        "B": "The points of contact",
+        "C": "The midpoint of a tangent",
+        "D": "The radius length"
+      },
+      "correct_answer": "B",
+      "explanation": "The right-angle condition means the intersections locate the points of contact.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 72,
+      "question": "The angle subtended by a diameter at any point on its semicircle is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "45 degrees",
+        "B": "60 degrees",
+        "C": "90 degrees",
+        "D": "180 degrees"
+      },
+      "correct_answer": "C",
+      "explanation": "The angle in a semicircle is 90 degrees, which supports the tangent construction.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 72,
+      "question": "If two tangents are drawn from P to a circle, their lengths are:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Always different",
+        "B": "Equal",
+        "C": "In the ratio 1:2",
+        "D": "Both equal to the radius"
+      },
+      "correct_answer": "B",
+      "explanation": "Tangents drawn from the same external point are equal.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 72,
+      "question": "Which point is the centre of the circle used in the tangent construction with OP as diameter?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "O",
+        "B": "P",
+        "C": "The midpoint of OP",
+        "D": "The point of contact"
+      },
+      "correct_answer": "C",
+      "explanation": "The circle with OP as diameter has its centre at the midpoint of OP.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 73,
+      "question": "The circumcentre of a triangle is the intersection of its:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Angle bisectors",
+        "B": "Perpendicular bisectors of sides",
+        "C": "Altitudes",
+        "D": "Medians"
+      },
+      "correct_answer": "B",
+      "explanation": "The perpendicular bisectors of the sides meet at the circumcentre.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 73,
+      "question": "A circle passing through all three vertices of a triangle is called its:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Incircle",
+        "B": "Circumcircle",
+        "C": "Semicircle",
+        "D": "Excircle"
+      },
+      "correct_answer": "B",
+      "explanation": "The circumcircle passes through all three vertices.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 73,
+      "question": "The circumcentre of an acute-angled triangle lies:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Inside the triangle",
+        "B": "Outside the triangle",
+        "C": "On one side",
+        "D": "At a vertex"
+      },
+      "correct_answer": "A",
+      "explanation": "For an acute triangle, the perpendicular bisectors intersect inside the triangle.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 73,
+      "question": "To construct the circumcentre, how many perpendicular bisectors are sufficient?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "One",
+        "B": "Two",
+        "C": "Four",
+        "D": "None"
+      },
+      "correct_answer": "B",
+      "explanation": "The intersection of any two side perpendicular bisectors gives the circumcentre.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 73,
+      "question": "The distance from the circumcentre to each vertex of a triangle is:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Different",
+        "B": "Equal",
+        "C": "Always zero",
+        "D": "Half the side"
+      },
+      "correct_answer": "B",
+      "explanation": "All vertices lie on the circumcircle, so their distances from its centre are equal.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 74,
+      "question": "The incentre of a triangle is the intersection of its:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Perpendicular bisectors",
+        "B": "Internal angle bisectors",
+        "C": "Medians",
+        "D": "Altitudes"
+      },
+      "correct_answer": "B",
+      "explanation": "The internal angle bisectors meet at the incentre.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 74,
+      "question": "The centre of the incircle is equidistant from:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "The three vertices",
+        "B": "The three sides",
+        "C": "Only two sides",
+        "D": "The midpoints of the sides"
+      },
+      "correct_answer": "B",
+      "explanation": "The incentre is equidistant from all three sides.",
+      "difficulty": "easy",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 74,
+      "question": "The radius of the incircle is measured:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Along a side",
+        "B": "Perpendicularly from the incentre to a side",
+        "C": "From a vertex to the incentre",
+        "D": "Along an angle bisector to a vertex"
+      },
+      "correct_answer": "B",
+      "explanation": "The inradius is the perpendicular distance from the incentre to any side.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 74,
+      "question": "The centre of a regular hexagon is also the centre of its inscribed circle. The radius of that circle is the:",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Side length",
+        "B": "Perpendicular distance from centre to a side",
+        "C": "Distance between opposite vertices",
+        "D": "Half the perimeter"
+      },
+      "correct_answer": "B",
+      "explanation": "The inscribed circle touches each side, so its radius is the perpendicular distance from the centre to a side.",
+      "difficulty": "medium",
+      "marks": 1
+    },
+    {
+      "topic_id": 236,
+      "subtopic_id": 74,
+      "question": "Which construction identifies the centre of an inscribed circle in a triangle?",
+      "question_type": "multiple_choice",
+      "options": {
+        "A": "Intersection of internal angle bisectors",
+        "B": "Intersection of perpendicular bisectors",
+        "C": "Intersection of medians only",
+        "D": "Intersection of altitudes only"
+      },
+      "correct_answer": "A",
+      "explanation": "The internal angle bisectors meet at the incentre, the centre of the incircle.",
+      "difficulty": "easy",
+      "marks": 1
+    }
+  ]
+}

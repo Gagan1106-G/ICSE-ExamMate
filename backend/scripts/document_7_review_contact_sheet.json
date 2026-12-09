@@ -1,0 +1,331 @@
+{
+  "document_id": 7,
+  "source_processing_run_id": 7,
+  "question_extraction_run_id": 10,
+  "crop_count": 14,
+  "association_count": 15,
+  "annotations_without_crops": [
+    {
+      "association_id": 8,
+      "question_id": 585,
+      "question_number": "5(i)",
+      "page_number": 10,
+      "role": "graph_annotation",
+      "review_status": "proposed",
+      "source_region_id": 1174
+    }
+  ],
+  "missing_crop_ids": [],
+  "missing_page_images": [],
+  "crops": [
+    {
+      "crop_id": 1,
+      "page_number": 4,
+      "source_region_id": 1048,
+      "source_visual_asset_id": 47,
+      "crop_type": "diagram",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_04_region_1048.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0004.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 1,
+          "question_id": 552,
+          "question_number": "1(vii)",
+          "page_number": 4,
+          "role": "diagram",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 2,
+      "page_number": 4,
+      "source_region_id": 1047,
+      "source_visual_asset_id": 47,
+      "crop_type": "diagram",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_04_region_1047.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0004.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 2,
+          "question_id": 553,
+          "question_number": "1(viii)",
+          "page_number": 4,
+          "role": "diagram",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 3,
+      "page_number": 6,
+      "source_region_id": 1087,
+      "source_visual_asset_id": 49,
+      "crop_type": "diagram",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_06_region_1087.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0006.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 3,
+          "question_id": 558,
+          "question_number": "1(xiii)",
+          "page_number": 6,
+          "role": "diagram",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 4,
+      "page_number": 8,
+      "source_region_id": 1133,
+      "source_visual_asset_id": 51,
+      "crop_type": "diagram",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_08_region_1133.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0008.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 4,
+          "question_id": 565,
+          "question_number": "2(iii)",
+          "page_number": 8,
+          "role": "diagram",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 5,
+      "page_number": 8,
+      "source_region_id": 1134,
+      "source_visual_asset_id": 51,
+      "crop_type": "diagram",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_08_region_1134.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0008.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 5,
+          "question_id": 569,
+          "question_number": "3(ii)",
+          "page_number": 8,
+          "role": "diagram",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 6,
+      "page_number": 9,
+      "source_region_id": 1162,
+      "source_visual_asset_id": 52,
+      "crop_type": "diagram",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_09_region_1162.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0009.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 6,
+          "question_id": 581,
+          "question_number": "4(iii)",
+          "page_number": 9,
+          "role": "diagram",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 7,
+      "page_number": 10,
+      "source_region_id": 1172,
+      "source_visual_asset_id": 53,
+      "crop_type": "graph",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_10_region_1172.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0010.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 7,
+          "question_id": 585,
+          "question_number": "5(i)",
+          "page_number": 10,
+          "role": "graph",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 8,
+      "page_number": 11,
+      "source_region_id": 1206,
+      "source_visual_asset_id": 54,
+      "crop_type": "table_grid_component",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_11_region_1206.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0011.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 9,
+          "question_id": 597,
+          "question_number": "6(ii)",
+          "page_number": 11,
+          "role": "table_grid_component",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 9,
+      "page_number": 12,
+      "source_region_id": 1231,
+      "source_visual_asset_id": 55,
+      "crop_type": "diagram",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_12_region_1231.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0012.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 10,
+          "question_id": 599,
+          "question_number": "7(i)",
+          "page_number": 12,
+          "role": "diagram",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 10,
+      "page_number": 12,
+      "source_region_id": 1232,
+      "source_visual_asset_id": 55,
+      "crop_type": "table_grid_component",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_12_region_1232.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0012.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 11,
+          "question_id": 600,
+          "question_number": "7(ii)",
+          "page_number": 12,
+          "role": "table_grid_component",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 11,
+      "page_number": 14,
+      "source_region_id": 1267,
+      "source_visual_asset_id": 57,
+      "crop_type": "graph",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_14_region_1267.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0014.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 12,
+          "question_id": 615,
+          "question_number": "9(ii)",
+          "page_number": 14,
+          "role": "graph",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 12,
+      "page_number": 15,
+      "source_region_id": 1286,
+      "source_visual_asset_id": 58,
+      "crop_type": "diagram",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_15_region_1286.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0015.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 13,
+          "question_id": 618,
+          "question_number": "9(iii)",
+          "page_number": 15,
+          "role": "diagram",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 13,
+      "page_number": 16,
+      "source_region_id": 1301,
+      "source_visual_asset_id": 59,
+      "crop_type": "table_grid_component",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_16_region_1301.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0016.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 14,
+          "question_id": 624,
+          "question_number": "10(ii)",
+          "page_number": 16,
+          "role": "table_grid_component",
+          "review_status": "proposed"
+        }
+      ]
+    },
+    {
+      "crop_id": 14,
+      "page_number": 16,
+      "source_region_id": 1300,
+      "source_visual_asset_id": 59,
+      "crop_type": "diagram",
+      "crop_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_visual_crops_v1\\page_16_region_1300.png",
+      "page_path": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\storage\\documents\\4\\visual_assets\\7\\page_0016.png",
+      "crop_file_available": true,
+      "page_file_available": true,
+      "review_status": "proposed",
+      "associations": [
+        {
+          "association_id": 15,
+          "question_id": 628,
+          "question_number": "10(iii)",
+          "page_number": 16,
+          "role": "diagram",
+          "review_status": "proposed"
+        }
+      ]
+    }
+  ],
+  "contact_sheet": "C:\\Users\\admin\\Downloads\\ICSE-ExamMate\\backend\\scripts\\document_7_review_contact_sheet.png"
+}
